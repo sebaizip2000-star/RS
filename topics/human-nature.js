@@ -49,7 +49,7 @@ M. Explain each one. A list of short reasons stops at **4 marks out of 6**.
 - Christians: made [[good]], but damaged by [[sin]].
 # The soul
 - Living for ever: [[immortality]].
-- “Do not fear those who kill the [[body]] but cannot kill the [[soul]]” (the idea in Matthew 10:28).
+- Jesus on the soul: people can kill the [[body]] but not the [[soul]] (Matthew 10:28).
 - Buddhist “no fixed self”: [[anatta]].
 # Physicalism
 - Only the [[physical]] world is real.
