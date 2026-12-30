@@ -110,13 +110,17 @@ M. **Judge:** essential for **some** Churches, but perhaps not for the Church as
 `,exam:`
 # 10 | Are ordained leaders needed? @C1.3c, C1.3a
 (q) “Ordained ministry is essential in the Christian Church.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Catholics depend on ordained priests. Quakers have no clergy at all.
 + Sacraments | for | Catholics believe that only a priest can celebrate Mass or give absolution.
 + Jesus chose leaders | for | He said to Peter, “on this rock I will build my assembly”.
 + Priesthood of all believers | against | 1 Peter 2:9 calls all Christians “a royal priesthood”.
 + Quakers | against | They have worshipped without clergy since the 1650s.
 J. It is essential for Churches that depend on sacraments. Quakers prove that a Christian community can survive without it, so it is valuable but not essential for all.
+D. They disagree about **how people reach God**: through priests and sacraments, or directly.
+(a) Ordained ministers are people who have been set apart to lead the Church. Catholics believe that the Church cannot do without them, while Quakers worship with no clergy at all.
 (a) Catholics would strongly agree. They believe that the Eucharist is the centre of Christian life and that only an ordained priest can consecrate the bread and wine. Jesus also chose apostles to lead, and told Peter, “on this rock I will build my assembly”. So without priests there would be no Mass, and the Church would lose its link with the apostles. If you accept this view of the sacraments, then the statement must be true.
-(a) Quakers would disagree. They have no clergy, because they believe that God can speak through anyone. The New Testament calls all believers “a royal priesthood”, and says that Jesus is the “one mediator” between God and people. Baptists do have ministers, but they would say that a church is still a church without one. The Quaker example is hard to answer, because it shows a Christian community that has lasted for more than 350 years without ordained leaders. My conclusion is that trained leaders are very helpful, since they teach and care for people, but they are essential only for Churches that depend on priests for the sacraments.
+(a) Quakers would disagree. They have no clergy, because they believe that God can speak through anyone. The New Testament calls all believers “a royal priesthood”, and says that Jesus is the “one mediator” between God and people. Baptists do have ministers, but they would say that a church is still a church without one. The Quaker example is hard to answer, because it shows a Christian community that has lasted for more than 350 years without ordained leaders.
+(a) Underneath, the two sides disagree about how people reach God. Catholics believe that God gives his grace through sacraments, which need a priest. Quakers believe that everyone can meet God directly. My conclusion is that trained leaders are very helpful, since they teach and care for people, but they are essential only for Churches that depend on priests for the sacraments.
 - **Ordained** explained by the way you use it
 - Quakers or Baptists as a contrast
 - “Essential” compared with “helpful”

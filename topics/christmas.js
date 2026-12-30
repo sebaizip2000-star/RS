@@ -119,13 +119,17 @@ M. Food and presents gain nothing unless you connect them to the birth of Jesus
 `,exam:`
 # 10 | Has Christmas lost its meaning? @C2.1c
 (q) “Christmas is only a time for families.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Is it now a family holiday, or still a celebration of the birth of Jesus?
 + How people live it | for | Many people who never go to church enjoy it with presents and meals.
 + Family is Christian too | for | The Holy Family is at the centre of the story, so time together can honour it.
 + Incarnation | against | “The Word became flesh”. Christians celebrate God becoming human.
 + Worship and giving | against | Midnight Mass, Advent, and care for the poor.
 J. For many people today it is mainly about family. For Christians family is part of it, but the word “only” leaves out the reason for the festival.
+D. They disagree about **what gives a festival its meaning**: what people do, or the event that it remembers.
+(a) Christmas is celebrated by people who believe in Jesus and by many who do not. The disagreement is about whether it is still a religious festival or has become a holiday for families.
 (a) It is easy to see why someone might agree. Millions of people who do not believe in God meet their families, eat together and give presents. Some Christians, for example Jehovah’s Witnesses, even refuse to celebrate Christmas, because they think that its customs have little to do with the Bible. This supports the view that it has become a family holiday.
-(a) However, most Christians would disagree. Catholics prepare for four weeks in Advent and go to Mass, because they believe that “the Word became flesh, and lived among us”. For them this is one of the greatest events in history. Many Protestants think that Easter is more important, but they still see Christmas as the start of God’s plan to save people. Family life can be part of this, since Jesus was born into a family. Therefore the statement describes how some people keep Christmas, but “only” is wrong, because it ignores what is being celebrated.
+(a) However, most Christians would disagree. Catholics prepare for four weeks in Advent and go to Mass, because they believe that “the Word became flesh, and lived among us”. For them this is one of the greatest events in history. Many Protestants think that Easter is more important, but they still see Christmas as the start of God’s plan to save people. Family life can be part of this, since Jesus was born into a family.
+(a) The deeper reason for the disagreement is where a festival gets its meaning. If it comes from what people do on the day, Christmas is mostly about family. If it comes from the event being remembered, it is about God becoming human. Therefore the statement describes how some people keep Christmas, but “only” is wrong, because it ignores what is being celebrated.
 - Christian belief, not only customs
 - Different Christian groups
 - The word **only**

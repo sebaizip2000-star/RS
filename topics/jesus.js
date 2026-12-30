@@ -134,13 +134,17 @@ M. Give teachings, not the names of the disciples or their stories
 `,exam:`
 # 10 | Was Jesus mainly a teacher? @C1.1a, C1.1d
 (q) “The most important thing about Jesus was his teaching.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Was he mainly a wise teacher, or mainly a saviour?
 + How to live | for | “Love one another” guides Christians every day. Liberal Christians often stress this.
 + It has lasted | for | The Sermon on the Mount inspired King and Gandhi.
 + His death and resurrection | against | St Paul said that without the resurrection, faith is “in vain”.
 + Who he was | against | His teaching has authority because he was God’s Son.
 J. Many people have taught wisely. What makes Jesus different for Christians is who he was and what he did. So the teaching matters because of the person.
+D. They disagree about **what people need most** from Jesus: an example to follow, or someone to save them.
+(a) Christians agree that Jesus was a great teacher, but they disagree about whether this was the most important thing about him. Liberal Christians often stress his teaching, while evangelicals and Catholics stress his death and resurrection.
 (a) Some Christians, especially liberal ones, would agree. Jesus’ teaching on love and forgiveness tells people how to live today, while many find the miracles hard to believe. Martin Luther King based his whole campaign on “Love your enemies”. This shows how powerful the teaching is, since it can change society as well as individuals.
-(a) Evangelicals and Catholics would disagree. They believe that Jesus came to save people from sin by dying and rising again. St Paul wrote, “If Christ has not been raised, then our preaching is in vain”. If Jesus were only a teacher, he could give good advice but could not offer forgiveness or eternal life. This is the stronger argument **within** Christianity, because it explains why Christians worship him and do not just admire him. In my view the teaching is essential, but it is not the most important thing, because Christians trust it **because** they believe that he is the Son of God.
+(a) Evangelicals and Catholics would disagree. They believe that Jesus came to save people from sin by dying and rising again. St Paul wrote, “If Christ has not been raised, then our preaching is in vain”. If Jesus were only a teacher, he could give good advice but could not offer forgiveness or eternal life. This is the stronger argument **within** Christianity, because it explains why Christians worship him and do not just admire him.
+(a) The deeper reason for this disagreement is what each side thinks people need most. If they need to be shown how to live, a teacher is enough. If they need to be forgiven, they need a saviour. In my view the teaching is essential, but it is not the most important thing, because Christians trust it **because** they believe that he is the Son of God.
 - Named groups of Christians who disagree
 - A reasoned opinion of your own
 - “Most important” tested by comparing

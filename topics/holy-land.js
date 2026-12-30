@@ -108,13 +108,17 @@ M. The Western Wall and the Dome of the Rock are holy to Jews and Muslims. They 
 `,exam:`
 # 10 | Is Jerusalem the holiest city? @C2.2c, C2.2b
 (q) “Jerusalem is the holiest city for Christians.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Some choose Jerusalem and some Bethlehem. Others say that no city is holier.
 + Death and resurrection | for | The Church of the Holy Sepulchre covers Golgotha and the tomb.
 + Holy Week | for | The Last Supper, Gethsemane and the Via Dolorosa are all here.
 + Bethlehem | against | God became human there: “The Word became flesh”.
 + Other places or none | against | Catholics may look to Rome. Many Protestants say that no place is holier than another, as God is everywhere.
 J. If a place is holy because of what God did there, Jerusalem has the strongest claim. But a Christian does not need any city to be close to God.
+D. They disagree about **what makes a place holy**: what God did there, or the fact that God is present now.
+(a) Many Christians call Jerusalem holy because Jesus died and rose there. Others would choose a different place, such as Bethlehem, and some do not think that any place is holier than another.
 (a) Many Christians would agree, because the most important events of their faith happened in Jerusalem. Jesus shared the Last Supper there, was crucified at Golgotha and rose from the tomb. The Church of the Holy Sepulchre stands over both sites. St Paul said that without the resurrection faith is “in vain”, so the place where it happened must be special. This is a strong reason, because it is based on belief and not only on history.
-(a) Others would choose Bethlehem, since God first became human there. Catholics might also point to Rome, where the Pope lives and where St Peter is buried. Many Protestants would disagree with the idea itself. Jesus said that he would be present wherever “two or three are gathered” in his name, so a small chapel is as holy as Jerusalem. This challenges the statement most, because it asks what “holy” means. If it means the place where God is, then nowhere is holiest. If it means the place that reminds Christians most of what God has done, then Jerusalem deserves the title.
+(a) Others would choose Bethlehem, since God first became human there. Catholics might also point to Rome, where the Pope lives and where St Peter is buried. Many Protestants would disagree with the idea itself. Jesus said that he would be present wherever “two or three are gathered” in his name, so a small chapel is as holy as Jerusalem. This challenges the statement most, because it questions what “holy” means.
+(a) The real disagreement is about what makes a place holy. If it means the place where God is, then nowhere is holiest. If it means the place that reminds Christians most of what God has done, then Jerusalem deserves the title.
 - What **holy** means
 - Named sites and what they stand for
 - At least one Christian view that no place is special

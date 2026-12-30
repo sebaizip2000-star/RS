@@ -113,13 +113,17 @@ M. **Judge:** important for many, but not **essential** for all
 `,exam:`
 # 10 | Is marriage essential? @C3.3f, C3.3d
 (q) “Marriage is an essential feature of Christian life.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Is marriage God’s plan for everyone, or one way of life among several?
 + God’s plan | for | Genesis 2:24: “they will be one flesh”. Catholics call it a sacrament.
 + Family and faith | for | Married couples bring up children as Christians.
 + Jesus and Paul were single | against | Paul said that it was good to remain unmarried.
 + Celibate service | against | Catholic priests, monks and nuns give their lives to God without marrying.
 J. Marriage is a very good way to live a Christian life. But if Jesus himself did not marry, it cannot be essential.
+D. They disagree about **what God asks of people**: the same way of life for all, or a different calling for each.
+(a) Christians agree that marriage is a good gift from God. They disagree about whether it is essential, because many Christians, including Jesus himself, never married.
 (a) Many Christians would support the statement. Genesis teaches that a man and a woman “will be one flesh”, so marriage is part of God’s plan from the beginning. Catholics and Orthodox Christians call it a sacrament, in which God gives the couple grace. Marriage also helps the Church to continue, because children learn the faith at home. These arguments show that marriage is **important**, but they do not yet show that every Christian needs it.
-(a) The strongest argument against the statement is that Jesus did not marry, and nobody would say that his life was incomplete. St Paul wrote that it is good for unmarried people to “remain even as I am”. Catholic priests and nuns follow this example so that they can give all their time to God. Some Protestants would answer that Paul also told people to marry if they could not control their feelings, and that the Church needs strong families. That is true, but it only shows that marriage is right for **most** people. Therefore, in my view, love and faithfulness are essential to Christian life, and marriage is one of several ways to live them.
+(a) The strongest argument against the statement is that Jesus did not marry, and nobody would say that his life was incomplete. St Paul wrote that it is good for unmarried people to “remain even as I am”. Catholic priests and nuns follow this example so that they can give all their time to God. Some Protestants would answer that Paul also told people to marry if they could not control their feelings, and that the Church needs strong families. That is true, but it only shows that marriage is right for **most** people.
+(a) The deeper reason for the disagreement is what each side thinks God asks of people. Some see marriage as his plan for human beings from the beginning. Others say that God calls people to different ways of life. Therefore, in my view, love and faithfulness are essential to Christian life, and marriage is one of several ways to live them.
 - Teachings on **both** sides
 - Catholic and Protestant views
 - “Important” and “essential” compared

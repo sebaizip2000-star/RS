@@ -107,13 +107,17 @@ M. **Judge** what “best” means: best for the person or for the whole Church?
 `,exam:`
 # 10 | Is private worship best? @C3.2b, C3.2a
 (q) “The best way to worship God is in private.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Is worship a private matter, or something that Christians do together?
 + Jesus’ teaching | for | “Enter into your inner room… pray to your Father who is in secret” (Matthew 6:6).
 + Honest and possible anywhere | for | People can use their own words and need no building.
 + Together | against | “Where two or three are gathered together in my name, there I am” (Matthew 18:20).
 + Sacraments | against | Catholics believe that they meet Jesus in the Eucharist, which cannot be done alone at home.
 J. Jesus did both. Private prayer is best for honesty, but worship with others gives support and sacraments, so neither is enough alone.
+D. They disagree about **what faith is**: a personal relationship with God, or life as part of a community.
+(a) All Christians believe that they should worship God, but they disagree about the best way to do it. Some value private prayer most, while others, such as Catholics, believe that worship with the whole community matters more.
 (a) Some Christians would agree. In Matthew 6:6 Jesus told people to go into their room, close the door and pray to their Father in secret. He was criticising people who prayed in public to be admired. In private nobody can show off, so a person can be completely honest. Many evangelicals value a “quiet time” with the Bible each day for this reason. Private prayer is also possible for someone who is ill or who lives far from a church.
-(a) Catholics would disagree. They believe that Jesus is truly present in the Eucharist, and this needs a priest and a community. Jesus also promised to be there where “two or three” are gathered. This does not contradict Matthew 6, since in that passage he was warning against pride and not against praying together. This is an important point, because it weakens the main argument for the statement. I believe that the best worship combines the two: private prayer keeps faith personal, and worship with others keeps it strong. So private worship is necessary, but it is not the best way by itself.
+(a) Catholics would disagree. They believe that Jesus is truly present in the Eucharist, and this needs a priest and a community. Jesus also promised to be there where “two or three” are gathered. This does not contradict Matthew 6, since in that passage he was warning against pride and not against praying together. This is an important point, because it weakens the main argument for the statement.
+(a) The two sides differ because they have different ideas of what faith is. For some it is above all a personal relationship with God. For others it means belonging to the Church and sharing its sacraments. I believe that the best worship combines the two: private prayer keeps faith personal, and worship with others keeps it strong. So private worship is necessary, but it is not the best way by itself.
 - Both verses, and how they fit together
 - Named Christian groups
 - “Best” discussed

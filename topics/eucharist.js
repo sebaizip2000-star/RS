@@ -96,13 +96,17 @@ M. Two views in depth, such as Catholic and Baptist, are enough
 `,exam:`
 # 10 | Is the Eucharist the most important act of worship? @C3.2d
 (q) “The Eucharist is the most important act of Christian worship.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Catholics put it at the centre. Some Christians put preaching first, or do not celebrate it.
 + Jesus commanded it | for | “Do this in memory of me” (Luke 22:19).
 + Christ is present | for | Catholics believe in transubstantiation and call it the “source and summit” of their faith.
 + Other worship | against | Many evangelicals put the Bible and preaching first.
 + Not needed | against | Quakers and the Salvation Army worship without it.
 J. For Catholics and Orthodox it is clearly the most important. For the whole of Christianity it cannot be, because some committed Christians never celebrate it.
+D. They disagree about **how God comes to people**: through sacraments, through the Bible, or directly.
+(a) Most Christians share bread and wine to remember the Last Supper, but they do not give it the same importance. For Catholics it is the centre of worship, while others put the Bible first or do not celebrate it at all.
 (a) Catholics would agree. Jesus said, “This is my body… Do this in memory of me”, so it is a direct command. They also believe that the bread and wine become the body and blood of Christ. If this is true, nothing else in worship could be greater, because God himself is received. This argument is very strong for anyone who shares the belief, but it depends on taking the words “This is my body” literally.
-(a) Baptists take the bread and wine as symbols, and many of them share the Lord’s Supper only once or twice a month. For them the reading and preaching of the Bible is the most important part, since it is how God speaks. Quakers and the Salvation Army go further and do not celebrate it at all, but few people would say that they are not real Christians. Their example shows that worship does not have to depend on it. My conclusion is that it is the most important act for Churches that believe Christ is present in it, but the statement is not true of all Christians.
+(a) Baptists take the bread and wine as symbols, and many of them share the Lord’s Supper only once or twice a month. For them the reading and preaching of the Bible is the most important part, since it is how God speaks. Quakers and the Salvation Army go further and do not celebrate it at all, but few people would say that they are not real Christians. Their example shows that worship does not have to depend on it.
+(a) The deeper reason is that these groups have different beliefs about how God comes to people. Catholics believe that it is through sacraments, Baptists stress the Bible, and Quakers say that God speaks to each person directly. My conclusion is that it is the most important act for Churches that believe Christ is present in it, but the statement is not true of all Christians.
 - Different beliefs about the bread and wine
 - Another act of worship compared with it
 - A judgement that recognises differences

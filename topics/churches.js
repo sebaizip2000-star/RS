@@ -108,13 +108,17 @@ M. Read carefully whether the question asks for **external** or **internal** fea
 `,exam:`
 # 10 | Do Christians need churches? @C3.1c, C3.1a
 (q) “Christians do not need church buildings.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Some Christians see the building as holy. Others see only a place to meet.
 + People, not stones | for | Jesus promised to be with “two or three” anywhere. House churches prove it.
 + Money | for | The cost of a building could help the poor.
 + Sacraments | against | Catholics need an altar for Mass and a tabernacle.
 + Community | against | A building gives a home to worship, youth clubs and food banks.
 J. Christians can live without a building, but most live their faith better with one. So “need” is too strong, although “helpful” is too weak for Catholics.
+D. They disagree about **what the Church is**: the people, or also a holy place where sacraments happen.
+(a) Christians agree that they should worship God, but not about whether they need a special building to do it. Catholics see a church as a holy place, while members of house churches meet in ordinary homes.
 (a) Members of house churches would agree. The first Christians met in homes, and Jesus said, “Where two or three are gathered together in my name, there I am”. So it is people who make a church, and not walls. Some also feel that it is wrong to spend large sums on a roof when people nearby are hungry. The example of the first Christians is a strong one, because the faith grew very quickly without any special buildings.
-(a) Catholics would disagree. For them the Mass is at the centre of Christian life. They need an altar, and they believe that Jesus is present in the consecrated bread kept in the tabernacle. This makes the church a holy place and not just a hall. Other Christians would say that a building helps the whole area, since food banks and youth groups need somewhere to meet. I think that this answers the point about money, because a church can be a way of **serving** the poor. In conclusion, a Christian can meet God anywhere, so buildings are not strictly needed, but for most communities they make worship and service much easier.
+(a) Catholics would disagree. For them the Mass is at the centre of Christian life. They need an altar, and they believe that Jesus is present in the consecrated bread kept in the tabernacle. This makes the church a holy place and not just a hall. Other Christians would say that a building helps the whole area, since food banks and youth groups need somewhere to meet. I think that this answers the point about money, because a church can be a way of **serving** the poor.
+(a) The two sides disagree because they have different ideas of what the Church is. For house churches it is simply the people. For Catholics it is also the place where Jesus is present in the sacraments. In conclusion, a Christian can meet God anywhere, so buildings are not strictly needed, but for most communities they make worship and service much easier.
 - Beliefs linked to features
 - Contrasting groups, such as Catholics and house churches
 - “Need” discussed

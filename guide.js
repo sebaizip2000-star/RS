@@ -70,7 +70,21 @@ The two papers word it differently, but they want almost the same thing.
 3. **Side two, best argument.** Make it **answer** something from side one.
 4. **Side two, second argument.**
 5. **Judgement.** Say which side is stronger and **why**. Use a reason that grew out of your essay.
-Each of these can be one paragraph. You do not need an introduction. If you like one, make it a single sentence.
+Each of these can be one paragraph.
+### The 10-mark question: add a frame
+The 10-mark question is about Christians who **disagree with each other**. It helps to show the examiner that you understand the disagreement itself. So put two things around the plan above.
+| Where | What to write | Example, on infant baptism |
+| **Introduction**, one or two sentences | What the two sides disagree **about** | Baptists think that a person must be old enough to believe, while Catholics also baptise babies. |
+| **Conclusion**, first part | The **deeper reason** why they disagree | For Baptists baptism is a person’s promise to God. For Catholics it is God’s gift to a person. |
+| **Conclusion**, second part | Your **judgement**, answering the exact words | “Only” goes too far, because both beliefs lead to a real choice in the end. |
+The mark scheme gives **no marks for an introduction** by itself, so keep it short. The deeper reason is worth more, because it shows understanding and helps you to justify your judgement.
+!!! Do the two views compete in a 10-mark answer?
+M. **Yes, in both long questions.** To reach Levels 3 and 4 on Paper 2 you must **evaluate** two points of view and reach a justified conclusion
+M. An answer that only explains one view and then the other is unlikely to get past **6 out of 10**
+M. So explain each view fairly first, then say **how strong** it is
+@src m2-25 r2-25 r2-24
+!!!
+For the 12-mark question you can start straight away with your first argument.
 ### The levels
 | Level | 12 marks | 10 marks | What it looks like |
 | 4 | 10–12 | 9–10 | Arguments are weighed against each other all the way through. The conclusion follows from them |

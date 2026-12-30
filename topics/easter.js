@@ -110,13 +110,17 @@ M. Easter means Holy Week and the resurrection, not Ascension or Pentecost
 `,exam:`
 # 10 | Easter and Christmas @C2.1e
 (q) “Easter is more important than Christmas.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. One festival remembers Jesus’ birth, and the other his death and resurrection.
 + Salvation | for | Jesus died and rose at Easter. Paul says that without it faith is “in vain”.
 + The early Church | for | All four Gospels tell this story, but only two describe the birth.
 + Incarnation | against | If God had not become human, Jesus could not have died for people.
 + All days are equal | against | Quakers have traditionally said that no day is holier than another.
 J. The two depend on each other. But Easter completes what Christmas begins, and Christianity started with the resurrection, so Easter is more important.
+D. They disagree about **which event saves people**: God becoming human, or Jesus dying and rising.
+(a) Both festivals celebrate something that God did through Jesus. Christians disagree about which matters more: his birth at Christmas, or his death and resurrection at Easter. A few think that no day should be more special than another.
 (a) Most Christians would agree. At Easter they celebrate the resurrection, and St Paul wrote that if Christ has not been raised, their faith “is in vain”. He does not say this about the way in which Jesus was born. All four Gospels describe the death and resurrection in detail, whereas Mark and John do not mention the stable or the shepherds. Orthodox Christians call Easter the greatest feast of all. This is strong evidence that Easter was at the centre from the start.
-(a) Others would argue that Christmas is equally important. At Christmas God became human, and without the incarnation there would have been nobody to die on the cross. Some Christians also find that the idea of God as a baby speaks to them more than anything else. Quakers would question the whole comparison, because they have traditionally avoided special days. The argument about the incarnation is a good one, but a beginning gets its importance from what it leads to. Many babies were born in Bethlehem. Christians remember this one because of Easter.
+(a) Others would argue that Christmas is equally important. At Christmas God became human, and without the incarnation there would have been nobody to die on the cross. Some Christians also find that the idea of God as a baby speaks to them more than anything else. Quakers would question the whole comparison, because they have traditionally avoided special days.
+(a) Behind this is a deeper question about how God saves people. Those who stress Christmas say that it began when God became human. Those who stress Easter say that it happened when Jesus died and rose. The argument about the incarnation is a good one, but a beginning gets its importance from what it leads to. Many babies were born in Bethlehem. Christians remember this one because of Easter.
 - A real comparison all the way through
 - Different Christian groups
 - A conclusion that explains the choice

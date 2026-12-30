@@ -120,13 +120,17 @@ M. **Judge:** something can be true without being literal
 `,exam:`
 # 10 | Is the Bible literally true? @C1.2b
 (q) “The Bible is not always literally true.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Christians all value the Bible, but read passages such as Genesis 1 in different ways.
 + Kinds of writing | for | It includes poems and parables. “I am the vine” is a picture.
 + Science and history | for | Liberal Christians say that Genesis teaches why, not how.
 + God-breathed | against | 2 Timothy 3:16. Literalists say that God would not give false information.
 + Danger of choosing | against | If people decide which parts are true, they may ignore what they do not like.
 J. The Bible uses pictures as well as facts, so it is not always literally true. This does not make it false, because a picture can teach a truth.
+D. They disagree about **how God speaks**: by giving the exact words, or through human writers of their own time.
+(a) All Christians say that the Bible is special, but they do not agree on how to read it. Literalists believe that its words are exactly true, while liberal Christians and many Catholics think that some parts teach a truth through pictures and stories.
 (a) Liberal Christians, and many Catholics, would agree. The Bible contains poems, parables and visions, and these were never meant as reports. When Jesus told the story of the Good Samaritan, he was teaching about love, not describing a real event. In the same way they say that Genesis teaches that God made the world, while science explains how. This is a strong argument, because even people who take the Bible literally accept that parables are stories.
-(a) Literalists would disagree about events such as creation. They believe that “every Scripture is God-breathed”, so it cannot contain mistakes. They also worry that if people may choose which parts to believe, they will simply drop anything difficult. This is a fair warning. However, “God-breathed” does not say that God used only one style of writing, and Jesus himself taught in stories. In my opinion the statement is right, because the question to ask of each passage is what it was meant to teach. The Bible can be true in its message without every detail being literal.
+(a) Literalists would disagree about events such as creation. They believe that “every Scripture is God-breathed”, so it cannot contain mistakes. They also worry that if people may choose which parts to believe, they will simply drop anything difficult. This is a fair warning. However, “God-breathed” does not say that God used only one style of writing, and Jesus himself taught in stories.
+(a) Behind this lies a deeper question about how God speaks to people. Literalists believe that God gave the exact words. Others believe that he worked through human writers, who used the language and ideas of their own time. In my opinion the statement is right, because the question to ask of each passage is what it was meant to teach. The Bible can be true in its message without every detail being literal.
 - The meaning of **literally** made clear
 - At least two named Christian groups
 - An example from the Bible for each side

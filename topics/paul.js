@@ -105,13 +105,17 @@ This helps with a (c) question such as “St Paul was the most important person 
 `,exam:`
 # 10 | Paul’s importance @C1.4b, C1.4c
 (q) “Without St Paul, Christianity would not have become a world religion.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Was it Paul who made Christianity spread, or God working through many people?
 + Gentiles | for | He opened the faith to non-Jews without the full Jewish law (Acts 15).
 + Journeys and letters | for | He started churches across the Roman Empire and explained the faith.
 + God’s work | against | Many Christians say that the Holy Spirit spread the Church, using many people.
 + Others | against | Peter baptised a Gentile, Cornelius (Acts 10). The emperor Constantine later supported the faith.
 J. Paul did more than any other person to make it happen. But others were already moving in the same direction, so “would not have” is too certain.
+D. They disagree about **what causes change in history**: one great person, or God working through many.
+(a) By the end of the first century Christianity had spread far beyond the Jewish people. Christians disagree about how much of this was due to St Paul, and how much to other leaders or to God’s own work.
 (a) There are good reasons to agree. Paul travelled thousands of miles and started churches in cities such as Corinth and Ephesus. Above all, he argued that Gentiles did not need to keep the whole Jewish law. This removed the greatest barrier for people who were not Jewish, and his teaching that “you are all one in Christ Jesus” gave them an equal place. Protestants in particular value him, because Luther’s ideas about faith came from his letters.
-(a) Catholics honour Paul too, but they would also point to St Peter. In Acts 10 it is Peter who first baptises a Gentile family, after a vision in which God shows him that nobody is unclean. So the change had started without Paul. Many Christians would add that the Church grew because of the Holy Spirit, not because of one man. In my view this does not make Paul less important, since God can work through people. He was probably the most effective missionary of all. But the statement goes too far, because other people were already taking the message beyond the Jews.
+(a) Catholics honour Paul too, but they would also point to St Peter. In Acts 10 it is Peter who first baptises a Gentile family, after a vision in which God shows him that nobody is unclean. So the change had started without Paul. Many Christians would add that the Church grew because of the Holy Spirit, not because of one man.
+(a) The deeper question is what makes a religion grow. Some look at the work of one great person. Others see the Holy Spirit at work in the whole Church. In my view the Spirit’s work does not make Paul less important, since God can work through people. He was probably the most effective missionary of all. But the statement goes too far, because other people were already taking the message beyond the Jews.
 - Paul’s **contribution**, not his life story
 - Another person or cause compared with him
 - Different Christian views

@@ -108,13 +108,17 @@ M. Use different Christian views, not Christian against atheist
 `,exam:`
 # 10 | The purpose of Jesus’ life @C1.1e, C1.1f
 (q) “The main purpose of Jesus’ life was to die on the cross.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Did Jesus come mainly to die, or also to teach, heal and rise again?
 + He said so | for | He came “to give his life as a ransom for many” (Mark 10:45).
 + Atonement | for | Many evangelicals say that only his death could take away sin.
 + The resurrection | against | Paul says that without it, preaching is “in vain”. The cross alone would look like defeat.
 + Showing how to live | against | He taught, healed and announced the Kingdom of God. Liberal Christians stress this.
 J. The cross and the resurrection belong together. The cross is central, but it only makes sense because of what came before and after.
+D. They disagree about **what people need saving from**, and so about how Jesus saves them.
+(a) All Christians believe that the death of Jesus matters, but they disagree about whether it was the main reason why he came. Many evangelicals say that it was, while others point to his teaching or his resurrection.
 (a) Many evangelical Christians would agree. Jesus said that he came “to give his life as a ransom for many”, which suggests that his death was planned. They believe that sin separates people from God and that only the death of Jesus could remove it. This argument is strong because it comes from Jesus’ own words, and all four Gospels spend a large part of their story on his last week.
-(a) Other Christians would say that his death was not the main purpose. If he had only come to die, it is hard to see why he spent years teaching and healing people. Liberal Christians believe that he came to show what God’s love looks like. Others would point to the resurrection. St Paul wrote that if Christ was not raised, faith is “in vain”, so a death without it would have saved nobody. I find this the most convincing point, because it does not deny that the cross matters but shows that it was not the end. So Jesus’ purpose was to **save** people, and his death was one essential part of that.
+(a) Other Christians would say that his death was not the main purpose. If he had only come to die, it is hard to see why he spent years teaching and healing people. Liberal Christians believe that he came to show what God’s love looks like. Others would point to the resurrection. St Paul wrote that if Christ was not raised, faith is “in vain”, so a death without it would have saved nobody. I find this the most convincing point, because it does not deny that the cross matters but shows that it was not the end.
+(a) The deeper disagreement is about what people need to be saved from. If the main problem is the guilt of sin, the cross is the answer. If it is also death, or not knowing how to live, then his resurrection and teaching matter as well. So Jesus’ purpose was to **save** people, and his death was one essential part of that.
 - Different **Christian** views
 - Death and resurrection treated separately
 - “Main” answered

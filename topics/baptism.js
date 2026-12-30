@@ -106,13 +106,17 @@ M. Do not write about the baptism of **Jesus**, and do not mix it up with confir
 `,exam:`
 # 10 | Infant or believer’s baptism? @C3.3c
 (q) “Only people who are old enough to choose should be baptised.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Baptists baptise people who can choose. Catholics and others also baptise babies.
 + Faith is a choice | for | Baptists say that nobody can believe on your behalf.
 + Jesus’ example | for | He was baptised as an adult.
 + Original sin | against | Catholics believe that baptism washes it away, so it should not wait.
 + Grace comes first | against | “Allow the little children to come to me!” God loves people before they can respond.
 J. It depends on what baptism is. If it is a promise by a person, they must be able to make it. If it is a gift from God, a baby can receive it.
+D. They disagree about who **acts** in baptism: the person promising, or God giving grace.
+(a) Christians agree that baptism marks the start of a Christian life, but not about when it should happen. Baptists think that a person must be old enough to believe, while Catholics, Orthodox and Anglicans also baptise babies.
 (a) Baptists would agree. They believe that baptism is a sign of faith, and faith is something that each person must choose. Jesus was baptised as an adult, and St Paul describes baptism as being buried with Christ in order to live a new life. A baby cannot make this decision. This argument is persuasive, because promises made by other people may mean nothing to the child when they grow up.
-(a) Catholics would disagree. They believe that everyone is born with original sin and that baptism takes it away. It is a gift of God’s grace, so it does not depend on what a baby understands. They also point out that Jesus welcomed little children. In reply to the point about choice, they would say that the person makes their own promises at confirmation. This is a good answer, because it shows that infant baptism does not remove the need to choose but only comes before it. Overall I think that both practices can be right. The word “only” goes too far, as long as those who were baptised as babies are later free to choose for themselves.
+(a) Catholics would disagree. They believe that everyone is born with original sin and that baptism takes it away. It is a gift of God’s grace, so it does not depend on what a baby understands. They also point out that Jesus welcomed little children. In reply to the point about choice, they would say that the person makes their own promises at confirmation. This is a good answer, because it shows that infant baptism does not remove the need to choose but only comes before it.
+(a) The deeper reason for this disagreement is what each side thinks baptism is. For Baptists it is a person’s promise to God. For Catholics it is God’s gift to a person. Overall I think that both practices can be right. The word “only” goes too far, as long as those who were baptised as babies are later free to choose for themselves.
 - The belief behind each practice
 - Confirmation used in the argument
 - “Only” answered

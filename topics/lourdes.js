@@ -122,13 +122,17 @@ M. Look at **all** and **should**
 `,exam:`
 # 10 | Should all Christians go? @C2.2e, C2.2d
 (q) “All Christians should try to go on a pilgrimage.” Discuss this statement, considering the arguments for and against. In your response you must include Christian teachings, divergent Christian points of view, your own reasoned opinion and a balanced conclusion.
+I. Many Catholics value pilgrimage highly. Many evangelicals see no need for it.
 + Stronger faith | for | At Lourdes people pray, confess and serve the sick. Many return changed.
 + Jesus did it | for | He went to Jerusalem for the festivals, as Jews did.
 + God is everywhere | against | Matthew 6:6: pray in your room. Evangelicals see no need for holy places.
 + Not possible for all | against | It costs money and can be hard for sick or poor people.
 J. Pilgrimage can help many Christians, but “all” and “should” make it sound like a duty, which Jesus never gave.
+D. They disagree about **whether God is met in special places** or equally everywhere.
+(a) A pilgrimage is a journey to a holy place for a religious reason. Many Catholics believe that it brings them closer to God, while many evangelicals think that it is not needed.
 (a) Catholics would often support the statement. At Lourdes, pilgrims leave everyday life behind to pray, go to confession and join the torchlight procession. Even those who are not cured often say that they find peace and the strength to face their illness. Volunteers learn to put sick people first, which is what Jesus taught. This shows that a pilgrimage can change how someone lives, and is not only a trip.
-(a) Many evangelical Christians would disagree. They believe that God is everywhere, and Jesus told people to pray to their Father “in secret”, in their own room. They may also worry that Lourdes gives too much attention to Mary. In addition, a pilgrimage is expensive, and it would be unfair if poor Christians were made to feel that their faith was weaker. This last point is the hardest to answer, because Jesus praised a poor widow for the little that she gave. In my opinion pilgrimage is a valuable **choice**. To say that all Christians **should** go turns a gift into a rule.
+(a) Many evangelical Christians would disagree. They believe that God is everywhere, and Jesus told people to pray to their Father “in secret”, in their own room. They may also worry that Lourdes gives too much attention to Mary. In addition, a pilgrimage is expensive, and it would be unfair if poor Christians were made to feel that their faith was weaker. This last point is the hardest to answer, because Jesus praised a poor widow for the little that she gave.
+(a) The deeper reason for the disagreement is where people expect to meet God. Catholics believe that God can use holy places, objects and the prayers of the saints. Evangelicals stress that each person can go straight to God through Jesus, wherever they are. In my opinion pilgrimage is a valuable **choice**. To say that all Christians **should** go turns a gift into a rule.
 - One place explained in depth
 - Named groups who disagree
 - “All” and “should” weighed up
