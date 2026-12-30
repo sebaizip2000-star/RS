@@ -213,3 +213,7 @@ textarea{width:100%;min-height:84px;padding:10px 12px;border:1.5px solid var(--l
 .wq{margin:14px 0 18px;padding:14px 20px;border-left:5px solid var(--copper);background:var(--ctint);border-radius:0 10px 10px 0;font-size:21px;line-height:1.4}.game a{display:flex;align-items:center;min-height:44px;font-weight:700}.tlink a{display:inline-flex;align-items:center;min-height:40px}
 .stack td:first-child{font-weight:700}
 .pl.both{border-color:var(--copper)}.pee{display:inline-block;min-width:78px;font-size:14px;color:var(--soft)}.model h6{margin:14px 0 2px;font-size:15px;color:var(--soft)}.model h6+p{margin-top:0}
+.ql:has(>.qlg){padding-top:22px}
+/* the same menu spacing on all five subject sites */
+#top nav{gap:0 14px}#top nav a{flex:none}@media(max-width:860px){#top nav{overflow-x:auto;min-width:0}}
+@media(min-width:1101px){#top nav{font-size:16px}}
