@@ -5,7 +5,7 @@ topic('equality',{lead:'How far women and disabled people have come, and why Chr
 1882 | Married women can own their own property.
 1918 | Women over 30 with some property can vote. In **1928** women get the vote at 21, the same as men.
 1970 | The **Equal Pay Act**: men and women must be paid the same for the same work.
-1975 | The **Sex Discrimination Act** makes it illegal to treat people unfairly at work because of their sex.
+1975 | The **Sex Discrimination Act** makes it illegal to treat people unfairly because of their sex at work, in education or when they buy goods and services.
 2010 | The **Equality Act** brings all these laws together.
 >>
 ### Is it equal now?

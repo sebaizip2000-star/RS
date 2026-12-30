@@ -24,7 +24,7 @@ These figures come from Amnesty International. More countries give up the death 
 @scale Christian views on the death penalty | Never | Sometimes right <<
 Quakers | 3 | There is “that of God” in every person. They have opposed it for centuries.
 Catholic Church | 8 | “Inadmissible” in all cases. The teaching was changed in 2018.
-Church of England | 15 | Its Synod has opposed it. It says that the state can protect people in other ways.
+Church of England | 15 | Its bishops voted to end it in the 1960s, and in 1988 Anglican bishops from around the world called for an end to it everywhere.
 Some evangelicals, especially in the USA | 85 | God gives rulers the right to punish murder with death.
 >>
 ### The same Bible, read in two ways

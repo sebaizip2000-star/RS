@@ -132,10 +132,10 @@ M. Show how it helps to bring peace. Answers that only named Martin Luther King 
 + Jesus’ example | for | He healed the man who was hurt at his arrest and taught, “Love your enemies”.
 + Life is sacred | for | “You shall not murder”. Every enemy is made in God’s image.
 + Protecting others | against | Augustine said that love may mean using force to defend the innocent.
-+ Hard cases | against | Bonhoeffer was a pacifist, but he joined a plot against Hitler.
++ Hard cases | against | Bonhoeffer was a pacifist, but he had links with a plot against Hitler.
 J. Pacifism is closest to how Jesus lived. But “always” asks Christians to stand by while others are killed, so many follow it as an aim but allow rare exceptions.
 (a) Quakers would agree. Jesus taught his followers to “turn the other cheek” and refused to let them fight for him. As Christians are meant to follow his example, it seems clear that they should not use violence. This is a strong argument, because it is based on what Jesus did as well as on what he said.
-(a) However, Jesus was refusing to defend **himself**. Many Christians think that it is different when somebody else is in danger. Augustine argued that love for the innocent can sometimes require force. Dietrich Bonhoeffer believed in peace, but he came to think that failing to act against Hitler would be a greater sin. His example is hard to ignore, because he was not looking for an excuse to fight. Pacifism is therefore a good rule for Christians in their own lives, but “always” does not deal with cases where doing nothing would cost many innocent lives.
+(a) However, Jesus was refusing to defend **himself**. Many Christians think that it is different when somebody else is in danger. Augustine argued that love for the innocent can sometimes require force. Dietrich Bonhoeffer believed in peace, but he joined the resistance against Hitler, and had links with people who plotted to kill him. His example is hard to ignore, because he was not looking for an excuse to fight. Pacifism is therefore a good rule for Christians in their own lives, but “always” does not deal with cases where doing nothing would cost many innocent lives.
 - Defending **yourself** and defending **others** compared
 - The word “always”
 - A named example, weighed up

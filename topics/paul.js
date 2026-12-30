@@ -35,7 +35,7 @@ At first nearly all Christians were Jews. Paul said that **Gentiles** (people wh
 ## today | Why he matters today | C1.4c
 # Why he still matters
 - His letters are **read in church** almost every Sunday, and at many weddings.
-- **Luther** started the Reformation after reading Paul on faith (Romans 1:17). So he shaped all the Protestant Churches.
+- Paul’s words on faith (Romans 1:17) changed how **Luther** understood salvation, and this became the main idea of the Reformation. So Paul shaped all the Protestant Churches.
 - He is a model for **missionaries**.
 - His own story gives hope that **anyone can change**.
 - He kept going through beatings, shipwreck and prison. This encourages Christians who are persecuted now.

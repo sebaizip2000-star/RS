@@ -96,7 +96,7 @@ M. **Judge:** separate **knowing** what will happen from **deciding** it.
 - The killers were innocent of the crime
 - The killers had been chosen by God for this purpose
 - The killers should be set free at once
-> He asked for prison instead of execution, and the judge agreed.
+> He asked for prison instead of execution. The judge agreed, mainly because the killers were so young.
 ? What did John Calvin teach? @B1.4c
 = God has already chosen who will be saved
 - Good deeds earn a place in heaven
@@ -124,7 +124,7 @@ J. Predestination protects God’s power, but it makes it hard to call him just 
 - A reason why one side is stronger
 # 6 | Free will and responsibility @B1.4b
 (q) Explain why some people believe that humans are not completely free.
-(a) Some people are determinists. They believe that every choice is caused by things that came before it, such as genes and upbringing. For example, a child brought up with violence may become violent. The child did not choose this background, so the choices that come from it were not fully free. Clarence Darrow used this argument to save two murderers from execution.
+(a) Some people are determinists. They believe that every choice is caused by things that came before it, such as genes and upbringing. For example, a child brought up with violence may become violent. The child did not choose this background, so the choices that come from it were not fully free. Clarence Darrow used this argument in court in 1924 when he asked a judge not to execute two murderers.
 (a) Some Christians believe in predestination. John Calvin taught that God has already chosen who will be saved, because God is all-powerful and his plan cannot fail. This means that people cannot change their final fate, even if they make small choices in everyday life.
 - Two different reasons, each developed
 - Key words used accurately

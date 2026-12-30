@@ -12,7 +12,7 @@ Two different situations are easily confused.
 @q gen1-28 ps127
 ### Adoption and fostering
 **Adoption** makes a child a permanent, legal part of a new family. **Fostering** means caring for a child for a time, while their own family cannot.
-Christians often see both as ways to live out their faith. Joseph brought up Jesus as his own. St Paul says that Christians are **adopted** by God. **Home for Good** is a Christian charity that encourages people to adopt and foster.
+Christians often see both as ways to live out their faith. Joseph brought up Jesus as his own. St Paul says that Christians are **adopted** by God. **Safe Families and Home for Good** is a Christian charity that encourages people to adopt and foster. (Two charities joined in 2024, so you may see the shorter name **Home for Good**.)
 Some non-religious reasons are the same: every child needs a home. But adoption is a big commitment, and love alone may not be enough to help a child who has been hurt.
 
 ## help | Fertility treatment | B2.8b
@@ -64,7 +64,7 @@ M. A **religious** reason: people who are called to be priests, monks or nuns
 # Without children
 - Not able to have children: [[infertility]]. It is not a [[choice]].
 - Permanent new family: [[adoption]]. For a time: [[fostering]].
-- Christian charity: [[Home for Good]].
+- Christian charity: Safe Families and [[Home for Good]].
 # Treatment
 - Egg and sperm joined in a laboratory: [[IVF]].
 - Main Catholic objection: spare [[embryos]] are destroyed.
@@ -123,7 +123,7 @@ M. A **religious** reason: people who are called to be priests, monks or nuns
 + Other ways to help | against | They can foster, give money or support other families.
 J. Religious people should make sure that children in need are cared for. That does not mean that each of them must adopt.
 (a) Christians have good reasons to agree. The Bible says that caring for orphans is part of true religion, and St Paul describes Christians as adopted by God. So a couple who adopt are copying what God has done for them. This is a strong religious argument, because it goes to the heart of the faith instead of resting on one rule.
-(a) However, “should” suggests a duty for all, and this causes problems. Children who need adopting have often been badly hurt, and they need parents with time and patience. If someone adopted only out of duty, the child might suffer again. Christians can obey the same teaching by fostering, or by giving to a charity such as Home for Good. Atheists would add that anyone can be a good adoptive parent, so there is no reason to expect it only of religious people. For these reasons adoption is a fine choice for some, but not a duty for all.
+(a) However, “should” suggests a duty for all, and this causes problems. Children who need adopting have often been badly hurt, and they need parents with time and patience. If someone adopted only out of duty, the child might suffer again. Christians can obey the same teaching by fostering, or by giving to a charity such as Safe Families and Home for Good. Atheists would add that anyone can be a good adoptive parent, so there is no reason to expect it only of religious people. For these reasons adoption is a fine choice for some, but not a duty for all.
 - The word **should** weighed up
 - The child’s needs considered
 - Religious teaching applied

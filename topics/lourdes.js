@@ -4,7 +4,7 @@ topic('lourdes',{lead:'Your third place of pilgrimage: a small French town that 
 **Lourdes** is a town in the south-west of **France**, near the Pyrenees mountains.
 @steps What happened in 1858
 11 February | **Bernadette Soubirous**, a poor girl of **14**, is collecting firewood. She sees a lady in white in a cave, or **grotto**, by the river.
-25 February | The lady tells her to dig in the ground. A **spring** of water appears. It still flows today.
+25 February | The lady tells her to drink and wash at a **spring**. Bernadette sees only mud, so she scrapes the ground, and water comes up. It still flows today.
 2 March | She asks for a **chapel** to be built, and for people to come in **procession**.
 25 March | She says who she is: “I am the **Immaculate Conception**.” This is a title of the Virgin Mary.
 16 July | The last of **18** appearances.
@@ -25,7 +25,7 @@ Volunteers push the wheelchairs. At Lourdes sick and disabled people come **firs
 ## important | Why it matters | C2.2d
 # Why is Lourdes important?
 @stats <<
-4 million | visitors a year, roughly
+3 million | visitors a year, roughly
 72 | healings that the Church has officially called miracles
 18 | appearances of Mary to Bernadette
 >>
@@ -69,14 +69,14 @@ M. Look at **all** and **should**
 - Girl who saw Mary: [[Bernadette Soubirous]], aged [[14]], in [[1858]].
 - Number of appearances: [[18]].
 - What Mary called herself: the [[Immaculate Conception]].
-- What appeared when Bernadette dug: a [[spring]].
+- What appeared when Bernadette scraped the muddy ground: a [[spring]].
 # What pilgrims do
 - The cave: the [[Grotto]].
 - Each evening: the [[torchlight procession]] and the [[rosary]].
 - Bathe in or drink the [[water]].
 # Importance
 - Official miracles: [[72]].
-- Visitors: about [[4 million]] a year.
+- Visitors: about [[3 million]] a year.
 - A miracle must be sudden, complete, lasting and have no [[medical explanation]].
 # Attitudes
 - Mostly important to [[Catholics]].
@@ -94,7 +94,7 @@ M. Look at **all** and **should**
 - It is required for all Catholics
 - They believe that it will make them members of the Church
 - It is part of the Hajj
-> The spring appeared when Bernadette dug in the ground.
+> The spring appeared when Bernadette scraped at the muddy ground.
 ? How does the Church decide that a healing is a miracle? @C2.2d
 = Doctors study it first, and then a bishop decides
 - The person says that they feel better
