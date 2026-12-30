@@ -73,13 +73,13 @@ M. Show that you know the **difference** between the two words
 ? What is a sin of omission? @B3.4a
 = Failing to do something you should do
 - A sin that you forget
-- A very serious sin
+- Doing something wrong without being seen
 - A sin with no victim
 > The people who walked past in the Good Samaritan are an example.
 ? When do many Christians think that it is right to break the law? @B3.4a
 = When the law tells them to do something God forbids
 - When nobody will find out
-- When the fine is small
+- When they think that the police are unlikely to catch them
 - When they are angry with the government
 > They use Acts 5:29. King is a good example.
 ? How may upbringing cause crime? @B3.4b
@@ -91,14 +91,14 @@ M. Show that you know the **difference** between the two words
 ? What does Prison Fellowship’s Sycamore Tree course do? @B3.4c
 = It helps prisoners to face the harm they have done
 - It teaches prisoners to grow trees
-- It trains prison guards
+- It helps prisoners’ families to pay for visits and phone calls
 - It helps prisoners to escape punishment
 > It is named after the story of Zacchaeus.
 ? How do Street Pastors help to prevent crime? @B3.4c
 = By listening to people and calming trouble at night
 - By arresting people
 - By giving out fines
-- By closing pubs
+- By reporting everyone who has been drinking to the police
 > They have no police powers. They are church volunteers.
 `,exam:`
 # 12 | Is every crime a sin? @B3.4a

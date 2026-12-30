@@ -75,7 +75,7 @@ M. **Judge:** the **way** it is done may matter more than whether it is done
 ? What do exclusivists believe? @B4.4a
 = Only one religion is true and leads to salvation
 - All religions are equally true
-- No religion is true
+- Many religions are different ways to the same God
 - God saves only priests
 > They often use John 14:6.
 ? Which view did Karl Rahner support? @B4.4a
@@ -86,7 +86,7 @@ M. **Judge:** the **way** it is done may matter more than whether it is done
 > He called good people of other faiths “anonymous Christians”.
 ? What is a common criticism of pluralism? @B4.4a
 = Religions make claims that cannot all be true
-- It is too strict
+- It says that only Christians can go to heaven
 - It is found only in the Old Testament
 - It says that nobody can be saved
 > Christians and Muslims disagree on who Jesus was, for example.
@@ -94,17 +94,17 @@ M. **Judge:** the **way** it is done may matter more than whether it is done
 = Jesus’ command to make disciples of all nations
 - The commandment not to murder
 - A law about charities
-- The Pope’s election
+- The meeting that decided which books belong in the Bible
 > It is in Matthew 28:19.
 ? Why might someone say that converting others is wrong? @B4.4b
 = It can suggest that their beliefs are worthless
 - It is against UK law
 - Jesus told people not to do it
-- It never works
+- Jesus told his followers to keep their faith secret
 > Many Christians now share their faith through how they live.
 ? What does ecumenism mean? @B4.4c
 = Work to unite different Christian Churches
-- Work between different religions
+- Work to help different religions live in peace
 - Study of the environment
 - Belief that all faiths are false
 > Work between religions is called interfaith.

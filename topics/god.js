@@ -71,7 +71,7 @@ M. Do **not** write about heaven. This was the weakest answer on the 2025 paper.
 `,quiz:`
 ? What does “ultimate reality” mean? @B1.5a
 = What is most real, and what everything depends on
-- Life after death
+- The new life that Christians hope for after death
 - The end of the world
 - A very real dream
 > Writing about heaven here is a common mistake.
@@ -89,13 +89,13 @@ M. Do **not** write about heaven. This was the weakest answer on the 2025 paper.
 > Father, Son and Holy Spirit.
 ? Why might someone argue that there can only be one God? @B1.5b
 = Two all-powerful beings could block each other
-- One God is easier to draw
+- Most people in the world believe in only one God
 - The Bible never mentions other gods
 - Three is an unlucky number
 > If one can stop the other, then the other is not almighty.
 ? How do many Hindus understand their gods and goddesses? @B1.5b
 = As forms of one reality, Brahman
-- As enemies of each other
+- As people who were turned into gods
 - As humans who became kings
 - As three persons of the Trinity
 > So “polytheism” is too simple a label.

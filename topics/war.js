@@ -84,41 +84,41 @@ M. Say **how** the cause led to fighting. “Religion” alone is not enough
 = Two armed forces fighting for power
 - A foreign invasion
 - A dispute between two religions
-- A shortage of oil
+- An invasion by a neighbouring country
 > The army and the Rapid Support Forces had shared power before.
 ? Which three conditions did Aquinas give for a just war? @B3.1b
 = Authority, cause and intention
 - Success, speed and strength
 - Peace, prayer and patience
-- Money, weapons and allies
+- Last resort, proportion and success
 > The others were added later.
 ? What does “proportion” mean in Just War theory? @B3.1b
 = The harm must not be greater than the good
 - Both armies must be the same size
 - Everyone must take a turn to fight
-- The war must be short
+- Both sides must have the same number of soldiers
 > It is very hard to meet with modern weapons.
 ? What was a holy war? @B3.1c
 = A war fought in God’s name for a religious goal
 - A war with no deaths
 - A war fought only by priests
-- A war that met all the Just War conditions
+- A war that met every one of the Just War conditions
 > The Crusades are the best-known Christian example.
 ? What is passive resistance? @B3.1c
 = Opposing evil without using violence
-- Doing nothing at all
+- Refusing to have any opinion about politics
 - Waiting for God to act
 - Fighting only in self-defence
 > Martin Luther King used boycotts and marches.
 ? Why do many Christians say that nuclear weapons can never be just? @B3.1d
 = They kill civilians and soldiers alike
 - They are too heavy
-- They are too old
+- They cost more money than any other weapon
 - Only one country has them
 > They also fail the test of proportion.
 ? What is terrorism? @B3.1d
 = Violence meant to frighten people for a cause
-- Any war between countries
+- A war between two countries over land or power
 - A crime for money
 - A peaceful protest
 > Its targets are usually ordinary people.

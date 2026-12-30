@@ -62,7 +62,7 @@ M. Say what **charity** means before you argue about it
 `,quiz:`
 ? What was the rich man’s fault in the story of Lazarus? @B4.5a
 = He ignored the poor man at his gate
-- He stole from Lazarus
+- He stole the land that belonged to Lazarus
 - He killed Lazarus
 - He gave away too much
 > It is an example of a sin of omission.
@@ -76,7 +76,7 @@ M. Say what **charity** means before you argue about it
 = It can make a country depend on others
 - Nobody is poor any more
 - The Bible forbids giving
-- Aid always arrives
+- It teaches people new skills for work
 > Supporters say that long-term aid avoids this.
 ? What is the difference between charity and justice? @B4.5b
 = Charity meets needs now, and justice changes the causes
@@ -86,7 +86,7 @@ M. Say what **charity** means before you argue about it
 > Giving food is charity. Campaigning for fair wages is justice.
 ? Which is an example of long-term aid? @B4.5b
 = Training farmers and digging wells
-- Sending tents after an earthquake
+- Flying in tents after an earthquake
 - Dropping food parcels
 - Giving out blankets
 > The others are emergency aid.

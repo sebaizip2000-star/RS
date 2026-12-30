@@ -81,13 +81,13 @@ M. Do not write mainly about the death penalty. That is a different topic
 > The offender makes up for the harm by helping the community.
 ? What do the figures on short prison sentences suggest? @B3.5b
 = Most people released from them offend again within a year
-- Hardly anyone offends again
+- Longer sentences lead to more reoffending than short ones do
 - They reform more people than long sentences do
 - They are cheaper than a fine
 > The rate was about 67% for sentences under 12 months.
 ? What is one criticism of fines? @B3.5b
 = They hurt poor people more than rich people
-- They take many years
+- They cost the country more than prison does
 - They split up families
 - They cannot be used for any crime
 > A rich person may hardly notice.
@@ -100,7 +100,7 @@ M. Do not write mainly about the death penalty. That is a different topic
 ? Can a Christian forgive someone who still goes to prison? @B3.5c
 = Yes, because forgiveness does not cancel justice
 - No, because forgiveness means no punishment
-- No, because only God can forgive
+- No, because a Christian must ask for them to be released
 - Yes, but only after they are released
 > Pope John Paul II forgave the man who shot him.
 `,exam:`

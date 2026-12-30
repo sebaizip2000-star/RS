@@ -77,13 +77,13 @@ M. For “Everyone deserves human rights”, test a hard case, such as a murdere
 > The UN wrote it after the Second World War.
 ? What is the main Christian reason for human rights? @B4.1a
 = Everyone is made in God’s image
-- Everyone obeys the law
+- Everyone can choose to become a Christian
 - Everyone goes to church
 - Everyone is equally clever
 > That gives every person the same dignity.
 ? What does equality before the law mean? @B4.1a
 = The same laws and a fair trial for everyone
-- Everyone earns the same
+- A rule that nobody may ever criticise the law
 - Everyone must agree with the law
 - Judges can choose whom to punish
 > Wealth and position should make no difference.
@@ -95,7 +95,7 @@ M. For “Everyone deserves human rights”, test a hard case, such as a murdere
 > Parliament ended the British slave trade in 1807.
 ? Why was Óscar Romero killed? @B4.1b
 = He spoke out for the poor in El Salvador
-- He led an army
+- He gave guns to people who were fighting the army
 - He supported apartheid
 - He refused to become a priest
 > He was shot while saying Mass in 1980.
@@ -103,7 +103,7 @@ M. For “Everyone deserves human rights”, test a hard case, such as a murdere
 = Freedom from torture
 - Freedom of speech
 - Freedom of movement
-- Privacy
+- Freedom to protest in public
 > The others can be limited by law for a good reason.
 `,exam:`
 # 12 | Does everyone deserve human rights? @B4.1c, B4.1a

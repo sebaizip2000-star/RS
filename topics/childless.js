@@ -93,24 +93,24 @@ M. A **religious** reason: people who are called to be priests, monks or nuns
 ? Why does the Catholic Church oppose IVF? @B2.8b
 = Embryos may be destroyed, and conception is separated from sex
 - It is too expensive
-- It always fails
+- It allows couples to have more children than they can afford to feed
 - It is used only by unmarried couples
 > The Church teaches that life must be protected from conception.
 ? What does “designer babies” refer to? @B2.8b
 = Choosing a baby’s features through its genes
 - Dressing babies in expensive clothes
 - Babies who are adopted from abroad
-- Babies born through surrogacy
+- Giving birth in a hospital with the latest technology
 > Many people accept gene treatment for disease but not for looks.
 ? Which method of family planning do Catholics accept? @B2.8c
 = Avoiding sex on fertile days
 - The pill
-- Condoms
+- Using condoms, but only in marriage
 - Sterilisation
 > This is natural family planning.
 ? Which is a Christian argument against celibacy? @B2.8d
 = Genesis says that it is not good for the man to be alone
-- Jesus was single
+- St Paul said that it is good for unmarried people to stay single
 - St Paul thought it was good to be single
 - It gives more time to serve others
 > The others are arguments for it.

@@ -101,14 +101,14 @@ Christians believe that animals are part of God’s good creation, so cruelty is
 > Genesis 2:15 puts people in the garden to take care of it.
 ? What is speciesism? @B1.1c
 = Unfair treatment of animals because of their species
-- The belief that God made each species
+- The belief that humans must care for every species
 - The study of how species change
 - The loss of species from the planet
 > Peter Singer compares it to racism.
 ? Why do most Christians put humans above animals? @B1.1c
 = Only humans are made in God’s image
 - Animals cannot feel any pain
-- Animals were not made by God
+- Animals were created after human beings
 - The Bible never mentions animals
 > Animals are still part of a good creation, so cruelty is wrong.
 `,exam:`

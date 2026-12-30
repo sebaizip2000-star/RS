@@ -263,7 +263,7 @@ u The angel’s message to the shepherds. Links Christmas to salvation.
 t She … laid him in a feeding trough, because **there was no room for them in the inn**.
 u God chose to be born poor, so Christians should care about the poor.
 = emmanuel | q | The Gospel writers | Matthew 1:23 | jesus,worship | christmas,jesus
-t They shall call his name Immanuel; which is, being interpreted, “**God with us**.”
+t They shall call his name Immanuel; which is, being interpreted, ‘**God with us**.’
 u What Christmas means in three words.
 = allsinned | q | St Paul | Romans 3:23 | human | sin,punishment
 t For **all have sinned, and fall short of the glory of God**.

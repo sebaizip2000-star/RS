@@ -66,14 +66,14 @@ Christians reply that people in every age and place have asked it, and that this
 `,quiz:`
 ? What is the Kingdom of God? @B2.2a
 = God’s rule, where people live as God wants
-- A country in the Middle East
+- The part of heaven where angels live with God
 - Another name for the Church building
 - The place where people wait after death
 > It has begun, but it is not complete.
 ? What does salvation mean? @B2.2a
 = Being saved from sin and brought to God
 - Being rescued from danger at sea
-- Saving money for the poor
+- Being good enough to deserve a place in heaven
 - Being born into a Christian family
 > Christians believe that Jesus made it possible.
 ? What did Luther teach about salvation? @B2.2b
@@ -90,7 +90,7 @@ Christians reply that people in every age and place have asked it, and that this
 > It is James 2:17.
 ? What did Sartre believe about purpose? @B2.2c
 = People have to create their own
-- God gives one to each person
+- God gives a purpose to each person
 - It is written in the stars
 - It is decided by karma
 > He did not believe in God, so nobody else could decide it for us.
@@ -98,7 +98,7 @@ Christians reply that people in every age and place have asked it, and that this
 = It takes time away from living well and helping others
 - It has a simple answer
 - It is only asked by children
-- The Bible forbids it
+- It can be answered only by people who have studied philosophy
 > Christians say that the answer shapes how you live.
 `,exam:`
 # 12 | Does life need God to have meaning? @B2.2c

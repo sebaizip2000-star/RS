@@ -82,32 +82,32 @@ M. **Judge:** separate **knowing** what will happen from **deciding** it.
 ? Why do many Christians say that God gave people free will? @B1.4a
 = Love only counts if it is freely given
 - God did not know what they would do
-- God wanted people to sin
+- God could not stop people from doing as they liked
 - God could not control them
 > Forced love would not be love.
 ? What does determinism claim? @B1.4b
 = Every choice is caused by what came before
 - God chooses who goes to heaven
 - People should be determined to succeed
-- Nothing has a cause
+- God has decided who will go to heaven
 > It is about causes, not about God’s plan.
 ? What did Clarence Darrow argue in 1924? @B1.4b
 = The killers were shaped by causes they did not choose
 - The killers were innocent of the crime
-- The killers had been chosen by God
+- The killers had been chosen by God for this purpose
 - The killers should be set free at once
 > He asked for prison instead of execution, and the judge agreed.
 ? What did John Calvin teach? @B1.4c
 = God has already chosen who will be saved
 - Good deeds earn a place in heaven
 - Everyone will be saved in the end
-- God does not know the future
+- Everyone can choose to accept God’s grace
 > This is predestination.
 ? How can someone who believes in predestination explain living a good life? @B1.4c
 = It is a sign of being chosen, and a way to thank God
 - It changes God’s decision
 - It is not worth the effort
-- It earns salvation
+- It persuades God to change the decision that was made
 > Pearson has set exactly this question.
 `,exam:`
 # 12 | Does God decide our fate? @B1.4c, B1.4a

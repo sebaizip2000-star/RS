@@ -80,37 +80,37 @@ Suffering can push people in either direction. Some give up their faith. Others 
 > Nature causes it, not a human choice.
 ? Why does natural evil raise harder questions for Christians than moral evil? @B1.7a
 = It cannot be blamed on human choices
-- It never hurts anyone
+- It hurts more people than moral evil does
 - It is always a punishment
 - It is caused by the Church
 > So the question turns to the God who made nature.
 ? Why does suffering seem to clash with belief in God? @B1.7b
 = A loving and powerful God would want to stop it, and could
 - The Bible never mentions suffering
-- Christians never suffer
+- The Bible promises that people who believe in God will never suffer
 - God is not said to be powerful
 > Hume used this problem as an argument against belief.
 ? What did St Irenaeus teach about suffering? @B1.7c
 = It helps people to grow into God’s likeness
 - It is a lack of good caused by the Fall
-- It is not real
+- It came into the world because of Adam and Eve
 - It proves that God does not exist
 > Augustine is the one who linked it to the Fall.
 ? How did St Augustine explain evil? @B1.7c
 = As a lack of good that came through the misuse of free will
 - As something God created to teach us
-- As a gift
+- As a power equal to God that has always been fighting against him
 - As an equal rival to God
 > God made everything good, so evil is what is missing.
 ? What is the weakness of the free will explanation? @B1.7c
 = It does not explain natural disasters
-- It does not explain murder
+- It does not explain why people commit murder
 - It denies that God exists
 - It says that people never sin
 > Nobody chooses an earthquake.
 ? What did Maximilian Kolbe do? @B1.7d
 = He gave his life to save another prisoner
-- He wrote a theodicy
+- He wrote a book about why God allows evil
 - He founded a hospice
 - He argued that evil does not exist
 > Christians see in him the love that Jesus showed.

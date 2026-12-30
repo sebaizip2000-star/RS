@@ -81,37 +81,37 @@ Agnostics say that the evidence is balanced, or that God would be beyond human u
 > Paley said that nature’s complex parts need a designer.
 ? What is the main idea of the causation argument? @B1.6a
 = There must be a first cause of everything
-- Nature is beautiful
+- The world is so complex that it must have been designed
 - People have a sense of right and wrong
 - Many people believe in God
 > Aquinas said that this first cause is God.
 ? Which discovery is the strongest challenge to Paley? @B1.6a
 = Evolution by natural selection
-- Gravity
+- The Earth moving round the Sun
 - The printing press
 - The age of the Bible
 > It explains complex life without a designer.
 ? What is a conversion? @B1.6b
 = A change of heart that leads to faith
-- A type of baptism
+- A feeling of peace that lasts for one service
 - An argument for God
 - A miracle of healing
 > St Paul’s on the road to Damascus is the most famous.
 ? How might a critic explain belief that comes from upbringing? @B1.6b
 = People believe what their family and culture taught them
 - Children cannot be baptised
-- Parents always tell lies
+- People choose a religion only after studying all of them carefully
 - Nobody is brought up as a Christian
 > Christians answer that this does not show whether the belief is true.
 ? What does an agnostic believe? @B1.6c
 = We do not or cannot know whether God exists
-- There is definitely no God
+- There is definitely no God, because science has shown it
 - There are many gods
 - God exists but does not care
 > An atheist says that there is no God.
 ? Which is a common reason for atheism? @B1.6c
 = The amount of suffering in the world
-- The beauty of nature
+- The way in which living things seem to be designed
 - The need for a first cause
 - The experience of prayer
 > The others are used to support belief.

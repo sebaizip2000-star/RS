@@ -81,18 +81,18 @@ M. If it asks about women’s role in **religion**, use ordination and Galatians
 ? What did the Equal Pay Act of 1970 say? @B4.2a
 = Men and women must be paid the same for the same work
 - Everyone must earn the same
-- Women may vote
+- Employers must hire the same number of men and women for each job
 - Women must work
 > A pay gap still exists, partly because of the kinds of jobs that people do.
 ? What is gender bias? @B4.2a
 = Favouring one sex over the other
 - Treating everyone equally
-- A belief about God
+- Believing that men and women are equal
 - A type of marriage
 > It can be found in work, school and religion.
 ? Why does the Catholic Church ordain only men? @B4.2b
 = Jesus chose men as apostles, and the priest represents him
-- Women are not allowed in church
+- St Peter wrote that women should never speak or pray in church
 - The law of the country requires it
 - Women do not want to be priests
 > Catholics say that this does not make women less important.
@@ -104,14 +104,14 @@ M. If it asks about women’s role in **religion**, use ordination and Galatians
 > The first woman bishop came in 2015.
 ? What did Jesus say about the man who was born blind? @B4.2c
 = His blindness was not a punishment for sin
-- His parents had sinned
+- His parents had sinned before he was born
 - He would never be healed
 - He should hide it
 > It is a key text for respecting disabled people.
 ? What must employers do under the Equality Act? @B4.2c
 = Make reasonable adjustments for disabled workers
 - Employ only disabled people
-- Pay disabled workers less
+- Give disabled workers easier jobs and a lower salary
 - Close buildings that have steps
 > A ramp or special software are examples.
 `,exam:`

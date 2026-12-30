@@ -93,20 +93,20 @@ Many non-religious people support hospices for the same practical reasons. Some 
 `,quiz:`
 ? Why do Christians say that life is sacred? @B2.3a
 = It is given by God, and people carry his image
-- Life is short
+- They are the only creatures that God made on the sixth day
 - The law protects it
 - Humans are the strongest animals
 > That is what sanctity of life means.
 ? What does “quality of life” ask? @B2.3a
 = How good life is for the person living it
-- How long a person will live
+- How much a person’s life has cost society
 - How holy a person is
 - How rich a person is
 > It is often used to support choice at the end of life.
 ? What does the Abortion Act 1967 say about most abortions? @B2.3b
 = They are allowed up to 24 weeks, if two doctors agree
 - They are allowed up to birth for any reason
-- They are always illegal
+- They are allowed up to 12 weeks, if the father agrees too
 - They need a judge’s permission
 > There are later exceptions, for example if the woman’s life is in danger.
 ? What is the Catholic view of when life must be protected? @B2.3b
@@ -117,19 +117,19 @@ Many non-religious people support hospices for the same practical reasons. Some 
 > So the Church teaches that abortion is always wrong.
 ? What is voluntary euthanasia? @B2.3c
 = Ending a person’s life because they ask for it
-- Ending a life without asking
+- Ending a person’s life because their family asks for it
 - Turning down extra treatment
 - Working in a hospice for free
 > It is illegal in the UK.
 ? What is the “slippery slope” argument? @B2.3c
 = Allowing it for a few could put pressure on many others
-- People become ill very quickly
+- People who are ill become weaker more quickly than doctors expect
 - Doctors cannot be trusted at all
 - Pain always gets worse
 > Critics worry most about people who feel that they are a burden.
 ? What do hospices do? @B2.3d
 = Care for dying people and control their pain
-- Help people to end their lives
+- Help people to end their lives without any pain
 - Try to cure every illness
 - Look after orphans
 > Many Christians see them as the best answer to calls for euthanasia.

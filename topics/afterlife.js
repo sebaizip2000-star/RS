@@ -81,30 +81,30 @@ M. **Against:** atheists say that there is no paradise
 ? What do Catholics believe about purgatory? @B2.1a
 = People on the way to heaven are made pure there
 - It is another word for hell
-- People are reborn there
+- People who died without faith are given a second chance there
 - It gives unbelievers a second chance
 > Most Protestants do not accept it.
 ? What does a cyclical view of life mean? @B2.1b
 = Birth, death and rebirth, many times
 - One life followed by judgement
-- No life after death
+- Birth, death and then judgement by God for ever
 - Living for ever in the same body
 > Hindus, Sikhs and Buddhists see life in this way.
 ? How does resurrection differ from immortality of the soul? @B2.1b
 = The person dies and is given life again
 - The soul moves into an animal
-- The body never dies
+- The soul leaves the body and is born in another person
 - Only Jesus can have it
 > Immortality means that the soul never dies at all.
 ? Which argument might an atheist use? @B2.1c
 = The mind depends on the brain, which stops at death
-- Good people must be rewarded somewhere
+- Death is unfair, so good people must be rewarded elsewhere
 - Near-death patients describe a light
 - Jesus appeared to his followers
 > The others are used to support belief.
 ? How did Karl Marx criticise belief in heaven? @B2.1c
 = It stops the poor from demanding a better life now
-- It makes people too happy
+- It makes people too afraid of hell to enjoy their lives
 - It costs too much
 - It is not in the Bible
 > Christians reply that their faith has often driven them to fight injustice.

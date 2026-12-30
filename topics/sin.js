@@ -68,7 +68,7 @@ Quote the first one carefully. It is the **love** of money that Paul blames, not
 ? What did St Augustine teach about original sin? @B1.3a
 = Everyone inherits a damaged nature from Adam
 - Only the first humans ever sinned
-- Babies choose to sin
+- Babies choose to sin as soon as they are born
 - Sin does not exist
 > So people are born with a pull towards wrongdoing.
 ? What did St Paul say is a root of all kinds of evil? @B1.3a
@@ -80,13 +80,13 @@ Quote the first one carefully. It is the **love** of money that Paul blames, not
 ? Why do Humanists avoid the word “sin”? @B1.3a
 = They do not believe in a God to disobey
 - They think that nothing is wrong
-- They believe that people are perfect
+- They believe that people cannot help what they do
 - They think that it is a legal word
 > They still believe in right and wrong.
 ? What is repentance? @B1.3b
 = Being sorry and meaning to change
 - Paying a fine
-- Being punished by a court
+- Being punished for something you have done
 - Forgetting what you did
 > It is more than saying sorry.
 ? What do Christians call God’s help that nobody can earn? @B1.3b
@@ -97,7 +97,7 @@ Quote the first one carefully. It is the **love** of money that Paul blames, not
 > They believe that grace makes it possible to overcome sin.
 ? How does the Good Samaritan show responsibility? @B1.3c
 = People can be to blame for failing to act
-- Only violent people are to blame
+- People are to blame only when they use violence
 - Nobody is responsible for strangers
 - Priests always do the right thing
 > The priest and the Levite walked past on the other side.
@@ -105,7 +105,7 @@ Quote the first one carefully. It is the **love** of money that Paul blames, not
 = Old enemies such as France and Germany made lasting peace
 - There have been wars in every century
 - People are born with original sin
-- Resources are limited
+- Countries will always compete for land, oil, water and minerals
 > The others are used to argue that it is inevitable.
 `,exam:`
 # 12 | Will humans always sin? @B1.3b

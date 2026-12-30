@@ -79,7 +79,7 @@ M. Explain each one. A list of short reasons stops at **4 marks out of 6**.
 = Brain injuries can change a personality
 - People feel guilty when they lie
 - Some people report leaving their body
-- Jesus spoke about the soul
+- People who nearly died describe seeing a light
 > It suggests that who we are depends on the brain.
 ? What does a physicalist believe? @B1.2c
 = Only the physical world is real
@@ -91,7 +91,7 @@ M. Explain each one. A list of short reasons stops at **4 marks out of 6**.
 = Science only studies physical things, so it cannot rule out others
 - Science has found the soul
 - The brain does nothing
-- Bodies are evil
+- Science has already shown that the soul exists, but it cannot see it yet
 > Not finding a soul with physical tools does not show that there is none.
 `,exam:`
 # 12 | Are humans only physical? @B1.2c

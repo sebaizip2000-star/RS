@@ -93,11 +93,11 @@ M. Do not say that all Christians agree
 = God gives the couple grace through it
 - It is written in the law of the land
 - It can be ended at any time
-- It takes place on a Sunday
+- It is one of the Ten Commandments of Moses
 > So it is more than a contract.
 ? What does a civil partnership give a couple? @B2.5b
 = The same legal rights as marriage
-- A church blessing
+- A religious blessing without a legal contract
 - A trial marriage for one year
 - Only the right to live together
 > It has no religious meaning.
@@ -105,13 +105,13 @@ M. Do not say that all Christians agree
 = The verse before tells both to be subject to each other
 - St Paul was married, so he was joking
 - It is from the Old Testament
-- It only applies to priests
+- The word “husbands” in this verse really means “priests”
 > That verse is Ephesians 5:21.
 ? What is adultery? @B2.5c
 = Sex between a married person and someone they are not married to
 - Living together before marriage
 - Marrying for a second time
-- Having no children
+- Two people who are not married living together in the same house
 > It is forbidden in the Ten Commandments.
 ? Why might a Christian couple live together first? @B2.5c
 = They see it as a step towards marriage

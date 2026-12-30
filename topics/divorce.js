@@ -70,31 +70,31 @@ M. Writing only about divorce or annulment misses the question. This lost many m
 `,quiz:`
 ? What is an annulment? @B2.6a
 = A ruling that there was never a true marriage
-- A quick divorce
+- A legal agreement to live in separate homes
 - A second wedding
 - A blessing for a new couple
 > The Catholic Church uses it. It is not “Catholic divorce”.
 ? Why does the Catholic Church not allow divorced people to marry again in church? @B2.6a
 = It believes that the first marriage still exists
 - It thinks that weddings are too expensive
-- The law of the country forbids it
+- It believes that divorced people can no longer be Catholics
 - It wants people to have fewer children
 > Jesus said that people must not separate what God has joined.
 ? What does the Church of England allow? @B2.6a
 = Remarriage in church, if the priest agrees
-- Remarriage only after an annulment
+- Remarriage in church, but only after an annulment
 - No remarriage at all
 - Remarriage only for clergy
 > This has been its policy since 2002.
 ? What does no-fault divorce mean? @B2.6b
 = Nobody has to prove that the other did wrong
-- Nobody has to pay
+- The judge decides that both of them are to blame
 - The couple were never married
 - Both people must be guilty
 > It began in England and Wales in 2022.
 ? Why might a non-religious person support divorce? @B2.6b
 = It can be better than living in an unhappy home
-- God forgives mistakes
+- A second marriage can be a sign of God’s forgiveness
 - Marriage is a sacrament
 - Vows are made before God
 > The other answers depend on belief in God.
@@ -102,7 +102,7 @@ M. Writing only about divorce or annulment misses the question. This lost many m
 = They no longer live with constant arguments
 - They always see both parents every day
 - They have more money
-- They never feel sad
+- They have twice as much time with both parents
 > Effects can be good as well as bad.
 `,exam:`
 # 12 | Should Christians accept divorce? @B2.6a

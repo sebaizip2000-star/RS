@@ -79,23 +79,23 @@ M. “Teach people that racism is wrong” is a simple point. Say what would be 
 = “He made from one blood every nation of men”
 - “An eye for an eye”
 - “Honour your father and your mother”
-- “It is finished”
+- “Render to Caesar the things that are Caesar’s”
 > It is from Acts 17:26.
 ? Why did Jesus choose a Samaritan as the hero of his story? @B4.3a
 = His listeners looked down on Samaritans
 - Samaritans were famous doctors
-- Samaritans were Romans
+- Samaritans were the leaders of the Temple
 - He was a Samaritan himself
 > It showed that a neighbour can be from any group.
 ? What is a multi-ethnic society? @B4.3b
 = One with people of many races and cultures
-- One with many religions
+- One with people of many religions and none
 - One with many political parties
 - One with no laws on race
 > Many religions make it multi-faith.
 ? Which is a benefit of a multi-ethnic society? @B4.3b
 = It brings a wide range of skills and ideas
-- Everyone speaks the same language
+- Everyone follows the same customs and language
 - People never disagree
 - Nobody needs to work
 > The NHS is a good example.
@@ -108,7 +108,7 @@ M. “Teach people that racism is wrong” is a simple point. Say what would be 
 ? Why did Martin Luther King use non-violent protest? @B4.3c
 = He wanted to win over his opponents, not to destroy them
 - He thought that racism was not serious
-- He was told to by the government
+- He thought that the government would arrest anyone who used violence
 - He did not want anyone to notice
 > It came from Jesus’ teaching about loving enemies.
 `,exam:`

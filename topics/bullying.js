@@ -63,36 +63,36 @@ M. Christian teaching supports **both**: justice for the victim, and forgiveness
 = It is usually repeated and aimed at someone who cannot easily defend themselves
 - It always involves hitting
 - It only happens at school
-- It is always an accident
+- It is always against the law, even when nobody has been hurt at all
 > The imbalance of power is important.
 ? Which is an example of emotional bullying? @B3.3a
 = Leaving someone out on purpose
 - Punching someone
 - Stealing a phone
-- Losing a game
+- Pushing someone over in a corridor
 > It leaves no mark, but it can do lasting harm.
 ? How might prejudice lead to bullying? @B3.3a
 = A person is picked on for being different
 - A person is chosen for a team
 - A person wants more friends
-- A person has been praised
+- A person copies violence that they have seen at home
 > Race, disability and sexuality are common targets.
 ? Which teaching best shows that a bystander should act? @B3.3b
 = The Parable of the Good Samaritan
 - The Parable of the Sower
 - The story of Noah
-- The Ten Plagues
+- The Parable of the Rich Man and Lazarus
 > Two people walked past, and Jesus did not praise them.
 ? What is inclusion? @B3.3b
 = Making sure that everyone can belong
-- Punishing everyone equally
+- Making sure that everyone behaves in the same way
 - Letting only some people join
 - Treating nobody as special
 > It removes one of the causes of bullying.
 ? How does restorative justice work? @B3.3b
 = The bully faces the victim and tries to put things right
 - The bully is sent to prison
-- The victim takes revenge
+- The victim chooses a punishment, and the school has to carry it out
 - The victim moves to another school
 > It fits with Christian teaching on forgiveness and change.
 `,exam:`

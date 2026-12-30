@@ -77,12 +77,12 @@ M. Choose two reasons that are clearly different
 ? What is the strongest practical argument against the death penalty? @B3.6a
 = An innocent person might be executed
 - It is not mentioned in the Bible
-- Prisons are too empty
+- Life in prison would cost the country less money
 - It happens too quickly
 > The case of Timothy Evans shows this.
 ? What does the Catholic Church teach today? @B3.6b
 = The death penalty is never acceptable
-- It is right for every murder
+- The death penalty is right in rare cases
 - It is a choice for each priest
 - It is right only for terrorists
 > The Catechism was changed in 2018.
@@ -90,19 +90,19 @@ M. Choose two reasons that are clearly different
 = “Whoever sheds man’s blood, his blood will be shed by man”
 - “Father, forgive them”
 - “Blessed are the peacemakers”
-- “Love your enemies”
+- “Whoever strikes you on your right cheek, turn to him the other also”
 > It is Genesis 9:6.
 ? Why might a Christian say that execution goes against mercy? @B3.6b
 = It takes away the chance to repent
 - It costs too much money
-- It is done in public
+- It lets the criminal escape a long time in prison
 - It is quicker than prison
 > Christians believe that anyone can turn back to God.
 ? Why do most Humanists oppose the death penalty? @B3.6c
 = Everyone has a right to life, and mistakes cannot be corrected
 - God alone may take a life
 - Jesus stopped an execution
-- The Catechism forbids it
+- The Bible says that all people carry the image of God their maker
 > The other answers are religious.
 `,exam:`
 # 12 | Should there be a death penalty? @B3.6a, B3.6b

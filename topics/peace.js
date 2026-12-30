@@ -81,7 +81,7 @@ M. Show how it helps to bring peace. Answers that only named Martin Luther King 
 ? What does shalom mean? @B3.2a
 = Complete peace and well-being
 - A short break in fighting
-- Victory in war
+- An agreement to stop fighting for a time
 - A prayer for the dead
 > It is more than the end of a war.
 ? What did Jesus do when his follower attacked a servant at his arrest? @B3.2a
@@ -99,12 +99,12 @@ M. Show how it helps to bring peace. Answers that only named Martin Luther King 
 ? What was a conscientious objector? @B3.2b
 = Someone who refused to fight because of their beliefs
 - A soldier who changed sides
-- A leader who started a war
+- Someone who fought in the war but later was sorry for it
 - A judge at a war crimes trial
 > Many were sent to prison in the First World War.
 ? What is reconciliation? @B3.2c
 = Rebuilding a broken relationship
-- Winning an argument
+- Deciding who was to blame
 - Punishing the guilty
 - Forgetting the past
 > Forgiveness can be one-sided. Reconciliation needs both sides.
@@ -112,18 +112,18 @@ M. Show how it helps to bring peace. Answers that only named Martin Luther King 
 = To bring out the truth and help the country to heal
 - To execute everyone who was guilty
 - To keep apartheid going
-- To write a new Bible
+- To make sure that every guilty person was sent to prison for life
 > It could grant an amnesty to people who confessed fully.
 ? What often stops the UN from acting? @B3.2d
 = A permanent member of the Security Council uses its veto
-- It has only five members
+- Countries at war are not allowed to be members of the UN any longer
 - It has no building
 - It cannot speak to governments at war
 > China, France, Russia, the UK and the USA each have one.
 ? How does Pax Christi work for peace? @B3.2d
 = By prayer, education and campaigning
 - By sending soldiers
-- By making laws
+- By training soldiers to keep the peace
 - By selling weapons
 > It is a Catholic movement founded in 1945.
 `,exam:`

@@ -74,18 +74,18 @@ M. The views of the Catholic Church need **both** halves: respect for people, bu
 ? What does the unitive purpose of sex mean? @B2.4a
 = It brings a couple together in love
 - It creates children
-- It makes a marriage legal
+- It shows that a marriage is legal
 - It must happen once
 > The procreative purpose is to have children.
 ? What would most non-religious people say makes sex right? @B2.4a
 = Consent, honesty and care for each other
 - A wedding in church
 - The approval of parents
-- The wish to have children
+- A promise to have children together one day
 > They do not usually see marriage as necessary.
 ? What does the Catholic Church teach about gay people? @B2.4b
 = They must be respected, but same-sex acts are wrong
-- They cannot be Catholics
+- They must be welcomed, and may marry in some churches
 - They may marry in church
 - Being gay is itself a sin
 > A good answer gives both halves.
@@ -98,12 +98,12 @@ M. The views of the Catholic Church need **both** halves: respect for people, bu
 ? How do liberal Christians usually answer Leviticus 18:22? @B2.4b
 = It belongs to ancient laws that Christians no longer follow
 - It was written by Jesus
-- It is not in the Bible
+- It is about how priests should behave when they are in the Temple
 - It is about marriage between friends
 > They point to the food laws in the same book.
 ? What is one reason why attitudes to sex have changed? @B2.4c
 = Contraception separated sex from having children
-- More people go to church
+- The Catholic Church changed its teaching on marriage
 - Marriage has become illegal
 - The Bible has been rewritten
 > Women’s independence and changes in the law also played a part.

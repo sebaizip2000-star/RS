@@ -81,13 +81,13 @@ M. Two or three ways in depth beat a list of ten. Lists do not reach the top mar
 > It covers safety, education, health and having a say.
 ? What is a reconstituted family? @B2.7b
 = A couple with children from earlier relationships
-- A family with one child
+- Grandparents, parents and children in one home
 - Grandparents who live alone
 - A family with no children
 > It is also called a blended family.
 ? Why do some Christians prefer traditional roles? @B2.7b
 = They think that God gave men and women different roles
-- The law requires them
+- They think that women are less valuable to God than men
 - Jesus was brought up by one parent
 - Women may not work under UK law
 > They may use Ephesians 5:22.
@@ -95,7 +95,7 @@ M. Two or three ways in depth beat a list of ten. Lists do not reach the top mar
 = Parents make friends and feel less alone
 - Children receive a school report
 - Parents are paid to attend
-- They replace school
+- Children are taught to read before they go to school
 > A church can offer them to anyone, whatever their beliefs.
 ? Which verse best explains why churches support families in trouble? @B2.7c
 = “Bear one another’s burdens”
