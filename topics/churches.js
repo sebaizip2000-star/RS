@@ -126,6 +126,7 @@ D. They disagree about **what the Church is**: the people, or also a holy place 
 (q) Explain why Christian churches are designed in different ways.
 (a) The design shows what each group thinks is most important in worship. In a Catholic church the altar is at the centre, because Catholics believe that Jesus is truly present in the Eucharist. In a Baptist church the pulpit often has the central place, because the reading and preaching of the Bible come first.
 (a) Ideas about leaders and equality also matter. Quakers sit in a circle with no altar or pulpit. They believe that God can speak through anyone, so nobody should have a special seat. A cathedral, by contrast, has a special chair for the bishop, which shows the bishop’s authority.
+(a) Tradition matters as well. An Orthodox church often has a dome and a screen covered in icons. Orthodox Christians believe that worship joins earth with heaven, so the building is meant to feel like a glimpse of heaven. A plain chapel shows a different belief, that nothing should distract people from God’s word.
 - Design **and** belief together
 - Two or three contrasts
 # 4 | Features inside a church @C3.1b

@@ -138,6 +138,7 @@ D. They disagree about **how God speaks**: by giving the exact words, or through
 (q) Explain why the Bible is important in the lives of Christians.
 (a) They believe that it is the word of God. Because of this, it helps them to decide what is right. For example, a Christian who has been hurt by a friend may read “pray for those who mistreat you” and choose not to take revenge. It gives an authority that does not change with fashion.
 (a) It is also important in worship. Passages are read at every service, and the sermon explains them, so people learn more about Jesus. At home it can bring comfort. Many Christians read Psalm 23 when they are grieving, because it says that God is with them in the darkest valley.
+(a) It also tells them about Jesus. The Gospels record what he taught and did, including his death and resurrection. Without them Christians today would know very little about him, so the Bible helps them to understand the person whom they are trying to follow.
 - **Why** it is important, with examples of use
 # 4 | The Old Testament @C1.2a
 (q) Outline **two** types of writing in the Bible.

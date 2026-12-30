@@ -107,13 +107,18 @@ M. Choose two reasons that are clearly different
 `,exam:`
 # 12 | Should there be a death penalty? @B3.6a, B3.6b
 (q) “A murderer deserves to die.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Say that “deserves to die” and “the state should kill” are two different questions.
+A. The punishment should match the crime // Genesis 9:6: “Whoever sheds man’s blood, his blood will be shed by man” // Taking a life is so serious that only death is fair
+C. Even a murderer’s life is sacred // The Catholic Church calls the death penalty “inadmissible” // Everyone is made in God’s image and can repent
+R. Supporters say that this forgets the victim, but courts make mistakes // Timothy Evans was hanged in 1950 and later pardoned // An execution can never be put right
 + Justice | for | “Eye for eye”, and Genesis 9:6. The punishment should fit the crime.
 + Protection | for | An executed murderer cannot kill again.
-+ Life is sacred | against | The Catholic Church calls it “inadmissible”. Even a murderer keeps God’s image.
-+ Mistakes | against | Timothy Evans was hanged in 1950 and later pardoned.
 J. Someone might **deserve** a punishment that the state still should not carry out, because it can be wrong and because life in prison protects people too.
-(a) Some Christians would agree. Genesis 9:6 says, “Whoever sheds man’s blood, his blood will be shed by man”. They argue that this shows how precious life is: nobody who destroys it should keep their own. Many non-religious people also feel that nothing less is fair to the victim’s family. This has emotional force. But if we punish people only by doing to them what they did, we would have to torture torturers, and few people want that.
-(a) Other Christians would disagree, because Jesus did not demand “eye for eye”. When a woman was about to be stoned he said, “He who is without sin among you, let him throw the first stone”. The Catholic Church now teaches that the death penalty is “inadmissible” because it attacks human dignity. There is also a practical argument that can persuade anyone. Timothy Evans was hanged in 1950 and later pardoned. A mistake like this can never be put right, whereas an innocent person can be let out of prison. So even if a murderer deserves to die in theory, no human court is reliable enough to decide it.
+(a) This statement is about what a murderer **deserves**. Christians disagree about it, because the Bible contains teachings about both justice and mercy.
+(a) Some Christians would agree, because they think that the punishment should match the crime. Genesis 9:6 says, “Whoever sheds man’s blood, his blood will be shed by man”. They argue that this shows how precious life is, since nobody who destroys it should keep their own. Many non-religious people also feel that nothing less is fair to the victim’s family.
+(a) Other Christians would disagree, because they believe that every life is sacred. When a woman was about to be stoned, Jesus said, “He who is without sin among you, let him throw the first stone”. The Catholic Church now calls the death penalty “inadmissible”, because it attacks human dignity. This means that even a murderer should have the chance to repent.
+(a) A supporter could reply that this shows more care for the killer than for the victim. That has emotional force. However, courts make mistakes. Timothy Evans was hanged in 1950 and later pardoned. An innocent person can be let out of prison, but an execution can never be put right. This point is stronger, because it can persuade people of any belief.
+(a) In conclusion, someone might deserve to die in theory, but no human court is reliable enough to decide it. For this reason I think that a murderer should be punished severely, but not killed.
 - “Deserves” discussed, not only “should be legal”
 - Christians on both sides
 - An example that settles something
@@ -121,6 +126,7 @@ J. Someone might **deserve** a punishment that the state still should not carry 
 (q) Explain why some Christians are against capital punishment.
 (a) They believe that human life is sacred. Genesis teaches that people are made in God’s image, and this does not stop when someone commits a crime. The Catholic Church says that the death penalty is “an attack on the inviolability and dignity of the person”. So the state has no right to take a life that God gave.
 (a) They also believe that everyone should have the chance to repent. Jesus promised Paradise to a criminal who turned to him on the cross. If a person is executed, they may lose the time that they need to change and to ask for forgiveness. Life in prison protects the public and leaves this door open.
+(a) They also know that courts make mistakes. Timothy Evans was hanged in 1950 and later pardoned. Christians believe that God is just, and killing an innocent person is a terrible injustice. An execution can never be put right, so they think that the risk is too great.
 - Christian reasons with teachings
 - Each one explained
 # 4 | Non-religious opposition @B3.6c

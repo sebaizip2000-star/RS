@@ -103,13 +103,18 @@ M. Show that you know the **difference** between the two words
 `,exam:`
 # 12 | Is every crime a sin? @B3.4a
 (q) “Committing a crime is always sinful.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ God gives authority | for | Romans 13:1 says that there is no authority except from God.
+I. Explain the difference: a crime breaks the country’s law, and a sin breaks God’s law.
+A. God gives rulers their authority // Romans 13:1 // So to break the law is also to disobey God
+C. Some laws are themselves wrong // King broke segregation laws: “an unjust law is no law at all” // Here obeying would have been the sin
+R. If everyone chose which laws to obey, there would be disorder // King broke the law openly and accepted prison // So he respected law in general while rejecting one unjust law
 + Crimes hurt people | for | Theft and murder break the Ten Commandments as well as the law.
-+ Unjust laws | against | King broke segregation laws because they went against God’s justice. Acts 5:29 supports him.
 + No such thing as sin | against | Atheists judge a crime by the harm it does, not by whether it offends God.
 J. Most crimes are sins because they hurt others. “Always” fails, because a government can make a law that is itself wrong.
-(a) Many Christians would agree that crimes are normally sinful. St Paul wrote that all authority comes from God, so a person who breaks the law is also disobeying God. Many crimes, such as murder and theft, are forbidden in the Ten Commandments. This makes sense in a country with fair laws, where breaking them usually harms someone.
-(a) However, laws are made by people, and people can be wrong. In parts of the USA Black people were once breaking the law if they sat in the “wrong” seat on a bus. Martin Luther King chose to break such laws, and wrote that “an unjust law is no law at all”. The apostles also said, “We must obey God rather than men”. This is a decisive objection, because here obeying the law would have been the sin. So although most crimes are sinful, the statement is wrong to say “always”.
+(a) A crime breaks the law of the country, whereas a sin breaks the law of God. Many actions are both, but the word “always” is open to question.
+(a) Many Christians would agree, because they believe that rulers have their authority from God. St Paul teaches this in Romans 13:1. So a person who breaks the law is also disobeying God. Crimes such as murder and theft are forbidden in the Ten Commandments too. This makes sense in a country with fair laws, where breaking them usually harms someone.
+(a) However, laws are made by people, and people can be wrong. In parts of the USA Black people were once breaking the law if they sat in the “wrong” seat on a bus. Martin Luther King chose to break such laws and wrote that “an unjust law is no law at all”. In this case, to obey the law would have been the sin.
+(a) Someone could reply that there would be disorder if everyone chose which laws to obey. This is a real danger. But King broke the law openly, without violence, and accepted going to prison. The apostles also said, “We must obey God rather than men”. So the reply shows that Christians should break a law only rarely, not that it is always sinful.
+(a) In conclusion, most crimes are sinful because they hurt other people. But one unjust law is enough to show that the word “always” is wrong.
 - Both words defined through examples
 - Romans 13 **and** Acts 5 weighed against each other
 - One clear case that breaks the rule
@@ -117,6 +122,7 @@ J. Most crimes are sins because they hurt others. “Always” fails, because a 
 (q) Explain how Christians may help people who have been in prison.
 (a) They may join Prison Fellowship, which runs the Sycamore Tree course. Prisoners learn how crime affects victims and may take steps to make up for it, as Zacchaeus did. This can change how they think, so they are less likely to commit another crime.
 (a) They may also support people when they are released. A church can help someone to find a home, a job and friends. Jesus said, “I was in prison, and you came to me”, so Christians believe that they are serving him. It matters because a person with nowhere to live may soon return to crime.
+(a) They may also care for the prisoner’s family. Angel Tree sends Christmas gifts to children from a parent who is in prison. This helps the family to stay close. A prisoner who has a family waiting for them has a strong reason to change, so it helps the whole of society.
 - What they do and **how** it helps
 - A teaching used as the reason
 # 4 | Causes of crime @B3.4b

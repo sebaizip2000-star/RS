@@ -110,13 +110,18 @@ M. The views of the Catholic Church need **both** halves: respect for people, bu
 `,exam:`
 # 12 | Is love all that matters? @B2.4b, B2.4c
 (q) “As long as two adults love each other, no relationship is wrong.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Love is the heart of it | for | “God is love” (1 John 4:8). Quakers and Methodists welcome same-sex marriage.
+I. Say that the disagreement is about whether love is the only test of what is right.
+A. Love comes from God // “God is love” (1 John 4:8) // So a kind and faithful couple show something of God, whether or not they are the same sex
+C. Love can still do harm // Two people may love each other while one is married to someone else // The relationship breaks a promise and hurts another person
+R. Supporters say that adultery is not real love // Then love must include honesty and faithfulness // So love alone was not enough
 + No harm | for | Humanists say that if both people agree and nobody is hurt, it is nobody else’s business.
 + God’s plan | against | Catholics teach that sex belongs in marriage between a man and a woman, and should be open to children.
-+ Love can hurt others | against | Adultery may involve real love but still betrays a husband or wife.
 J. Love is necessary, but the example of adultery shows that it is not enough by itself. Faithfulness and honesty matter too.
-(a) Liberal Christians might agree, because the Bible says that “God is love”. If a couple are kind and faithful to each other, they already show something of God, whether they are the same sex or not. For this reason Methodists and Quakers allow same-sex marriage. Humanists reach the same answer by asking whether anyone is harmed. Together these arguments make a strong case that same-sex relationships are not wrong.
-(a) Catholics would disagree. They teach that God designed sex for marriage between a man and a woman, using Genesis 2:24. This depends on accepting that Genesis lays down a rule for all people, and other Christians say that it does not. A better objection comes from adultery. Two adults may love each other deeply while one of them is married to someone else. The relationship is still wrong, because it breaks a promise and hurts another person. So love is not the only test, and the statement is too simple.
+(a) Most people agree that love is important in a relationship. They disagree about whether love is enough to make it right, or whether there are other rules too.
+(a) Liberal Christians might agree, because the Bible says that “God is love”. If a couple are kind and faithful to each other, they already show something of God, whether they are the same sex or not. For this reason Methodists and Quakers allow same-sex marriage. Humanists reach the same answer by asking whether anyone is harmed.
+(a) Others would disagree. Catholics teach that sex belongs only in marriage between a man and a woman, using Genesis 2:24. There is also an objection that does not depend on religion. Two adults may love each other deeply while one of them is married to someone else. This is still wrong, because it breaks a promise and hurts another person.
+(a) Supporters could reply that adultery is not true love, because it is selfish. But this changes the statement. It means that love has to include honesty and faithfulness, so love by itself was not enough after all. However, this argues against adultery and not against faithful same-sex couples.
+(a) In conclusion, love is necessary, but it is not the only test. The statement is too simple, because faithfulness and honesty matter as well.
 - A case that **tests** the statement
 - Reasons for Christian differences
 - Respectful, balanced wording
@@ -124,6 +129,7 @@ J. Love is necessary, but the example of adultery shows that it is not enough by
 (q) Explain why there are different Christian attitudes to same-sex relationships.
 (a) Christians read the Bible in different ways. Some take it as God’s exact word, so they believe that Leviticus 18:22 still applies. Others say that it was written for an ancient society and that Christians no longer follow many laws in the same book. As a result, one group sees these relationships as sinful and the other does not.
 (a) They also use different authorities. Catholics follow the teaching of the Church, which says that sex must be open to having children, so same-sex acts are wrong. Quakers give more weight to the experience of love between people. They believe that God can be seen in any faithful relationship, so they welcome same-sex marriage.
+(a) They also disagree about whether teaching can change. Some believe that God’s law is the same in every age, whatever society thinks. Others believe that the Holy Spirit still guides the Church, as it did when Christians turned against slavery. This is why some Churches have changed their rules and others have not.
 - Reasons for the **difference**, with both sides shown
 # 4 | Purposes of sex @B2.4a
 (q) Outline **two** purposes of sex for Christians.

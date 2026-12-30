@@ -96,13 +96,18 @@ M. Explain each one. A list of short reasons stops at **4 marks out of 6**.
 `,exam:`
 # 12 | Are humans only physical? @B1.2c
 (q) “Human beings are nothing more than physical bodies.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Brain science | for | Scans link thoughts to the brain, and brain injuries change personality.
+I. Name the view behind the statement, physicalism, and the belief it denies, the soul.
+A. The mind depends on the brain // Scans link thoughts to the brain, and brain injuries change people // So there seems to be no need for a soul
+C. People are made in God’s image // Genesis 1:27 // So they are more than matter, and a scan cannot show what love is
+R. A physicalist says that science may explain love one day // But “depends on the brain” is not the same as “is only the brain” // So the evidence does not go as far as the statement
 + Evolution | for | Humans developed like other animals. Dawkins says that we “dance” to the music of our DNA.
-+ God’s image | against | Genesis 1:27 says that people are made in God’s image, so they are more than matter.
 + Experience | against | Love, conscience and choice do not feel like chemistry, and a scan cannot capture them.
 J. Science shows that the mind **depends on** the brain. It does not show that the mind is **only** the brain, so the statement claims more than the evidence allows.
-(a) Physicalists would agree with the statement. Brain scans show that thoughts and feelings happen when certain parts of the brain are active, and an injury to the brain can change a person’s character. If the “real me” were a separate soul, it is hard to see why this would happen. This is strong evidence, because it can be tested, while nobody has ever detected a soul.
-(a) Christians would disagree, because Genesis 1:27 teaches that humans are made in the image of God. They might argue that a scan shows which part of the brain is busy when a mother holds her baby, but not what her love is. This reply is effective, because it accepts the science and questions only the conclusion drawn from it. A radio stops playing if you damage it, but that does not mean that the music began in the radio. So the evidence shows that body and mind are closely joined, but not that a human being is “nothing more” than a body.
+(a) The view that people are only physical is called physicalism. Christians reject it, because they believe that human beings also have a soul.
+(a) Physicalists would agree with the statement. Brain scans show that thoughts and feelings happen when certain parts of the brain are active, and an injury to the brain can change a person’s character. If the “real me” were a separate soul, it is hard to see why this would happen. This is strong evidence, because it can be tested.
+(a) Christians would disagree, because Genesis 1:27 teaches that humans are made in the image of God. They might say that a scan can show which part of the brain is busy when a mother holds her baby, but not what her love is. So there is more to a person than the physical facts.
+(a) A physicalist could reply that science may be able to explain love one day. That is possible, but it is a hope and not evidence. A radio stops playing if you damage it, but that does not mean that the music began in the radio. In the same way, the mind may **depend on** the brain without being only the brain.
+(a) In conclusion, science shows that body and mind are closely joined. It does not show that a human being is “nothing more” than a body, so the statement claims more than the evidence allows.
 - The word **physicalism**, used correctly
 - A reply to the other side’s best point
 - A judgement on “nothing more than”
@@ -110,6 +115,7 @@ J. Science shows that the mind **depends on** the brain. It does not show that t
 (q) Explain why some people believe that human beings have a soul.
 (a) Christians believe it because of the Bible. In Matthew 10:28 Jesus speaks of people who can kill the body but not the soul. This means that a part of each person is beyond the reach of death. As they believe that Jesus is God’s Son, his words carry the highest authority.
 (a) Other people believe it because of their own experience. They feel that they are the same person as they were as a small child, although their body has changed a great deal. They think that something must stay the same underneath. They may also feel that love or the sense of right and wrong is more than chemicals in the brain, and the soul explains this.
+(a) Some people also believe it because of near-death experiences. Patients have described leaving their body, or seeing a light, when they were close to death. They think that this shows that something in us can exist without the body, so they believe that it is the soul.
 - Reasons, not a description of the soul
 - Each reason explained fully
 # 3 | Parts of a human being @B1.2a

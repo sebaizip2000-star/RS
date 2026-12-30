@@ -45,11 +45,17 @@ Examiners are looking for **reasons that are fully explained**, with some religi
 | Level | Marks | What it looks like |
 | 2 | 4–6 | Reasons are developed and linked to the question, using accurate knowledge |
 | 1 | 1–3 | Mostly description, or reasons with nothing behind them |
-### The pattern: point, proof, so
-1. **Point.** Give a reason that answers the question.
-2. **Proof.** Back it up with a teaching, a quote or an example.
-3. **So.** Say what that means for the people in the question. Useful starters are “This means that…” and “As a result…”.
-Two reasons done like this are usually enough. Three short ones are not: a list of simple points stops at **4 marks**.
+### Three short paragraphs: point, evidence, explain
+1. **Point.** Give one reason that answers the question.
+2. **Evidence.** Back it up with a teaching, a quote or an example.
+3. **Explain.** Say what this means for the people in the question. Useful starters are “This means that…” and “As a result…”.
+| Step | Example: why is prayer important? |
+| **Point** | Private prayer helps Christians to build a relationship with God. |
+| **Evidence** | Jesus told them to pray to their Father “in secret”. |
+| **Explain** | This means that they can be completely honest, and so they feel close to God. |
+Keep each paragraph to three or four sentences. If the question asks for **two** reasons, write two.
+### The explaining matters more than the number
+Examiners say that for 5 or 6 marks **depth matters more than breadth**. However many simple points you make, they stop at **4 marks**. So if you are short of time, two paragraphs that are explained well beat three that are thin.
 !!! What loses marks
 M. **Describing** what people do when you are asked **why** they do it
 M. **Arguing both sides.** This question does not ask for it, so save it for the essay
@@ -64,15 +70,24 @@ The two papers word it differently, but they want almost the same thing.
 | **Wording** | “Evaluate this statement, showing you have considered different points of view” | “Discuss this statement, considering the arguments for and against” |
 | **Must include** | At least one religion | Christian teachings, **different Christian views**, your own reasoned opinion and a balanced conclusion |
 | **Non-religious views** | Very useful | Only if they fit |
-### A plan that works every time
-1. **Side one, best argument.** Give a teaching or an example, explain it, and say how strong it is.
-2. **Side one, second argument** (or a different group with a different reason).
-3. **Side two, best argument.** Make it **answer** something from side one.
-4. **Side two, second argument.**
-5. **Judgement.** Say which side is stronger and **why**. Use a reason that grew out of your essay.
-Each of these can be one paragraph.
+### The 12-mark question: five steps
+@chain **Introduction** > **Argument** > **Counter** > **Rebuttal** > **Conclusion**
+| Step | What to write |
+| **Introduction** | One or two sentences: what the statement means and what people disagree about. It earns nothing by itself, so keep it short |
+| **Argument** | The best reason to **agree**: point, evidence, explain |
+| **Counter** | The best reason to **disagree**: point, evidence, explain |
+| **Rebuttal** | How the first side could **reply** to the counter. Then say **how good** that reply is |
+| **Conclusion** | Which side is stronger and **why**. Answer the exact words of the statement |
+The rebuttal matters because it makes you **test** an argument, which is what the top levels ask for. Do not just repeat your first argument there.
+In Paper 1 you have about 13 minutes, so three good main paragraphs are enough. If you have time, add a second point to the argument or the counter.
+!!! Point, evidence, explain, and then judge
+M. Explaining an argument well is not the same as evaluating it. For Levels 3 and 4 you also have to say **how strong** it is
+M. Add one sentence that begins “This is convincing because…” or “This is weaker because…”
+M. The examiner report for 2025 asks for logical chains of reasoning, a **counter-argument** and a **justified conclusion**
+@src r1-25 m1-25
+!!!
 ### The 10-mark question: add a frame
-The 10-mark question is about Christians who **disagree with each other**. It helps to show the examiner that you understand the disagreement itself. So put two things around the plan above.
+The 10-mark question is about Christians who **disagree with each other**. It helps to show the examiner that you understand the disagreement itself. So put these around your main paragraphs, which can use point, evidence, explain in the same way.
 | Where | What to write | Example, on infant baptism |
 | **Introduction**, one or two sentences | What the two sides disagree **about** | Baptists think that a person must be old enough to believe, while Catholics also baptise babies. |
 | **Conclusion**, first part | The **deeper reason** why they disagree | For Baptists baptism is a person’s promise to God. For Catholics it is God’s gift to a person. |
@@ -84,7 +99,6 @@ M. An answer that only explains one view and then the other is unlikely to get p
 M. So explain each view fairly first, then say **how strong** it is
 @src m2-25 r2-25 r2-24
 !!!
-For the 12-mark question you can start straight away with your first argument.
 ### The levels
 | Level | 12 marks | 10 marks | What it looks like |
 | 4 | 10–12 | 9–10 | Arguments are weighed against each other all the way through. The conclusion follows from them |

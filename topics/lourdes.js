@@ -140,6 +140,7 @@ D. They disagree about **whether God is met in special places** or equally every
 (q) Explain why Lourdes is important to some Christians.
 (a) Catholics believe that the Virgin Mary appeared there to Bernadette in 1858. Mary is the mother of Jesus, and Catholics ask her to pray for them. So to stand at the Grotto, where she is believed to have stood, helps them to feel close to her and to her Son.
 (a) It is also a place of healing. The Church has recognised 72 miracles there, and many sick people come to bathe in the water. Most are not cured, but they are surrounded by people who care for them and pray with them. This gives them hope, and shows them that God has not forgotten them.
+(a) Lourdes also gives people a chance to serve. Volunteers push wheelchairs and help sick people to wash and eat. Jesus washed his disciples’ feet and told them to do the same for others. So healthy pilgrims often go home with a stronger faith, because they have put his teaching into practice.
 - **Why** it is important, not only what happened
 # 4 | Activities at Lourdes @C2.2d
 (q) Outline **two** things that pilgrims do at Lourdes.

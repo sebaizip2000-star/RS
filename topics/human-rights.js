@@ -108,13 +108,18 @@ M. For “Everyone deserves human rights”, test a hard case, such as a murdere
 `,exam:`
 # 12 | Does everyone deserve human rights? @B4.1c, B4.1a
 (q) “Everyone deserves human rights.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ God’s image | for | Everyone is made in God’s image, including people we dislike.
+I. Say what human rights are, and that the hard case is someone who has done great harm.
+A. Everyone is made in God’s image // Genesis 1:27, and “one of the least of these” // So rights do not depend on being good
+C. Some people seem to give up their rights // A murderer showed no respect for the victim’s right to life // It seems unfair to protect them
+R. Limiting a right is not the same as removing it // Prisoners lose freedom but must still be treated humanely // If a government could remove all rights, nobody would be safe
 + Safety for all | for | If a government can decide who deserves rights, then nobody is safe.
-+ Criminals | against | Some say that a murderer who ignored a victim’s rights has lost their own.
 + Limits are normal | both | Prisoners lose freedom but keep other rights, such as food and a fair trial.
 J. Some rights can be **limited** when people harm others. But basic rights cannot depend on being good, or they would not be human rights at all.
-(a) Christians would agree, because Genesis 1:27 says that God made people “in his own image”. This is true of every person, not only of good ones. Jesus said that whatever people do “to one of the least of these” they do to him, and he included prisoners. This gives a firm basis for rights, because they do not depend on what someone has done. Humanists would say much the same about human dignity.
-(a) Some people would argue that a murderer has given up their rights. It seems unfair to protect someone who showed no respect for another person’s right to life. It is easy to understand this feeling, and society does limit some rights, since criminals go to prison. But this is different from having **no** rights. If a government could remove a person’s right to a fair trial by calling them a criminal, innocent people would soon suffer. So the statement is right about basic rights, although some freedoms can be limited to protect others.
+(a) Human rights are freedoms that belong to people simply because they are human. The statement is hardest to defend when we think about those who have done terrible things.
+(a) Christians would agree, because Genesis 1:27 says that God made people “in his own image”. This is true of every person, not only of good ones. Jesus said that whatever people do “to one of the least of these” they do to him, and he included prisoners. This gives a firm basis for rights, because they do not depend on what someone has done.
+(a) Some people would disagree, because a murderer has taken away another person’s right to life. It seems unfair to protect someone who showed no such respect. Society already limits some rights, since criminals lose their freedom. So it looks as if rights have to be deserved.
+(a) However, limiting a right is different from having **no** rights. A prisoner loses freedom but must still have food and be treated humanely. If a government could take away every right by calling someone a criminal, innocent people would soon suffer. This reply is strong, because it gives everyone a reason to agree, whether they are religious or not.
+(a) In conclusion, some freedoms can be limited to protect others. But everyone deserves basic rights, because rights that depended on being good would not be human rights at all.
 - A hard case, such as a murderer
 - The difference between **limiting** and **removing** rights
 - A religious basis explained
@@ -122,6 +127,7 @@ J. Some rights can be **limited** when people harm others. But basic rights cann
 (q) Explain how religious people may support human rights.
 (a) They may speak out against unjust laws. Martin Luther King led marches and boycotts against segregation, because he believed that all people are equal before God. His work helped to bring about the Civil Rights Act in 1964, which made discrimination illegal in many areas of life.
 (a) They may also support organisations. A Christian could join Amnesty International and write letters for people who have been put in prison for their beliefs. They might do this because Jesus said, “I was in prison, and you came to me”. Many letters together can make a government release someone or treat them better.
+(a) They may also help people whose rights have been taken away. For example, a church may give food, English lessons or friendship to refugees. They do this because Jesus said, “Love your neighbour as yourself”. It protects people’s dignity while they are waiting to be safe.
 - **Ways** of helping, each explained
 - A belief behind them
 # 4 | Equality before the law @B4.1a

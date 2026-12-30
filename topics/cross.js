@@ -126,6 +126,7 @@ D. They disagree about **what people need saving from**, and so about how Jesus 
 (q) Explain why the resurrection of Jesus is important to Christians.
 (a) It gives them hope of eternal life. Jesus said, “I am the resurrection and the life”. Christians believe that because God raised Jesus, he will also raise them. This helps them to face death without despair and comforts them when someone they love has died.
 (a) It also shows that Jesus was the Son of God. Many people were crucified by the Romans, but only Jesus is believed to have risen. If he had stayed dead, he might be remembered as a good man whose work had failed. St Paul says that without the resurrection their faith would be “in vain”.
+(a) It also means that Jesus is alive now. The disciples were hiding in fear, but after they had seen him they went out to preach. Christians believe that they can still know him and pray to him today. This is why they meet on Sunday, the day when he rose.
 - Why it matters, not the story of Easter morning
 # 4 | The death of Jesus @C1.1e
 (q) Outline **two** features of the death of Jesus.

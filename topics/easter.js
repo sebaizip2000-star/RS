@@ -128,6 +128,7 @@ D. They disagree about **which event saves people**: God becoming human, or Jesu
 (q) Explain why Easter is important to Christians.
 (a) Easter celebrates the resurrection of Jesus. Christians believe that this proves he was the Son of God and that death has been defeated. Because Jesus rose, they can hope for eternal life too, and this helps them when someone they love has died.
 (a) It also reminds them that their sins can be forgiven. On Good Friday they remember that Jesus died to bring people back to God. Many go to a service at three o’clock, the time when he died. This helps them to understand how much God loves them, and encourages them to forgive other people.
+(a) It is also the reason why the Church exists. When Jesus was arrested his followers ran away, but after the resurrection they began to tell everyone about him. Without it, there would probably be no Christianity today. This is why St Paul said that without the resurrection their preaching is “in vain”.
 - Belief behind the festival
 - No Ascension or Pentecost
 # 4 | Holy Week @C2.1d
@@ -139,5 +140,6 @@ D. They disagree about **which event saves people**: God becoming human, or Jesu
 (q) Explain why some Christians are worried about the way festivals are celebrated today.
 (a) They think that shopping has taken over. Easter eggs are in the shops for months, and many people buy them without thinking of Jesus. This worries Christians, because the message of the resurrection is lost behind chocolate and advertising.
 (a) They also think that some people treat festivals as the only time to be Christian. A person may go to church at Christmas and Easter but ignore God for the rest of the year. Since Jesus asked his followers to take up their cross and follow him, faith should affect every day and not only two of them.
+(a) Some believe that festivals can also leave people out. Christmas is now linked with expensive presents and big family meals, so people who are poor or alone may feel worse. This worries Christians, because Jesus was born into poverty and taught people to care for those in need.
 - Worries explained, with a belief behind them
 `});

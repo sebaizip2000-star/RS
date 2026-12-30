@@ -125,13 +125,18 @@ M. Say **how** the cause led to fighting. “Religion” alone is not enough
 `,exam:`
 # 12 | Can war bring peace? @B3.1b
 (q) “Sometimes war is the only way to achieve peace.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Notice the words “sometimes” and “only”, and say what peace means.
+A. Some evil cannot be stopped by talking // The Second World War: Hitler kept breaking agreements // Just War theory allows war if its aim is peace
+C. War leads to more violence // “All those who take the sword will die by the sword” // The First World War helped to cause the Second
+R. Pacifists say that non-violence works // King’s methods worked in a country with courts and newspapers // They are less likely to have stopped the Nazis
 + Just War | for | Augustine said that love for the innocent may need force. The aim must be peace.
-+ Second World War | for | Talking to Hitler failed. War ended the Nazi camps.
-+ Jesus’ teaching | against | “All those who take the sword will die by the sword”. Quakers refuse to fight.
 + Non-violence works | against | King and Tutu brought change without war.
 J. War can stop an evil, but lasting peace needs forgiveness and justice afterwards. War is sometimes the only way to **stop** an attack, and never enough for peace.
-(a) Many Christians would agree, using Just War theory. Augustine and Aquinas taught that war can be right if it has a just cause and aims at peace. The Second World War is a strong example. Leaders tried to make agreements with Hitler, but he kept invading other countries. Without war, the Nazis would have gone on murdering millions of people. This supports the word “only”, because the other ways had already failed.
-(a) Christian pacifists such as Quakers would disagree. Jesus told his followers to love their enemies and said that “those who take the sword will die by the sword”. They would point out that one war often leads to another, as the First World War helped to cause the Second. This is a powerful point. Martin Luther King also showed that marches and boycotts can defeat injustice. However, his methods worked in a country with courts and newspapers, and it is less likely that they would have stopped the Nazis. So war can sometimes be the only way to stop great evil, but real peace is built afterwards by justice and forgiveness.
+(a) Christians all want peace, but they disagree about whether war can ever be a way to reach it. The statement says only that this is true “sometimes”.
+(a) Many Christians would agree, using Just War theory. Augustine and Aquinas taught that war can be right if it has a just cause and aims at peace. The Second World War is a strong example. Leaders tried to make agreements with Hitler, but he kept invading other countries. This supports the word “only”, because the other ways had already failed.
+(a) Christian pacifists such as Quakers would disagree, because war leads to more violence. Jesus said, “All those who take the sword will die by the sword”. They would point out that the First World War helped to cause the Second. This is a powerful point, since a war that plants the seeds of the next one has not brought peace.
+(a) Pacifists could add that Martin Luther King defeated injustice with marches and boycotts. This shows that war is not needed as often as people think. However, King’s methods worked in a country with courts and newspapers. It is less likely that they would have stopped the Nazis, so the statement survives this reply.
+(a) In conclusion, war can sometimes be the only way to **stop** a great evil. But real peace needs justice and forgiveness afterwards, so war is never enough by itself.
 - A real war used as **evidence**
 - Pacifism treated fairly and then tested
 - What “peace” means
@@ -139,6 +144,7 @@ J. War can stop an evil, but lasting peace needs forgiveness and justice afterwa
 (q) Explain why conflicts happen between groups or countries.
 (a) Some conflicts are about land and power. In 2022 Russia invaded Ukraine, and its leaders claimed that Ukraine was really part of Russia. Ukraine fought back to protect its land and freedom. This shows how one country’s wish for control leads to war when the other refuses to give way.
 (a) Other conflicts start because people are treated unfairly. If one ethnic or religious group has fewer rights, anger can grow over many years until some turn to violence. In Northern Ireland many Catholics faced discrimination in jobs and housing, and this helped to start the Troubles in the late 1960s.
+(a) Leaders who want power can also cause conflict. In Sudan the army and the Rapid Support Forces had shared power, but their leaders fell out in 2023. Neither side would give way, and ordinary people suffered most. This shows that a war can begin with a few people’s ambition.
 - Causes **explained** through examples
 - Two different causes
 # 4 | Nuclear weapons @B3.1d

@@ -110,13 +110,18 @@ Quote the first one carefully. It is the **love** of money that Paul blames, not
 `,exam:`
 # 12 | Will humans always sin? @B1.3b
 (q) “Humans will always sin.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Original sin | for | Augustine taught that we inherit a damaged nature, so sin is part of being human.
+I. Say what sin means, and notice the word “always”.
+A. People are born with a damaged nature // Augustine on original sin, and Paul: “all have sinned” // So nobody can avoid sin completely
+C. People can change // Zacchaeus stopped cheating people after he met Jesus // God’s grace helps them to choose what is right
+R. Even people who change still fail sometimes // Paul said that he did the evil he did not want to do // So change is real, but nobody becomes perfect
 + Experience | for | St Paul admitted that he did the evil he did not want to do.
-+ Free will and grace | against | People can choose, and Christians believe that the Holy Spirit helps them to change.
 + Not “sin” at all | against | Humanists say that wrongdoing comes from causes such as poverty, which can be put right.
 J. Everyone sins at some point, so the statement is close to the truth. But “always” suggests that change is impossible, and Christianity teaches forgiveness and new life.
-(a) Many Christians would agree because of original sin. St Augustine taught that people inherit a damaged nature from Adam, and St Paul wrote that “all have sinned”. This is supported by experience, as even kind people sometimes lie or lose their temper. If somebody as committed as Paul could say that he did the evil he did not want to do, it seems unlikely that anyone else could avoid sin completely.
-(a) However, this does not mean that people cannot improve. Christians believe that God’s grace can change someone, which is why they confess and repent. Zacchaeus stopped cheating people after he met Jesus. This is a strong reply, because if sin could never be overcome there would be no point in Jesus telling people to “sin no more”. So the statement is right that no human life will be perfect, but wrong if it means that we are trapped.
+(a) Sin means going against what God wants. Christians agree that everyone has sinned, but the word “always” raises the question of whether people can change.
+(a) Many Christians would agree because of original sin. St Augustine taught that people inherit a damaged nature from Adam, and St Paul wrote that “all have sinned”. This is supported by experience, as even kind people sometimes lie or lose their temper. So it seems that sin is part of being human.
+(a) Others would disagree, because people can improve. Zacchaeus stopped cheating people after he met Jesus. Christians believe that God’s grace can change someone, which is why they confess and repent. This is a strong argument, because there would be no point in Jesus telling people to “sin no more” if they could not stop.
+(a) However, someone could reply that even good people still fail. St Paul was one of the most committed Christians, and yet he said that he did the evil he did not want to do. This suggests that people can overcome a particular sin, like Zacchaeus, but not become perfect. So both sides are partly right.
+(a) In conclusion, the statement is right that no human life will be free from sin. But it is wrong if it means that we are trapped, because Christianity teaches forgiveness and a new start.
 - The meaning of **sin** made clear
 - “Always” examined
 - A view that is weighed up, not only stated
@@ -125,6 +130,7 @@ J. Everyone sins at some point, so the statement is close to the truth. But “a
 (q) Explain why some people believe that humans are responsible for hatred and violence in the world.
 (a) Christians believe that God gave people free will. In Genesis, Adam and Eve were free to obey or disobey. So when someone chooses to attack another person, God did not make them do it. The blame belongs to the person who made the choice.
 (a) Others point to causes that people create, such as greed and ignorance. For example, if parents teach their children to fear another race, the children may grow up to hate them. This hatred was not natural. It was learned, so people were responsible for it and could have prevented it.
+(a) Some say that people are also responsible when they do nothing. In the Parable of the Good Samaritan, two people saw an injured man and walked past. Hatred can spread when others stay silent. So those who ignore racism or bullying share some of the blame.
 - **Why** humans are responsible, not a list of violent events
 - Two developed reasons
 # 4 | Selfishness @B1.3a

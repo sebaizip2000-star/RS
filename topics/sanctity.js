@@ -136,14 +136,18 @@ Many non-religious people support hospices for the same practical reasons. Some 
 `,exam:`
 # 12 | Should euthanasia be legal? @B2.3c
 (q) “Euthanasia should be legalised.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Compassion and love | for | Situation ethics asks for the most loving act. That could mean ending pain that cannot be treated.
+I. Say that “legalised” is about the law for everyone, not only about what is right.
+A. It can be the most loving act // Fletcher’s situation ethics, and Jesus put compassion before rules // It is cruel to make someone live with pain that cannot be treated
+C. Weak people could be put in danger // Old or disabled people may feel that they are a burden // They might ask to die without really wanting it
+R. Supporters say that a law could have safeguards // But nobody can always see hidden pressure, and hospices can control most pain // So the danger is hard to remove
 + Choice | for | Humanists say that adults who can decide for themselves should control their own death.
 + Sanctity of life | against | Life is a gift from God. The Catechism says that we are “stewards, not owners”.
-+ Protecting the weak | against | Old or disabled people may feel that they are a burden. Hospices offer another way.
 J. The sanctity argument only persuades believers, but the danger to vulnerable people applies to everyone. A law would have to remove that danger before it could be justified.
-(a) Many Christians would disagree because of the sanctity of life. They believe that God gives life, so only God should take it. The Catechism says that people are “stewards, not owners” of life. This is a clear principle that protects everyone equally, including people who cannot speak for themselves. However, it is less convincing as a reason for the **law**, because not everyone in the country believes in God.
-(a) Humanists, and some liberal Christians, would support the statement. They argue that it is cruel to force someone to live with pain that cannot be controlled. Joseph Fletcher’s situation ethics says that the right action is the most loving one, and here that might be to let the person die. This has real force, since Jesus put compassion before rules when he healed on the Sabbath.
-(a) The best argument against the statement does not depend on religion. If euthanasia were legal, some elderly or disabled people might ask for it because they feel like a burden, not because they want to die. It is very hard to write a law that would rule this out, and good hospice care can control most pain. So although euthanasia may be loving in a few cases, making it legal could harm more people than it helps.
+(a) Euthanasia means ending someone’s life painlessly to stop their suffering. The question is not only whether it can be right, but whether the **law** should allow it.
+(a) Humanists, and some liberal Christians, would agree, because it can be the most compassionate choice. Joseph Fletcher’s situation ethics says that the right action is the most loving one. For a person whose pain cannot be controlled, that might be to let them die. This has real force, since Jesus put compassion before rules when he healed on the Sabbath.
+(a) Many Christians would disagree, because they believe that life is sacred. The Catechism says that we are “stewards, not owners” of life. There is also a reason that does not depend on religion. Some elderly or disabled people might ask for euthanasia because they feel like a burden, and not because they want to die. This makes it dangerous to the people who most need protection.
+(a) Supporters could reply that a law would include safeguards, such as checks by doctors. This would help, but pressure from a family can be hidden, and a person may not admit to it. Good hospice care can also control most pain. So the reply makes the danger smaller but does not remove it.
+(a) In conclusion, euthanasia may be loving in a few cases. But making it legal could harm more people than it helps, so I do not think that it should be legalised unless vulnerable people can be fully protected.
 - **Legal** and **right** kept apart
 - Christians on both sides
 - Named teachings and ideas
@@ -157,6 +161,7 @@ J. The sanctity argument only persuades believers, but the danger to vulnerable 
 (q) Explain why relieving suffering is important to Christians.
 (a) Christians try to follow the example of Jesus. He healed people with leprosy and people who could not see, and he touched those whom others avoided. So Christians believe that they should also show compassion to the sick, for example by working in a hospice.
 (a) They also believe that every person is made in God’s image, even when they are weak or close to death. Mother Teresa cared for dying people so that they would know they were loved. This shows that a life has worth when it cannot be cured, and it offers an alternative to euthanasia.
+(a) They also believe that it obeys Jesus’ teaching about judgement. He said that when people visit the sick they are really doing it for him. This means that caring for someone in pain is a way of serving God. So Christians have founded hospices, such as St Christopher’s in London.
 - Beliefs behind the action, not only a list of what hospices do
 # 4 | Non-religious views @B2.3a
 (q) Outline **two** non-religious beliefs about the value of life.

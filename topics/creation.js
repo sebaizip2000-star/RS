@@ -114,14 +114,19 @@ Christians believe that animals are part of God’s good creation, so cruelty is
 `,exam:`
 # 12 | Did God cause the universe? @B1.1a
 (q) “God caused the universe to exist.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Say that science asks how the universe began, and religion asks why.
+A. The universe needs a first cause // Aquinas: the chain of causes cannot go back for ever // So something without a cause, God, must have started it
+C. Science explains the beginning without God // The Big Bang, supported by red shift // So people no longer need Genesis to explain it
+R. The Big Bang does not say why there is anything // Many Catholics and Anglicans believe that God caused it // So science removes the six-day story, but not God
 + The Bible | for | Genesis 1:1 says that God created the heavens and the earth. For Christians this has God’s authority.
-+ A first cause | for | Everything that begins has a cause, so the universe needs one outside itself (Aquinas).
-+ Science | against | The Big Bang and evolution explain what happened without needing God.
 + What caused God? | against | Russell said that the universe is “just there”. If God needs no cause, perhaps the universe needs none either.
 + Both | both | Many Christians say that the Big Bang is how God did it, so the two sides are not really enemies.
 J. Science describes how the universe grew, but it does not say why there is anything at all. So belief that God caused it is reasonable, although it depends on faith and cannot be proved.
-(a) Many Christians would agree, because Genesis 1:1 says that “God created the heavens and the earth”. Aquinas supports this with reason. Everything that begins to exist has a cause, and the chain of causes cannot go back for ever, so there must be a first cause, which is God. This is a strong point because it does not depend on the Bible, so it could persuade someone who is not a Christian. However, it is open to a serious reply. Bertrand Russell argued that the universe may be “just there”. If God can exist without a cause, then it is not clear why the universe cannot.
-(a) Others would disagree because the Big Bang theory, supported by evidence such as red shift, explains how the universe began. This weakens a literal reading of Genesis. Yet it does not remove God altogether, since it does not explain why the Big Bang happened. Many Catholics and Anglicans accept the theory as the way in which God created. Therefore the evidence of science defeats the six-day story, but not the claim that God was behind it.
+(a) Christians believe that God made the universe, while many atheists think that science can explain it without him. The question is whether God is still needed as its cause.
+(a) Many Christians would agree, because the universe must have come from something. Aquinas argued that everything that begins to exist has a cause, and that the chain of causes cannot go back for ever. So there must be a first cause, which is God. This is a strong point, because it does not depend on the Bible.
+(a) Others would disagree, because science gives another explanation. The Big Bang theory, supported by evidence such as red shift, describes how the universe began. Bertrand Russell also said that the universe is “just there”. If God can exist without a cause, then perhaps the universe can too, so God is not needed.
+(a) Christians can reply that the Big Bang explains **how** the universe grew, but not **why** there is anything at all. Many Catholics and Anglicans accept the theory as the way in which God created. This answers the scientific argument well, because the two do not have to compete. It does not fully answer Russell, who thinks that the question “why?” may have no answer.
+(a) In conclusion, science defeats a literal six-day creation, but not the belief that God was behind it. So it is reasonable to believe that God caused the universe, although it depends on faith and cannot be proved.
 - Different views **within** Christianity, not only “religion against science”
 - Reasons weighed up, not just listed
 - A judgement that follows from the argument
@@ -130,6 +135,7 @@ J. Science describes how the universe grew, but it does not say why there is any
 (q) Explain why some religious people believe that they should care for the planet.
 (a) Christians believe that God owns the earth. Psalm 24 says, “The earth is the LORD’s”. This means that people are only looking after something that belongs to God, which is called stewardship. In Genesis 2:15 God puts man in the garden “to cultivate and keep it”. So a Christian who pollutes a river is not only being careless, but is failing in a job that God gave.
 (a) They also believe that they should love their neighbour. Damage to the planet hurts other people, and often the poorest most, through floods and failed crops. So caring for the planet is one way to obey Jesus’ command. It also protects generations who are not born yet.
+(a) They also believe that all creatures matter to God. Genesis says that God saw everything that he had made and that it was very good. This means that animals and plants have value of their own, and are not only there for people to use. So Christians may support conservation groups such as A Rocha.
 - Two or three reasons, each explained in depth
 - A teaching linked to the reason
 - “This means that…” or “so…” after each teaching

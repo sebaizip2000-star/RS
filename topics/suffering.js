@@ -117,13 +117,18 @@ Suffering can push people in either direction. Some give up their faith. Others 
 `,exam:`
 # 12 | Is suffering a test? @B1.7c
 (q) “Suffering is part of the test of life.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Job | for | He lost everything and kept his faith, so suffering showed how deep his trust was.
+I. Say that Christians want to explain why a loving God allows suffering.
+A. Suffering can test and strengthen faith // Job lost everything but still said, “Blessed be the LORD’s name” // It showed that he loved God, not only God’s gifts
+C. Some people cannot learn from it // A baby who dies of cancer // A loving God would not test someone in this way
+R. Christians say that we cannot see God’s whole plan // Job was never told why he suffered // This may comfort believers, but it does not show that suffering is a test
 + Growing | for | Irenaeus and Hick say that hardship builds courage and love. “Suffering produces perseverance”.
 + Not a test, a result | against | Augustine says that suffering came from the Fall, not from God’s plan.
-+ Pointless suffering | against | Babies who die cannot pass a test. Atheists say that suffering has no purpose.
 J. Some suffering does make people stronger, so it can work **like** a test. But so much of it is too severe, or falls on those who cannot learn from it, that a test is not a full explanation.
-(a) Some Christians would agree, and might use the Book of Job. Job lost his children and his health but still said, “Blessed be the LORD’s name”. His suffering tested whether he loved God or only the good things God gave him. Irenaeus also taught that people grow into God’s likeness by facing hardship. This is convincing for some suffering, because we do see people become more patient and caring after a difficult time.
-(a) However, this reasoning fails when the person suffering cannot learn. A baby who dies of cancer has no chance to pass any test, and it would be cruel to use a baby to test the parents. This is a serious objection, because a loving God would not act in this way. Augustine offers another Christian answer, which is that suffering is not God’s plan at all but a result of the Fall. For this reason the statement explains only a small part of suffering. It may describe how some people **use** their suffering, but it does not explain why suffering is there.
+(a) Christians believe that God is loving, so they need to explain why people suffer. One answer is that suffering is a test, but not all Christians accept it.
+(a) Some Christians would agree, and might use the Book of Job. Job lost his children and his health but still said, “Blessed be the LORD’s name”. His suffering tested whether he loved God or only the good things that God gave him. Irenaeus also taught that people grow by facing hardship. This is convincing for some suffering, because people do become more patient and caring.
+(a) However, this reasoning fails when the person suffering cannot learn. A baby who dies of cancer has no chance to pass any test, and it would be cruel to use a baby to test the parents. Atheists say that this shows that there is no loving God. Augustine gives a different Christian answer, that suffering came from the Fall and was not God’s plan.
+(a) Christians could reply that people cannot see God’s whole plan, just as Job was never told why he suffered. This may help a believer to keep trusting God. But it admits that we do not know the reason, so it does not show that suffering is a **test**.
+(a) In conclusion, the statement explains only a small part of suffering. It may describe how some people use their suffering to grow, but it does not explain why it is there.
 - Two theodicies, weighed against each other
 - The word **test** examined
 - Examples that prove something
@@ -131,6 +136,7 @@ J. Some suffering does make people stronger, so it can work **like** a test. But
 (q) Explain why suffering may lead some people to reject belief in God.
 (a) Christians teach that God is all-loving and all-powerful. A loving God would want to stop suffering, and a powerful God could. As suffering still happens, some people decide that such a God cannot exist. David Hume used this argument.
 (a) Others reject God because of what has happened to them. If they pray for a child who is ill and the child dies, it may seem that nobody was listening. The usual explanations, for example that suffering makes us stronger, can feel cruel at such a time. So they may stop believing, or feel that God does not deserve their worship.
+(a) Some people think that science gives a better explanation. Earthquakes happen because plates in the Earth move, and diseases are caused by viruses and genes. These things harm good and bad people alike. This is what they would expect if there is no God in control, so they do not need belief in God.
 - The steps of the argument, not only “because it is sad”
 - Two separate reasons
 # 4 | Natural evil @B1.7a
@@ -142,5 +148,6 @@ J. Some suffering does make people stronger, so it can work **like** a test. But
 (q) Explain how religious people might respond to the suffering of others.
 (a) Christians may give practical help, because Jesus said that whatever people do for “the least of these” they do for him. For example, they might support Christian Aid after a flood, or visit people in a hospice. They see the person in need as someone made in God’s image, so helping is a duty as well as a kindness.
 (a) They may also pray for people who suffer. This is called intercession. They believe that God hears and can give strength, even if he does not take the problem away. It also comforts those who are suffering to know that they are not forgotten.
+(a) They may also try to remove the cause. For example, Christians may campaign for fairer trade, or for better safety rules after a disaster. The prophet Amos called for justice to “roll on like rivers”. So they believe that God wants them to prevent suffering, and not only to comfort people afterwards.
 - Actions **and** the beliefs behind them
 `});

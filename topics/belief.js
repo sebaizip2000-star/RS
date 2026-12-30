@@ -118,13 +118,18 @@ Agnostics say that the evidence is balanced, or that God would be beyond human u
 `,exam:`
 # 12 | Is the design argument convincing? @B1.6a
 (q) “The design of the world proves that God exists.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Paley’s watch | for | A watch needs a maker. The world is more complex, so it needs one too.
+I. Say what the design argument is, and notice the word “proves”.
+A. The world looks designed // Paley: a watch needs a watchmaker, and the eye is more complex than a watch // So the world must have a designer, God
+C. Evolution explains the same evidence // Darwin: small changes over millions of years, with no plan // So things can look designed without a designer
+R. God may have planned the laws that make evolution possible // Gravity is just right for life // This rescues a designer as possible, but not as proved
 + Fine-tuning | for | Gravity and Earth’s distance from the Sun are just right for life, which looks planned.
-+ Evolution | against | Natural selection explains complex living things with no designer.
 + Bad design | against | Earthquakes and disease suggest no designer, or one who is not all-loving.
 J. The argument can support a faith that someone already has, but “proves” is too strong, because there is another good explanation of the same evidence.
-(a) Many Christians would support the statement by using William Paley’s watchmaker. If you found a watch, you would know from the way its parts work together that it had a maker. Paley said that the natural world, for example the human eye, shows the same signs of purpose, so it must have been designed by God. This fits Psalm 19, “The heavens declare the glory of God”. The strength of this argument is that anyone can see the evidence, whatever they believe.
-(a) However, Darwin’s theory of evolution gives another explanation. Eyes developed in small steps over millions of years, because creatures that saw better survived. This badly damages Paley’s example, because the appearance of design no longer needs a designer. Christians can reply that God planned the laws that make evolution possible, and that these laws are exactly right for life. This is a better version of the argument, but it shows only that a designer is **possible**. Since the same facts fit both views, design may support belief in God but does not prove it.
+(a) The design argument says that order and purpose in the world point to a designer, who is God. The question is whether it is strong enough to **prove** that God exists.
+(a) Many Christians would agree, because the world seems to be made for a purpose. William Paley said that if you found a watch, its working parts would show that it had a maker. The human eye is even more complex, so the world must have a maker too. The strength of this argument is that anyone can look at the evidence, whatever they believe.
+(a) However, Darwin’s theory of evolution explains the same evidence in another way. Eyes developed in small steps over millions of years, because creatures that saw better survived. This badly damages Paley’s example, because the appearance of design no longer needs a designer.
+(a) Christians can reply that God planned the laws that make evolution possible. If gravity were slightly different, there might be no life at all, so the universe seems to be set up for us. This is a better version of the argument, because it accepts the science. But it shows only that a designer is **possible**, since chance could also be the reason.
+(a) In conclusion, the same facts fit a world with God and a world without one. Design can support the faith that someone already has, but “proves” is too strong.
 - The comparison finished: watch to maker, **world to God**
 - Darwin used as a reply, not only mentioned
 - The word “proves” tested
@@ -132,7 +137,8 @@ J. The argument can support a faith that someone already has, but “proves” i
 # 6 | The argument from causation @B1.6a
 (q) Explain the argument from causation for the existence of God.
 (a) The argument begins with something we can all see. Everything that happens has a cause, and that cause had a cause before it. For example, a tree comes from a seed, which came from another tree. Aquinas said that this chain cannot go back for ever, because then there would be no beginning and nothing would exist now.
-(a) So there must have been a first cause that was not caused by anything else. Christians say that this is God, because only God is eternal and does not depend on anything. Some use the Big Bang to support this. If the universe had a beginning, then something outside it must have started it.
+(a) So there must have been a first cause that was not caused by anything else. Christians say that this is God, because only God is eternal and does not depend on anything.
+(a) Science can be used to support this last step. Most scientists think that the universe began with the Big Bang. If the universe had a beginning, then something outside it must have started it. For Christians this fits the belief that God is the first cause.
 - Clear steps, in order
 - An example
 - The final step from “first cause” to **God**
@@ -145,5 +151,6 @@ J. The argument can support a faith that someone already has, but “proves” i
 (q) Explain how a religious upbringing may lead to belief in God.
 (a) Parents may pray with their children and read them Bible stories from an early age. This makes God a normal part of life, like a member of the family, so the child grows up trusting that God is real. Catholic parents promise to do this when their child is baptised.
 (a) The child will also belong to a church. They may go to Sunday school, make friends there and see adults whose faith makes them kind. Because these are people that they respect, they are likely to share their beliefs. Festivals such as Christmas also link belief with happy memories.
+(a) Parents also teach by example. A child may see them pray in a crisis or forgive someone who has hurt them. This shows that belief makes a difference in real life. As a result the child may want the same faith, and not only copy what they were told.
 - **How** it leads to belief, step by step
 `});

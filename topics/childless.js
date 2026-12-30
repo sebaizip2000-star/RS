@@ -117,13 +117,18 @@ M. A **religious** reason: people who are called to be priests, monks or nuns
 `,exam:`
 # 12 | Should Christians adopt? @B2.8a
 (q) “Religious people should adopt children.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Love in action | for | James 1:27 says that true religion cares for orphans. Jesus welcomed children.
+I. Say that Christians agree on caring for children, but not on whether adopting is a duty.
+A. The Bible tells believers to care for orphans // James 1:27, and Paul says that God has adopted Christians // To adopt is to copy what God has done
+C. Not everyone can be a good adoptive parent // Children who need adopting have often been badly hurt // Someone who adopted only from duty could harm the child
+R. Christians can obey the same teaching in other ways // Fostering, or supporting Safe Families and Home for Good // So the duty is to help, not always to adopt
 + God’s example | for | Paul says that God has adopted Christians. Joseph brought up Jesus.
 + Not everyone can | against | Some people lack the money, health or skills. A bad adoption could harm a child.
-+ Other ways to help | against | They can foster, give money or support other families.
 J. Religious people should make sure that children in need are cared for. That does not mean that each of them must adopt.
-(a) Christians have good reasons to agree. The Bible says that caring for orphans is part of true religion, and St Paul describes Christians as adopted by God. So a couple who adopt are copying what God has done for them. This is a strong religious argument, because it goes to the heart of the faith instead of resting on one rule.
-(a) However, “should” suggests a duty for all, and this causes problems. Children who need adopting have often been badly hurt, and they need parents with time and patience. If someone adopted only out of duty, the child might suffer again. Christians can obey the same teaching by fostering, or by giving to a charity such as Safe Families and Home for Good. Atheists would add that anyone can be a good adoptive parent, so there is no reason to expect it only of religious people. For these reasons adoption is a fine choice for some, but not a duty for all.
+(a) Most religious people agree that children in need should be cared for. The disagreement is about the word “should”, which makes adoption sound like a duty.
+(a) Christians have good reasons to agree. James 1:27 says that caring for orphans is part of true religion, and St Paul describes Christians as adopted by God. So a couple who adopt are copying what God has done for them. This is a strong religious argument, because it goes to the heart of the faith and does not rest on one rule.
+(a) However, adoption is not right for everyone. Children who need a new family have often been badly hurt, and they need parents with time and patience. If someone adopted only out of duty, the child might suffer again. This matters most, because the child’s needs should come before the adult’s wish to be good.
+(a) A Christian could reply that following Jesus is often difficult, so this is no excuse to do nothing. This is a fair point. But people can obey the same teaching by fostering, or by giving to a charity such as Safe Families and Home for Good. So the Bible gives a duty to **help**, but not a duty to adopt.
+(a) In conclusion, adoption is a wonderful choice for some religious people. The statement goes too far, because it turns one good way of helping into a rule for all.
 - The word **should** weighed up
 - The child’s needs considered
 - Religious teaching applied
@@ -131,6 +136,7 @@ J. Religious people should make sure that children in need are cared for. That d
 (q) Explain why Christians have different attitudes to contraception.
 (a) Catholics believe that every act of sex should be open to new life. Pope Paul VI taught this in Humanae Vitae in 1968, and it goes back to God’s command to “be fruitful”. So using the pill or a condom puts a barrier in the way of God’s plan. They accept natural family planning, because it blocks nothing.
 (a) Many Protestants believe that sex is also meant to express love, even when a couple do not want a child. They think that it is responsible to have only the children whom you can look after well. The Church of England has accepted contraception in marriage since 1930. So the disagreement comes from different views about what sex is for.
+(a) Others look at what is best for the people involved. Condoms can prevent the spread of HIV, and too many pregnancies can harm a woman’s health. These Christians believe that love for your neighbour, or for your husband or wife, can make contraception the right choice.
 - The reason **behind** each view
 - Correct detail for each Church
 # 4 | Reasons for not having children @B2.8a
@@ -142,6 +148,7 @@ J. Religious people should make sure that children in need are cared for. That d
 (q) Explain why some Christians choose to be celibate.
 (a) They want to follow the example of Jesus, who did not marry. Catholic priests believe that they stand in the place of Christ at Mass, so living as he did is a sign of their calling.
 (a) They also believe that it leaves them free to serve God. St Paul was single and wrote that it was good to stay that way. A monk or nun without a family can give all their time to prayer and to people in need. They see it as another way to love, not as a rejection of love.
+(a) Some see it as a gift from God. St Paul called it a gift, and said that not everyone has it. So a person who feels that God has called them to a single life is not missing something. They are accepting the kind of life that God has chosen for them.
 - Religious reasons, explained
 - An example, such as priests or nuns
 `});

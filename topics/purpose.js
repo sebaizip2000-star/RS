@@ -103,13 +103,18 @@ Christians reply that people in every age and place have asked it, and that this
 `,exam:`
 # 12 | Does life need God to have meaning? @B2.2c
 (q) “Life has no purpose without God.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Made for a reason | for | God created people on purpose, so our purpose comes from him. Augustine said that our hearts are “restless”.
+I. Say that the disagreement is about whether purpose is given to us or chosen by us.
+A. God made people for a reason // Augustine: “our heart is restless, until it repose in Thee” // Success and money cannot fully satisfy us
+C. People find purpose without God // A doctor who does not believe in God but saves lives // Sartre and Humanists say that we choose our own purpose
+R. A Christian says that the doctor serves God’s purpose without knowing it // This only works for someone who already believes in God // So it does not prove the statement
 + Lasting meaning | for | If death ends everything, all that we do will be forgotten.
 + We make meaning | against | Sartre and Humanists say that people choose their own purpose.
-+ Good lives without God | against | Many atheists live full and generous lives.
 J. Atheists clearly do find purpose, so the statement is too strong. What they do not have is a purpose given from outside that lasts for ever, and people disagree on whether that is needed.
-(a) Christians might agree, because they believe that God created people for a reason. Augustine wrote that “our heart is restless, until it repose in Thee”. This means that money, success and even friendship cannot fully satisfy us, because we were made to know God. Many people do say that they feel something is missing even when life goes well, which gives this argument some support. However, a restless feeling does not prove that God exists. It may just be part of being human.
-(a) Humanists would disagree. They say that people find meaning in love, work and helping others, and that these matter **more** if this life is the only one. A doctor who does not believe in God but saves lives clearly has a purpose. This is a powerful example, because it shows that the statement is not true to how people really live. A Christian could answer that the doctor is serving God’s purpose without knowing it, but that only works for someone who already believes in God. So people can have purpose without God, though not the eternal purpose that Christians describe.
+(a) Christians believe that God gives life its purpose. Humanists think that people can choose a purpose for themselves, so they would reject the statement.
+(a) Christians might agree, because they believe that God created people for a reason. Augustine wrote that “our heart is restless, until it repose in Thee”. This means that money, success and even friendship cannot fully satisfy us, because we were made to know God. Many people do say that they feel something is missing even when life goes well.
+(a) Humanists would disagree, because people find meaning in love, work and helping others. A doctor who does not believe in God but saves lives clearly has a purpose. Sartre also said that we make our own purpose by what we choose. The example of the doctor is powerful, because it shows how people really live.
+(a) A Christian could reply that the doctor is serving God’s purpose without knowing it. This is possible, but it only persuades someone who already believes in God. In the same way, a restless feeling does not prove that God made us, since it may just be part of being human. So the reply does not rescue the statement.
+(a) In conclusion, “no purpose” is too strong, because many atheists live good and meaningful lives. What they do not have is a purpose that is given by God and lasts for ever, and people disagree about whether that is needed.
 - Purpose **given** and purpose **chosen** compared
 - A real example tested
 - The word “no” in the statement challenged
@@ -117,6 +122,7 @@ J. Atheists clearly do find purpose, so the statement is too strong. What they d
 (q) Explain why some Christians believe that good works are important for salvation.
 (a) They follow the teaching of the Bible. James 2:17 says that faith without works “is dead”. This means that a person who says they believe but never helps anyone does not have real faith, so good works show that their faith is alive.
 (a) They also remember the Parable of the Sheep and the Goats. Jesus said that people who fed the hungry and visited prisoners would have eternal life. As a result, Catholics teach that people must respond to God’s grace with acts of love. They do not think that they earn heaven by themselves, but that God works through what they do.
+(a) They also believe that good works are part of following Jesus. He washed his disciples’ feet and told them to do the same for others. This means that faith is a way of life and not only a set of ideas. So by serving others they grow closer to God.
 - **Why** works matter to them
 - The role of grace shown correctly
 # 4 | Purpose of life @B2.2a

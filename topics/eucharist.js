@@ -114,6 +114,7 @@ D. They disagree about **how God comes to people**: through sacraments, through 
 (q) Explain why the Eucharist is important to many Christians.
 (a) It is a way of obeying Jesus. At the Last Supper he told his disciples, “Do this in memory of me”. By sharing bread and wine Christians remember that he gave his body and blood for them. This keeps his death at the centre of their faith.
 (a) For Catholics it is even more than that. They believe that the bread and wine become the body and blood of Christ, so in the Eucharist they meet Jesus himself. This gives them the strength to live as he taught during the week. It is why Catholics are expected to go to Mass every Sunday.
+(a) It also unites Christians with each other. St Paul said that those who share one bread are one body. People of different ages, jobs and races receive it side by side. This reminds them that they are equal before God and should care for each other.
 - The **meaning**, not a description of the service
 # 4 | Celebrating the Eucharist @C3.2c
 (q) Outline **two** features of a Eucharist service.

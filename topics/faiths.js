@@ -117,13 +117,18 @@ M. **Judge:** the **way** it is done may matter more than whether it is done
 `,exam:`
 # 12 | Should people try to convert others? @B4.4b
 (q) “It is wrong to try to convert people.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Respect | for | It can suggest that other people’s faith has no value. Pluralists think that conversion is not needed.
+I. Say that the disagreement is about whether sharing a faith shows love or a lack of respect.
+A. It can show a lack of respect // Pluralists such as John Hick: the great religions lead to the same reality // So there is no need to change anyone’s faith
+C. Christians were told to share their faith // “Go and make disciples of all nations” (Matthew 28:19) // It would be selfish to keep good news to yourself
+R. This only works if the other person is free to say no // Article 18 protects the right to choose or change a religion // So sharing is right, but pressure is wrong
 + Harm | for | It can cause conflict, and some vulnerable people are put under pressure.
 + Jesus’ command | against | “Go and make disciples of all nations” (Matthew 28:19).
-+ Love and freedom | against | If you believe that you have good news, it would be unkind to keep it to yourself. Freedom of religion covers sharing it.
 J. Offering is not the same as forcing. It is wrong to pressure people but not to tell them what you believe.
-(a) Some people would agree with the statement. Pluralists such as John Hick think that the great religions lead to the same reality, so there is no need to change someone’s faith. Trying to do so may upset families and make communities distrust each other. This is a serious concern in a multi-faith society where people need to live side by side.
-(a) Many Christians, especially evangelicals, would disagree. Jesus told his followers to “make disciples of all nations”, so for them it is a matter of obedience. They also see it as an act of love. If you believed that you knew the way to eternal life, it would be selfish to say nothing. This point is persuasive, because it shows that converting others need not come from pride. Yet it only works if the other person is free to say no. Therefore it is wrong to use pressure or tricks, but it is not wrong to share a belief honestly and accept the answer.
+(a) Trying to convert people means trying to persuade them to change their religion. Some people see this as an act of love, and others see it as a lack of respect.
+(a) Some people would agree with the statement. Pluralists such as John Hick think that the great religions are different paths to the same reality. This means that there is no need to change someone’s faith. Trying to do so may upset families and make communities distrust each other, which is a serious concern in a multi-faith society.
+(a) Many Christians, especially evangelicals, would disagree. Jesus told his followers to “make disciples of all nations”, so for them it is a matter of obedience. They also see it as love. If you believed that you knew the way to eternal life, it would be selfish to say nothing. This is persuasive, because it shows that the reason need not be pride.
+(a) A critic could reply that a good reason does not stop people from feeling pressured. This is true, and vulnerable people need protecting. But Article 18 of the Universal Declaration gives everyone the right to change their religion, and that would mean little if nobody could tell them about another one. So the reply counts against pressure, not against sharing.
+(a) In conclusion, it is wrong to use pressure or tricks to convert someone. It is not wrong to share a belief honestly and then accept the answer.
 - Different Christian views
 - Sharing and forcing separated
 - A judgement on “wrong”
@@ -131,6 +136,7 @@ J. Offering is not the same as forcing. It is wrong to pressure people but not t
 (q) Explain why some Christians work with people of other faiths.
 (a) They want to live in peace. When people do not know each other, they often believe stereotypes. By sharing meals or visiting a mosque, Christians and Muslims can become friends, and this makes hatred less likely. Jesus told his followers to love their neighbour, which includes neighbours of another faith.
 (a) They also share many values. Most religions teach people to care for the poor, so a church, a mosque and a gurdwara can run a food bank together and help more people than they could alone. The Catholic Church teaches that it “rejects nothing that is true and holy” in other religions, so Catholics can do this without giving up their own beliefs.
+(a) They may also want to understand their own faith better. When someone asks a Christian why they pray or what they believe about Jesus, they have to think about the answer. So talking to people of other faiths can make their own belief clearer and stronger.
 - Reasons, not a list of activities
 - Other **religions**, not other Churches
 # 4 | Exclusivism @B4.4a

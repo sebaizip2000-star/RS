@@ -108,13 +108,18 @@ M. Do **not** write about heaven. This was the weakest answer on the 2025 paper.
 `,exam:`
 # 12 | One God @B1.5b
 (q) “There is only one God.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Say that people who disagree may believe in many gods, or in none.
+A. There cannot be two almighty beings // Each could stop the other, so neither would be all-powerful // So if God is almighty, there is only one
+C. Atheists say that there is no God at all // Suffering makes an all-loving, all-powerful God hard to believe in // So “one” is as doubtful as “many”
+R. Suffering may have a reason, such as free will // The argument was about how many gods, not whether there is one // So it still stands against belief in many gods
 + Scripture | for | “The LORD is one” (Deuteronomy 6:4), and the first commandment forbids other gods.
-+ Reason | for | There cannot be two almighty beings, and one set of natural laws suggests one maker.
 + Many gods | against | Some believers worship many gods, who each show a different side of the divine.
-+ No God | against | Atheists say that there is no good evidence for any god.
 J. If God is almighty, one God makes more sense than several. Whether there is a God at all is a separate question, and it depends on other evidence.
-(a) Christians would agree, because Deuteronomy 6:4 teaches that “The LORD is one”. There is also a logical reason. Christians believe that God is omnipotent. If there were two omnipotent beings, each could stop the other, so neither would really be all-powerful. This is a good argument because it does not depend on scripture. Some people would say that the Trinity contradicts it, but Christians answer that Father, Son and Holy Spirit are three persons in one God, not three gods.
-(a) Some people disagree because they believe in many gods. However, many Hindus see their gods as forms of one reality, Brahman, so this view is closer to the statement than it seems. The stronger challenge comes from atheists, who say that there is no evidence for even one. They would point to suffering as a reason to doubt an all-loving God. So, among people who believe, the case for one God is strong, but the statement cannot be proved to those who do not.
+(a) Christians, Jews and Muslims all believe that there is one God. Other people believe in many gods, or in none, so the statement can be challenged from two directions.
+(a) Christians would agree. Deuteronomy 6:4 teaches that “The LORD is one”, and there is also a logical reason. If there were two omnipotent beings, each could stop the other, so neither would really be all-powerful. This is a good argument, because it does not depend on scripture.
+(a) Atheists would disagree, because they say that there is no good evidence for any god. They may point to the suffering of innocent people. An all-loving God would want to stop it, and an almighty God could. For them the statement is wrong because the true number is none.
+(a) Christians can reply that God allows suffering because he gives people free will. This explains cruelty, but not earthquakes, so it is only a partial answer. However, the atheist argument is about **whether** there is a God. It does nothing to support belief in many gods, so the point about two almighty beings still stands.
+(a) In conclusion, if an almighty God exists, then one God makes more sense than several. Whether there is a God at all is a separate question, and the statement cannot be proved to those who do not believe.
 - Qualities of God used as **reasons**
 - More than one other view
 - A judgement that notices what the statement claims
@@ -122,6 +127,7 @@ J. If God is almighty, one God makes more sense than several. Whether there is a
 (q) Explain why it is important for some religious believers that God is almighty.
 (a) Christians believe that an almighty God can answer their prayers. If someone in their family is ill, they can ask for help and trust that God is able to act. Without this belief, prayer would be little more than hoping.
 (a) It also gives them hope that evil will not win. Christians believe that God showed his power by raising Jesus from the dead. So however bad the world seems, they trust that God is strong enough to put it right, at the last judgement if not before. This can help them to keep going when they suffer.
+(a) It also gives them a reason to worship and obey God. They believe that an almighty God made the whole universe out of nothing. This fills them with wonder and reminds them that they depend on him. So they praise him in church and try to follow his commands.
 - **Why** it matters, not only what the word means
 - An effect on what believers do or feel
 # 4 | Ultimate reality without God @B1.5c

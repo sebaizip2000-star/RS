@@ -137,6 +137,7 @@ D. They disagree about **what gives a festival its meaning**: what people do, or
 (q) Explain the significance of Christmas for Christians.
 (a) Christmas celebrates the incarnation. John’s Gospel says that “the Word became flesh, and lived among us”. This means that God did not stay far away but became human in Jesus. Christians can therefore believe that God understands their lives, including poverty and pain.
 (a) It also marks the beginning of salvation. The angel told the shepherds that a “Saviour” had been born. Christians believe that Jesus came to save people from their sins, so without his birth there would be no crucifixion or resurrection. This is why it is a time of great joy, with carols and a service at midnight.
+(a) It also shows what God is like. Jesus was laid in a manger, and shepherds were among the first to hear the news. This tells Christians that God cares about poor and ordinary people. For this reason many churches give meals to homeless people at Christmas.
 - Belief first, then customs that express it
 # 4 | Christmas practices @C2.1b
 (q) Outline **two** ways in which Christians celebrate Christmas.

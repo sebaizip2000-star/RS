@@ -114,13 +114,18 @@ M. “Teach people that racism is wrong” is a simple point. Say what would be 
 `,exam:`
 # 12 | Is law the best answer to racism? @B4.3c
 (q) “Laws are the best way to overcome racism.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Laws protect | for | The Equality Act 2010 stops employers and landlords from discriminating.
+I. Explain the difference: discrimination is what people do, and prejudice is what they think.
+A. Laws protect people now // The Equality Act 2010 makes it illegal to refuse someone a job because of race // It works even if racists do not become kind
+C. A law cannot change the heart // The Bible calls someone who claims to love God but hates his brother “a liar” // Someone may obey at work and still teach their children to hate
+R. Over time laws also change what people accept // But this is slow, and it needs education too // So laws stop discrimination, and other things end prejudice
 + Laws teach | for | When something is illegal, people begin to see it as wrong.
-+ Hearts must change | against | Prejudice is in the mind. Christians believe that people need to see others as God’s children.
 + Education and contact | against | Racism often comes from ignorance, so meeting people works better.
 J. Laws are needed first, because they protect people now. But they only control actions, so education and faith are needed to end prejudice.
-(a) Laws have made a real difference. In the UK the Equality Act 2010 makes it illegal to refuse someone a job because of their race, and in the USA the Civil Rights Act followed the campaigns of Martin Luther King. Laws give victims a way to get justice. They also show what a society thinks is acceptable, so over time they can change attitudes. This is a strong case, because it helps people straight away and does not depend on racists becoming kind.
-(a) However, a law cannot make people respect each other. Someone may obey it at work and still teach their children to hate. Christians believe that racism is a sin that begins in the heart. The Bible says that a person who claims to love God but hates his brother is “a liar”. So churches try to bring people of different races together, because it is harder to fear someone you know. This goes deeper than a law, although it is slower. The best answer is both: laws to stop the harm, and education and friendship to remove the cause.
+(a) Racism includes discrimination, which is how people act, and prejudice, which is how they think. The question is whether laws are the best way to deal with both.
+(a) Some people would agree, because laws protect people straight away. In the UK the Equality Act 2010 makes it illegal to refuse someone a job because of their race. This gives victims a way to get justice. It is a strong argument, because it does not depend on racists becoming kind.
+(a) Others would disagree, because a law cannot make people respect each other. Christians believe that racism is a sin that begins in the heart. The Bible says that a person who claims to love God but hates his brother is “a liar”. Someone may obey the law at work and still teach their children to hate, so the cause remains.
+(a) Supporters of the law could reply that it also changes attitudes over time, because it shows what a society thinks is acceptable. There is some truth in this. But it is slow, and people often change more when they meet and get to know each other. Churches can help by bringing people of different races together.
+(a) In conclusion, laws are needed first, because they stop the harm. But they are not enough to **overcome** racism, since only education, friendship and faith can remove the prejudice behind it.
 - “Best” judged by comparing ways
 - Prejudice and discrimination kept apart
 - Christian teaching applied to racism
@@ -128,6 +133,7 @@ J. Laws are needed first, because they protect people now. But they only control
 (q) Explain why Christians believe that racism is wrong.
 (a) The Bible teaches that God made all people. Genesis says that people are made in God’s image, and Acts 17:26 says that God made every nation “from one blood”. So no race is better than another, and to insult someone because of their race is to insult God, who made them.
 (a) Jesus also taught it by his example. In the Parable of the Good Samaritan, the person who helps is from a group that his listeners despised. This showed them that a neighbour can belong to any race. Christians try to follow this by welcoming refugees or by challenging racist remarks.
+(a) St Paul also taught that Christians are united. He wrote that there is “neither Jew nor Greek”, because all are one in Christ. This means that a church which treats people differently because of race is going against the gospel. So everyone should be welcomed and able to lead.
 - Teaching, meaning and effect each time
 # 4 | A multi-ethnic society @B4.3b
 (q) Outline **two** benefits of living in a multi-ethnic society.

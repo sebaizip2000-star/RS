@@ -98,13 +98,18 @@ M. Christian teaching supports **both**: justice for the victim, and forgiveness
 `,exam:`
 # 12 | Should bullying be a crime? @B3.3b
 (q) “Bullying should be a crime.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Protecting victims | for | Christians should “open your mouth for the mute”. A law gives victims power.
+I. Say that the disagreement is about how to stop bullying, not whether it is wrong.
+A. Victims need protection // Proverbs 31: speak up for those who cannot speak for themselves // A law would show that society is on their side
+C. Many bullies are children who need to change // Christians believe that people can repent // A criminal record could make them angrier and harm their future
+R. Serious bullying cannot be left to forgiveness // Assault, threats and hate crime are illegal already // So the worst cases are covered without a new law
 + It is serious | for | It can lead to depression or self-harm, just as an assault can.
-+ Bullies are often children | against | They may have been hurt themselves, and can change. Christians believe in forgiveness.
 + Already covered | against | Assault, threats and hate crime are illegal now. Name-calling would be hard to prove.
 J. The worst bullying is already a crime, and should be. For the rest, inclusion and restorative justice are more likely to change people than a court.
-(a) Some people would agree because bullying does serious damage. A victim may become too afraid to leave the house. Christians might support this by using Proverbs 31, which tells them to speak up for those who cannot speak for themselves. Making it a crime would show victims that society takes their side. This is a good reason, though it depends on the police being able to prove what happened, and much bullying is hidden.
-(a) Others would disagree because many bullies are children who have been hurt themselves. A criminal record could stop them from getting a job and make them more angry. Christians believe that people can repent, so they may prefer restorative justice, where the bully hears about the harm and makes up for it. This is more convincing for name-calling or leaving someone out, because it deals with the cause. It would be too weak for violence, but violence is against the law already. Therefore a new crime is not needed, although schools and police should use the laws that exist.
+(a) Nearly everyone agrees that bullying is wrong. The disagreement is about whether the best way to stop it is to make it a crime.
+(a) Some people would agree, because victims need to be protected. Christians might point to Proverbs 31, which tells them to speak up for those who cannot speak for themselves. A law would show victims that society takes their side, and might make bullies think twice. This is a good reason, although much bullying is hidden and would be hard to prove.
+(a) Others would disagree, because many bullies are children who have been hurt themselves. Christians believe that people can repent, so they may prefer restorative justice, where the bully hears about the harm and makes up for it. This deals with the cause, whereas a criminal record could stop a young person from getting a job and make them angrier.
+(a) Supporters of a law could reply that forgiveness is too weak an answer to violence. This is true, but assault, threats and hate crime are against the law already. So the reply shows that the law matters in the worst cases, not that all bullying needs a new crime.
+(a) Overall, I disagree with the statement. Schools and police should use the laws that exist against serious bullying. For name-calling or leaving someone out, inclusion and restorative justice are more likely to change the bully.
 - The difference between kinds of bullying
 - Justice **and** mercy
 - What a law would really change
@@ -112,6 +117,7 @@ J. The worst bullying is already a crime, and should be. For the rest, inclusion
 (q) Explain why inclusion may help to prevent bullying.
 (a) Bullies often choose people who seem different or alone. If a school makes everyone welcome, for example by having buddies for new pupils, there are fewer people on their own. This makes it harder for a bully to pick a victim, because others will stand up for them.
 (a) Inclusion also changes how people think. When pupils of different races and abilities work together, they learn that they have a lot in common. Prejudice often comes from ignorance, so it becomes weaker. Christians support this because Jesus ate with people whom others rejected.
+(a) Inclusion also gives victims the confidence to speak. A pupil who feels that they belong is more likely to tell a friend or a teacher. Bullying often goes on because it is kept secret, so this means that it can be stopped before it gets worse.
 - **How** inclusion prevents it
 - Two developed reasons
 # 3 | Types of bullying @B3.3a

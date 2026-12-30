@@ -117,13 +117,18 @@ M. If it asks about women’s role in **religion**, use ordination and Galatians
 `,exam:`
 # 12 | Women as leaders @B4.2b
 (q) “Women should be allowed to take any role in the Church.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Equal in God’s eyes | for | Galatians 3:28: “neither male nor female”. Both are made in God’s image.
+I. Say that Christians agree men and women are equal, but not that they have the same roles.
+A. All are equal before God // Galatians 3:28: “neither male nor female” // So there is no reason why a woman should not lead
+C. Jesus chose twelve men // Catholics say that the priest acts in the place of Christ // So the Church cannot change this, even if it wants to
+R. All twelve apostles were also Jewish // The Church does not say that priests must be Jewish // So the choice of men may belong to that time
 + Women in the Bible | for | Women were the first to tell others about the resurrection. Phoebe served the early Church.
-+ Jesus chose men | against | The twelve apostles were all men, and Catholics say that the Church cannot change this.
 + St Paul’s teaching | against | 1 Timothy 2:12 does not permit a woman to teach or have authority over a man.
 J. The arguments against depend on whether the customs of the first century should bind Christians today. Since Christians have changed other customs, the case for equality is stronger.
-(a) Many Protestants would agree. St Paul wrote that there is “neither male nor female; for you are all one in Christ Jesus”. If all are equal before God, there seems to be no reason why a woman should not lead. The Church of England has had women priests since 1994 and a woman Archbishop of Canterbury since 2026, so there are real examples of women doing the job well. A critic could reply that Galatians is about being saved, not about who can be a priest, so this verse alone does not settle the question.
-(a) Catholics would disagree. Jesus chose twelve men, and the priest acts in the place of Christ at Mass. They say that he broke other customs of his time, so he could have chosen women if he had wanted to. This is a thoughtful argument. However, all twelve were also Jewish, and the Church does not say that priests must be Jewish. This suggests that the choice of men may have been due to the time in which Jesus lived. On balance, equality is the principle that runs right through the New Testament, so women should be able to take any role.
+(a) Christians agree that God values men and women equally. They disagree about whether this means that both can do every job in the Church, including being a priest.
+(a) Many Protestants would agree, because the Bible says that all are equal. St Paul wrote that there is “neither male nor female; for you are all one in Christ Jesus”. The Church of England has had women priests since 1994 and a woman Archbishop of Canterbury since 2026. This shows that women can do the job well.
+(a) Catholics would disagree, because Jesus chose twelve men as his apostles. They believe that the priest acts in the place of Christ at Mass. They also say that Jesus broke other customs of his time, so he could have chosen women if he had wanted to. For them the Church has no right to change what he did.
+(a) This is a thoughtful argument, but there is a good reply. All twelve apostles were also Jewish, and the Church does not say that priests must be Jewish. This suggests that the choice of men may have been due to the time in which Jesus lived. A Catholic might answer that being a man matters in a way that being Jewish does not, but this has to be shown.
+(a) In conclusion, both sides use the Bible, but equality is a principle that runs right through the New Testament. For this reason I think that women should be able to take any role.
 - Both sides’ **best** arguments
 - Bible verses that point in different ways
 - A reason why one side is stronger
@@ -131,6 +136,7 @@ J. The arguments against depend on whether the customs of the first century shou
 (q) Explain why Christians believe that disabled people should be treated equally.
 (a) They believe that every person is made in the image of God. This does not depend on what a person’s body or mind can do. So a person with a severe disability has the same worth as an athlete, and treating them as less important insults the God who made them.
 (a) They also follow the example of Jesus. When people asked whose sin had caused a man to be born blind, Jesus said that nobody’s sin had. He spent time with people whom others avoided. For this reason churches should put in ramps and hearing loops and let disabled people lead, not only be helped.
+(a) St Paul also taught that the Church is like a body with many parts. He said that the parts that seem weaker are necessary. This means that a church is not complete without its disabled members, because each person has something to give.
 - Beliefs **and** what follows from them
 # 4 | Women’s rights @B4.2a
 (q) Outline **two** ways in which the rights of women have improved in the UK.

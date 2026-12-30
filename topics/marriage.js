@@ -122,13 +122,18 @@ M. Do not say that all Christians agree
 `,exam:`
 # 12 | Marriage or living together? @B2.5c, B2.5a
 (q) “Living together is just as good as marriage.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Love is what counts | for | A faithful couple who live together may be happier than a married couple who fight.
+I. Say that both can be loving, so the question is what marriage adds.
+A. Love matters more than a ceremony // Some couples live together happily for thirty years // They seem as committed as a married couple
+C. Marriage adds a promise // “Till death us do part”, in front of God and other people // It gives a reason to stay when life is hard
+R. Many marriages end in divorce // This shows that some people break the promise, not that it has no value // So marriage still offers something extra
 + Practical sense | for | Living together first helps people to choose wisely, and weddings cost a lot.
 + God’s plan | against | Genesis 2:24 and Hebrews 13:4 give marriage a special place. Catholics call it a sacrament.
-+ The promise | against | Public vows give security, especially to children, and marriage brings legal rights.
 J. The quality of love may be the same, but marriage adds a promise and legal protection. For Christians it also adds God’s blessing.
-(a) Many non-religious people would agree. They think that a relationship depends on love, trust and honesty, not on a ceremony. A couple who have lived together happily for thirty years seem just as committed as a married couple. Some liberal Christians accept this too. It is a fair point, because it judges people by how they treat each other.
-(a) Most Christians would disagree, because they believe that marriage is part of God’s plan. The vows promise love “till death us do part” in front of God and other people. This is an important difference. Living together can end without breaking any promise, whereas marriage gives each partner a reason to stay when life is difficult. A critic would say that many marriages end in divorce anyway, which weakens the argument. However, this shows that some people fail to keep the promise, not that the promise has no value. So living together can be just as **loving**, but it is not the same thing as marriage.
+(a) Many couples today live together, either before marriage or in place of it. The question is whether marriage adds anything that love alone does not give.
+(a) Many non-religious people would agree, because they think that a relationship depends on love, trust and honesty. A couple who have lived together happily for thirty years seem just as committed as a married couple. Some liberal Christians accept this too. It is a fair point, because it judges people by how they treat each other.
+(a) Most Christians would disagree, because they believe that marriage is part of God’s plan. The couple promise to love each other “till death us do part” in front of God and other people. Living together can end without breaking any promise, whereas marriage gives each partner a reason to stay when life is difficult.
+(a) A critic could reply that many marriages end in divorce, so the promise does not work. However, this shows that some people fail to keep the promise, not that it has no value. The reply does remind us that a ceremony cannot replace love, but it does not show that the two are equal.
+(a) In conclusion, living together can be just as **loving** as marriage. But marriage adds a public promise and legal protection, and for Christians God’s blessing, so it is not just as good.
 - What marriage **adds**
 - A fair account of the other view
 - “Just as good” judged directly
@@ -136,6 +141,7 @@ J. The quality of love may be the same, but marriage adds a promise and legal pr
 (q) Explain why marriage is important to some Christians.
 (a) They believe that God created it. Genesis 2:24 says that a man and a woman become “one flesh”. So a couple who marry are not only making a legal agreement. They are doing what God intended, and Catholics believe that they receive God’s grace to help them.
 (a) They also think that marriage is the best setting for bringing up children. The vows promise to stay together “for better, for worse”, so children can feel secure. The parents can teach them to pray and show them what Christian love looks like. In this way marriage helps the faith to continue.
+(a) They also believe that marriage shows what God’s love is like. Ephesians compares a husband’s love for his wife with Christ’s love for the Church. This means that a faithful and forgiving marriage can teach other people about God. So it matters to the whole Church, and not only to the couple.
 - Christian reasons, each explained
 # 4 | Same-sex marriage @B2.5b
 (q) Outline **two** reasons why some Christians support same-sex marriage.

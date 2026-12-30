@@ -107,13 +107,18 @@ M. Writing only about divorce or annulment misses the question. This lost many m
 `,exam:`
 # 12 | Should Christians accept divorce? @B2.6a
 (q) “Christians should never divorce.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Jesus’ teaching | for | “What therefore God has joined together, let no man separate” (Mark 10:9).
+I. Say that Christians agree marriage should last, but not on what to do when it fails.
+A. Jesus taught that marriage is for life // “What therefore God has joined together, let no man separate” // Catholics say that no court can undo a sacrament
+C. People need to be safe // Even the Catholic Church allows a legal separation or divorce to protect someone // Making a victim stay would not show Jesus’ love
+R. Mark’s Gospel gives no exception, but Matthew’s does // Matthew allows divorce for sexual immorality // So even the Bible does not say “never”
 + The vows | for | The couple promised “till death us do part” before God.
 + Forgiveness | against | God forgives people who fail. The Church of England allows remarriage.
-+ Safety | against | Nobody should be made to stay with a violent husband or wife. Even Catholics accept separation here.
 J. Divorce goes against what marriage is meant to be. But “never” would put a rule above people’s safety, and Jesus himself put people before rules.
-(a) Catholics would mostly agree, because Jesus said, “What therefore God has joined together, let no man separate”. They believe that marriage is a sacrament, so no court can undo it. This view takes the vows seriously, and gives couples a reason to work through problems. It is well supported, since Mark records Jesus’ words with no exception.
-(a) However, many Protestants point out that Matthew’s version does allow divorce for sexual immorality, so even the Bible does not say “never”. They also believe that God forgives people who have failed. This argument becomes strongest in cases of violence. If a wife is in danger, telling her to stay would not show the love that Jesus taught, and even the Catholic Church allows a legal separation or divorce to protect her. Therefore Christians should see divorce as a last resort, but “never” goes further than the Bible does.
+(a) All Christians believe that marriage should last for life. They disagree about whether divorce can ever be right when a marriage breaks down.
+(a) Catholics would mostly agree, because Jesus taught that marriage is permanent. He said, “What therefore God has joined together, let no man separate”. They believe that marriage is a sacrament, so no court can undo it. This view takes the vows seriously and gives couples a reason to work through their problems.
+(a) Many other Christians would disagree, because some marriages do real harm. If a wife is in danger from a violent husband, telling her to stay would not show the love that Jesus taught. Even the Catholic Church allows a legal separation or divorce to protect her. This argument is powerful, because it puts a person’s safety before a rule, as Jesus often did.
+(a) A Catholic could reply that Jesus’ words in Mark’s Gospel contain no exception. However, Matthew’s version allows divorce for sexual immorality. This weakens the case for “never”, because the Bible itself does not speak with one voice. The Catholic reply is still right that divorce should not be taken lightly.
+(a) In conclusion, divorce goes against what marriage is meant to be, so Christians should see it as a last resort. But “never” goes further than the Bible does, and could leave people in danger.
 - Mark **and** Matthew compared
 - “Never” tested with a hard case
 - Teaching from at least two Churches
@@ -121,6 +126,7 @@ J. Divorce goes against what marriage is meant to be. But “never” would put 
 (q) Explain why some Christians allow divorced people to marry again.
 (a) They believe that God forgives. When a marriage fails, people can admit their mistakes and ask God to forgive them. As Jesus told the woman caught in adultery that he did not condemn her, these Christians think that the Church should also offer a new start. A second marriage can be a sign of God’s mercy.
 (a) They also believe that marriage itself is good. St Paul said that “it’s better to marry than to burn”. If a divorced person falls in love again, it may be better for them to make a serious promise than to live together without one. For these reasons the Church of England lets priests marry divorced people.
+(a) Some also point to the Bible. In Matthew’s Gospel Jesus allows divorce for sexual immorality. These Christians believe that if a marriage can really end, then the person is free to marry again. So they see remarriage as something that the Bible permits in some cases.
 - About marrying **again**, not about divorce
 - A belief behind each reason
 # 4 | Effects of divorce @B2.6c

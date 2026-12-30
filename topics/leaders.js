@@ -128,6 +128,7 @@ D. They disagree about **how people reach God**: through priests and sacraments,
 (q) Explain why lay people are important in the Church.
 (a) They do much of the work that keeps a church going. They read in services, teach children and visit people who are ill. A priest with several churches could not do all this alone. St Paul compared the Church to a body, in which every part is needed.
 (a) They also bring different experience. A teacher, a nurse or a parent may understand problems that a priest does not. This is why the Church of England has lay members in its General Synod, where they vote on important decisions. It means that the Church is led by the whole community and not only by the clergy.
+(a) They also take the faith into everyday life. Most lay people spend the week at work, at school or with their families, where a priest may never go. By being honest and kind they show others what Christians believe. So they do a great deal of the Church’s mission.
 - **Why** they matter, with examples
 # 4 | The work of a priest @C1.3a
 (q) Outline **two** roles of a priest or vicar.

@@ -99,13 +99,18 @@ M. Say what **charity** means before you argue about it
 `,exam:`
 # 12 | Is charity the best way? @B4.5b
 (q) “Charity is the best way to help the poor.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Explain the difference: charity gives help, and justice changes the cause.
+A. Charity helps straight away // CAFOD sends food after a disaster, as Jesus praised those who fed the hungry // People would die if they had to wait
+C. Charity does not remove the causes // Amos calls for justice to “roll on like rivers” // A farmer who is paid unfairly will be poor again next week
+R. Changing the system is slow // But Christian Aid gives help and campaigns at the same time // So charity is a first step, not the whole answer
 + Jesus taught it | for | “I was hungry, and you gave me food to eat”. He told the rich man to give to the poor.
-+ It works at once | for | After an earthquake people need food and water today.
-+ Justice goes deeper | against | Amos calls for justice to “roll on like rivers”. Charity does not remove the causes.
 + Governments can do more | against | Taxes, fair trade and cancelled debts reach far more people.
 J. Charity is best in an emergency. For lasting change, justice matters more, and Christian Aid shows that the two can work together.
-(a) Many Christians would agree, because Jesus taught people to give. In the Parable of the Sheep and the Goats he praised those who fed the hungry. Charity can help straight away, for example when CAFOD sends food after a disaster, and people would die if they had to wait for governments to act. It also lets ordinary people do something. So in a crisis charity really is the best response.
-(a) However, charity can leave the causes untouched. If a farmer is poor because of unfair prices, a food parcel helps for a week but nothing changes. The prophet Amos called for justice to “roll on like rivers”, not only for gifts. Archbishop Helder Camara complained that people called him a saint when he fed the poor, but a communist when he asked why they were poor. His point shows that giving is easier than changing the system, not that it is better. So the best help begins with charity but must lead on to justice.
+(a) Charity means giving money, time or things to people in need. Some people think that this is the best way to help, while others say that we must change what makes people poor.
+(a) Many Christians would agree, because charity helps people straight away. In the Parable of the Sheep and the Goats Jesus praised those who fed the hungry. When CAFOD sends food after a disaster, it saves people who would die if they had to wait for governments to act. So in a crisis charity really is the best response.
+(a) Others would disagree, because charity can leave the causes untouched. If a farmer is poor because of unfair prices, a food parcel helps for a week but nothing changes. The prophet Amos called for justice to “roll on like rivers”, not only for gifts. This argument goes deeper, because it asks why people are poor in the first place.
+(a) Supporters of charity could reply that changing the system takes years, and hungry people cannot wait. This is a good point, but it shows only that charity is needed **first**. Christian Aid gives emergency help and also campaigns for fairer trade, so people do not have to choose between them.
+(a) In conclusion, charity is the best way to help in an emergency. For lasting change justice matters more, so the best help begins with charity but does not stop there.
 - Charity compared with something else
 - Short-term and long-term
 - A teaching for **each** side
@@ -113,6 +118,7 @@ J. Charity is best in an emergency. For lasting change, justice matters more, an
 (q) Explain why some people believe that wealthy countries should help poor countries.
 (a) Christians believe that all people are neighbours. Jesus told the Parable of the Good Samaritan, in which a man helps a stranger from another group. This means that distance and nationality make no difference. A country that has plenty of food should not ignore people who are starving.
 (a) Others say that it is a matter of justice. Some wealthy countries took land and resources from the places that they ruled, and used enslaved people. Because this helped to make them rich and left others poor, they have a duty to put it right, for example by cancelling debts or trading fairly.
+(a) Some believe that it is good for everyone. Extreme poverty can lead to war and disease, and these can spread to other countries. If poor countries have good schools and hospitals, they become safer and can trade with others. So a non-religious person may support it for practical reasons.
 - Reasons for **countries**, not only for individuals
 - Each reason developed
 # 4 | Practical generosity @B4.5b

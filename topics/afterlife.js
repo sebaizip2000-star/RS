@@ -111,13 +111,18 @@ M. **Against:** atheists say that there is no paradise
 `,exam:`
 # 12 | Is death the end? @B2.1c, B2.1a
 (q) “This life is all there is.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ No evidence | for | Nobody can test life after death, and the mind seems to stop with the brain.
+I. Say what “all there is” rules out: any life with God after death.
+A. Death seems to be the end // The brain stops at death, and brain damage changes the mind // So it is hard to see what could survive
+C. Christians say that Jesus’ resurrection shows otherwise // “I am the resurrection and the life” (John 11:25) // If God raised Jesus, death is not the end for his followers
+R. The evidence is an old report, not a test // People sometimes die for beliefs that are mistaken // So it gives Christians a reason, but it does not prove the point to others
 + Wishful thinking | for | Hawking called heaven “a fairy story for people afraid of the dark”.
-+ The resurrection | against | Jesus rose, and he said, “I am the resurrection and the life”.
 + Justice | against | If this life is all there is, many cruel people are never punished.
 J. The statement fits what science can measure. Christians base their belief on the resurrection, so the real question is whether that evidence can be trusted.
-(a) Atheists and Humanists would agree. Our thoughts and memories depend on the brain, and the brain stops working at death, so it is hard to see what could survive. Stephen Hawking said that heaven is a “fairy story”. This view is strong because it relies on what can be observed. However, the fact that people **want** heaven to exist does not prove that it does not, so Hawking’s point explains why people might believe rather than showing that they are wrong.
-(a) Christians would disagree, because they believe that Jesus rose from the dead. St Paul said that if this did not happen, their faith is “in vain”. They argue that the disciples went from hiding in fear to dying for their message, which needs an explanation. A critic could say that people sometimes die for beliefs that are mistaken. Even so, this gives Christians a reason that goes beyond hope. On balance the statement is a sensible conclusion for anyone who trusts only science, but it goes too far when it claims to **know** that there is nothing more.
+(a) This statement claims that there is no life after death. Atheists and Humanists usually accept this, while Christians believe that people can live for ever with God.
+(a) Atheists would agree, because death seems to end everything that makes us who we are. Our thoughts and memories depend on the brain, and an injury to the brain can change a person completely. This means that when the brain stops, it is hard to see what could survive. It is a strong argument, because it rests on what can be observed.
+(a) Christians would disagree, because they believe that Jesus rose from the dead. He said, “I am the resurrection and the life”, and his disciples went from hiding in fear to dying for this message. This suggests that something real had happened to them. If God raised Jesus, then death need not be the end for anyone else.
+(a) However, an atheist could reply that people sometimes die for beliefs that are mistaken. The disciples’ courage shows that they were sincere, but not that they were right. This weakens the Christian argument for anyone who does not already trust the Gospels. Even so, it does not show that the resurrection did not happen.
+(a) In conclusion, the statement is a sensible view for someone who trusts only what science can test. But science cannot show that there is **nothing** more, so “all there is” claims too much. Which side is stronger depends on whether the evidence for the resurrection can be trusted.
 - The resurrection used as a **reason**
 - At least one non-religious view
 - A judgement about “all there is”
@@ -125,6 +130,7 @@ J. The statement fits what science can measure. Christians base their belief on 
 (q) Explain why belief in life after death is important to some Christians.
 (a) It gives them hope when someone dies. Jesus said, “I am the resurrection and the life”, and these words are read at funerals. This means that Christians can believe that the person is with God and that they will meet again, so their grief is mixed with hope.
 (a) It also affects how they live. In the Parable of the Sheep and the Goats, people are judged on whether they fed the hungry and visited prisoners. So a Christian may work in a food bank or give to charity, because they believe that God cares about what they do and will judge them on it.
+(a) It also gives them trust that God is fair. Some people suffer all their lives, and some cruel people are never punished. Christians believe that God will judge everyone, so they can trust that wrongs will be put right, even if this does not happen on earth.
 - Importance, not a description of heaven
 - A teaching and its effect
 # 4 | Linear and cyclical @B2.1b

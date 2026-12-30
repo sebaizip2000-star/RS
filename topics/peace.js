@@ -129,13 +129,18 @@ M. Show how it helps to bring peace. Answers that only named Martin Luther King 
 `,exam:`
 # 12 | Is pacifism realistic? @B3.2b, B3.2a
 (q) “Christians should always be pacifists.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ Jesus’ example | for | He healed the man who was hurt at his arrest and taught, “Love your enemies”.
+I. Explain that pacifists reject all violence, and notice the word “always”.
+A. Jesus refused violence // “Love your enemies”, and he stopped a follower from fighting at his arrest // Christians should follow his example
+C. Love may mean protecting others // Augustine: force can be right to defend the innocent // Bonhoeffer had links with a plot against Hitler
+R. Pacifists say that violence leads to more violence // Often true, but it did not help people whom the Nazis were killing // So the reply does not cover every case
 + Life is sacred | for | “You shall not murder”. Every enemy is made in God’s image.
 + Protecting others | against | Augustine said that love may mean using force to defend the innocent.
-+ Hard cases | against | Bonhoeffer was a pacifist, but he had links with a plot against Hitler.
 J. Pacifism is closest to how Jesus lived. But “always” asks Christians to stand by while others are killed, so many follow it as an aim but allow rare exceptions.
-(a) Quakers would agree. Jesus taught his followers to “turn the other cheek” and refused to let them fight for him. As Christians are meant to follow his example, it seems clear that they should not use violence. This is a strong argument, because it is based on what Jesus did as well as on what he said.
-(a) However, Jesus was refusing to defend **himself**. Many Christians think that it is different when somebody else is in danger. Augustine argued that love for the innocent can sometimes require force. Dietrich Bonhoeffer believed in peace, but he joined the resistance against Hitler, and had links with people who plotted to kill him. His example is hard to ignore, because he was not looking for an excuse to fight. Pacifism is therefore a good rule for Christians in their own lives, but “always” does not deal with cases where doing nothing would cost many innocent lives.
+(a) Pacifism is the belief that violence is always wrong. Christians all value peace, but they disagree about whether force can ever be used to protect people.
+(a) Quakers would agree, because Jesus lived without violence. He taught his followers to “turn the other cheek” and stopped them from fighting when he was arrested. As Christians are meant to follow his example, it seems clear that they should not use violence. This is a strong argument, because it is based on what Jesus did as well as on what he said.
+(a) However, many Christians would disagree. Jesus was refusing to defend **himself**, and it is different when somebody else is in danger. Augustine argued that love for the innocent can sometimes require force. Dietrich Bonhoeffer believed in peace, but he joined the resistance against Hitler. His example is hard to ignore, because he was not looking for an excuse to fight.
+(a) A pacifist could reply that violence only leads to more violence. This is often true, and Martin Luther King showed that people can win justice without it. But it does not deal with every case. People who were being murdered by the Nazis could not wait for a peaceful campaign to succeed.
+(a) In conclusion, pacifism is closest to how Jesus lived, and it is a good rule for Christians in their own lives. But “always” is too strong, because doing nothing can sometimes cost many innocent lives.
 - Defending **yourself** and defending **others** compared
 - The word “always”
 - A named example, weighed up
@@ -143,6 +148,7 @@ J. Pacifism is closest to how Jesus lived. But “always” asks Christians to s
 (q) Explain how a Christian group works for peace.
 (a) Pax Christi is a Catholic group that teaches people about non-violence. It works with schools and parishes, and helps young people to think about how conflicts can be solved. It does this because Jesus said, “Blessed are the peacemakers”. If people learn to solve arguments without fighting, violence is less likely.
 (a) It also campaigns against nuclear weapons and the arms trade. Its members write to politicians and join peaceful protests. They believe that every person is made in God’s image, so weapons that kill thousands of people at once cannot be right. This can put pressure on governments to change.
+(a) It also prays for peace. Members hold services and vigils, for example on Peace Sunday. They believe that peace is a gift from God, and that prayer changes the people who pray. This helps them to keep going when a conflict seems impossible to solve.
 - What the group **does** and **why**
 - How it helps to make peace
 # 4 | Forgiveness @B3.2c

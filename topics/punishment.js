@@ -106,13 +106,18 @@ M. Do not write mainly about the death penalty. That is a different topic
 `,exam:`
 # 12 | Is reform the most important aim? @B3.5a, B3.5c
 (q) “The most important aim of punishment is to reform the criminal.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
+I. Say that punishment has several aims, so “most important” means comparing them.
+A. Reform makes everyone safer // Galatians 6:1: restore a wrongdoer “in a spirit of gentleness” // About 67% reoffend after a short sentence, so prison alone often fails
+C. Protection must come first // Someone who has killed several people is a danger // Nobody can be sure that they have changed
+R. Almost all prisoners are released one day // So protection only lasts if they have changed // Reform is how the public is protected in the end
 + Bible teaching | for | Galatians 6:1 says that a wrongdoer should be restored gently. Zacchaeus changed.
-+ It protects everyone | for | Someone who has changed will not offend again. About 67% of people reoffend after a short sentence.
-+ Protection first | against | Dangerous people must be kept away, whether or not they change.
 + Victims deserve justice | against | “Eye for eye”. Reform may seem to care more about the criminal than the victim.
 J. In the long term reform does the most good, because it also protects the public. In the short term protection must come first for people who are dangerous.
-(a) Many Christians would agree. Galatians 6:1 teaches that a person who does wrong should be restored “in a spirit of gentleness”, and Jesus gave people like Zacchaeus the chance to change. There is practical evidence as well. About two thirds of adults who serve short prison sentences in England and Wales offend again within a year, so punishing people without changing them does not make society safer. This strengthens the case, because it gives non-religious people a reason to agree.
-(a) Others would say that protection is more important. If someone has killed several people, the first duty is to keep the public safe, and nobody can be sure that a murderer has reformed. Victims may also feel that justice requires retribution. These are serious points. However, almost all prisoners are released in the end, so protection only lasts if they have changed. For this reason reform is the most important aim for most criminals, although for a small number protection has to come first.
+(a) Punishment has several aims, such as protection, retribution and reform. The question is which of them matters most.
+(a) Many Christians would agree that it is reform. Galatians 6:1 teaches that a person who does wrong should be restored “in a spirit of gentleness”. There is practical evidence as well. About two thirds of adults who serve short prison sentences in England and Wales offend again within a year. So punishing people without changing them does not make society safer, and this gives non-religious people a reason to agree too.
+(a) Others would say that protection is more important. If someone has killed several people, the first duty is to keep the public safe. Nobody can be sure that a murderer has really changed. This is a serious point, because a mistake could cost another life.
+(a) However, almost all prisoners are released in the end. This means that prison protects the public only for a time, unless the person has changed. So reform is not the opposite of protection. For most criminals it is the way to make protection last. The reply is weaker for the few who are too dangerous ever to be released.
+(a) In conclusion, protection has to come first for a small number of dangerous people. For most criminals reform is the most important aim, because it helps the criminal and the public at the same time.
 - Aims **compared**, not described one by one
 - Bible teaching used as a reason
 - Evidence about what works
@@ -120,6 +125,7 @@ J. In the long term reform does the most good, because it also protects the publ
 (q) Explain why Christians may believe that criminals should be given another chance.
 (a) The Bible teaches that people can change. In Galatians 6:1 Paul says that Christians should gently restore someone who has done wrong. So the purpose of punishment is to bring the person back, not to destroy them. This is why some Christians support education and courses such as Sycamore Tree in prison.
 (a) They also know that they need forgiveness themselves. St Paul wrote that “all have sinned”. In the Lord’s Prayer they ask God to forgive them as they forgive others, so it would be hypocritical to refuse to forgive a criminal who is truly sorry.
+(a) They also follow the example of Jesus. He told the woman caught in adultery that he did not condemn her, but he also told her to “sin no more”. This shows that a new chance does not mean ignoring the wrong. It means that a person is given the opportunity to live differently.
 - Reasons drawn from belief
 - Development, with “so” or “this is why”
 # 4 | Aims of punishment @B3.5a

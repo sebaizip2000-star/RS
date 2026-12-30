@@ -123,6 +123,7 @@ D. They disagree about **what causes change in history**: one great person, or G
 (q) Explain the contribution of **one** important Christian to the Christian faith.
 (a) St Paul spread Christianity to people who were not Jewish. He argued that Gentiles did not have to follow all the Jewish laws, such as circumcision, and the leaders in Jerusalem agreed. This mattered greatly, because it changed Christianity from a movement inside Judaism into a faith for all nations.
 (a) He also wrote letters that became part of the Bible. In them he explained what Jesus’ death and resurrection mean, for example that people are saved “by grace… through faith”. These words are still read in churches and later inspired Martin Luther, so his ideas have shaped what Christians believe for almost 2,000 years.
+(a) He also gave Christians an example of courage. Before his conversion he had put Christians in prison. Afterwards he was beaten, shipwrecked and arrested, but he went on preaching. This matters because it shows that anyone can change, and it encourages Christians who are persecuted today.
 - One person only, and nobody from the Old Testament
 - “This mattered because…” after each point
 # 4 | The conversion of St Paul @C1.4a

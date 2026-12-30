@@ -124,6 +124,7 @@ D. They disagree about who **acts** in baptism: the person promising, or God giv
 (q) Explain why baptism is important to Christians.
 (a) It marks the start of a new life. St Paul says that people are “buried” with Christ through baptism and rise to “newness of life”. In believer’s baptism this is shown by going under the water and coming up again. The person leaves the old life behind and decides to live for God.
 (a) It also makes someone part of the Church. Jesus told his disciples to baptise people from all nations, so Christians are obeying him. When a baby is baptised, the whole congregation welcomes the child and promises to help. This means that nobody has to live the Christian life alone.
+(a) It also follows the example of Jesus, who was baptised by John in the River Jordan. The Spirit came down on him, and God called him his Son. This means that Christians see their own baptism as a time when God accepts them and gives them the Holy Spirit.
 - Meaning and effect, not only what happens
 # 4 | Confirmation @C3.3b
 (q) Outline **two** features of a confirmation service.

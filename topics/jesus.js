@@ -152,12 +152,14 @@ D. They disagree about **what people need most** from Jesus: an example to follo
 (q) Explain why the baptism of Jesus is important for Christians.
 (a) It shows who Jesus is. As he came out of the water, a voice from heaven said, “You are my beloved Son”. For Christians this is God himself saying that Jesus is his Son. The Spirit came down like a dove, so it is also evidence for the Trinity.
 (a) It also gives Christians an example. Jesus had not sinned, but he still chose to be baptised. This is one reason why Churches baptise people today. It marked the start of his public work, so Christians may see their own baptism as the start of a new life of serving God.
+(a) It also shows that Jesus was ready to stand beside ordinary people. The others in the river were there to be forgiven for their sins. Jesus had no sins, but he joined them. This tells Christians that God does not look down on people but comes to share their lives.
 - The baptism of **Jesus**, linked to its meaning
 - Not a description of baptism services today
 # 6 | Healing @C1.1c
 (q) Explain why Jesus’ healing ministry is important to Christians today.
 (a) It shows that God cares about people who suffer. Jesus touched a man with leprosy when others kept away. Because Christians believe that Jesus is God, this tells them that God is compassionate, and they can pray to him when they are ill.
 (a) It also gives them an example to follow. Many hospitals and hospices were started by Christians who wanted to care for the sick as Jesus did. Others visit patients or pray for healing at places such as Lourdes. In this way his ministry continues.
+(a) It also shows the power of faith. Jesus told a woman who had touched his cloak that her faith had made her well. This encourages Christians to trust God when they face illness. Even if they are not cured, they believe that God is with them.
 - A link from the healing to **today**
 # 4 | Discipleship @C1.1d
 (q) Outline **two** teachings of Jesus about discipleship.

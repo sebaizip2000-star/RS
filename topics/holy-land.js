@@ -126,6 +126,7 @@ D. They disagree about **what makes a place holy**: what God did there, or the f
 (q) Explain why some Christians go on pilgrimage.
 (a) They want to grow closer to God. At home they have work and phones to distract them. On a pilgrimage they can give their time to prayer, and visiting a place such as Bethlehem makes the Bible stories feel real. As a result their faith may become stronger.
 (a) Some go to ask for forgiveness or healing. They may walk the Via Dolorosa and think about how Jesus suffered for their sins. The effort of the journey shows that they are truly sorry. When they return home, they may feel that they can make a new start.
+(a) Others go to share their faith with other believers. On a pilgrimage they pray, eat and travel with Christians from many countries. This shows them that they belong to a worldwide family. It can encourage people who feel that they are the only Christian at school or at work.
 - Reasons developed through real places
 # 4 | Places in Bethlehem @C2.2b
 (q) Outline **two** places that Christian pilgrims may visit in Bethlehem.

@@ -112,13 +112,18 @@ M. **Judge:** separate **knowing** what will happen from **deciding** it.
 `,exam:`
 # 12 | Does God decide our fate? @B1.4c, B1.4a
 (q) “God determines a person’s fate.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ God is almighty | for | Calvin taught that God has chosen the elect. Romans 8 says, “whom he foreknew, he also predestined”.
-+ Free will | against | God lets people choose, as he did with Adam and Eve. If not, he would be to blame for sin.
+I. Explain that a person’s “fate” here means whether they will be saved.
+A. God is almighty, so nothing is outside his plan // Romans 8: “whom he foreknew, he also predestined” // Calvin taught that God has chosen the elect
+C. God gave people free will // Adam and Eve could choose, and Jesus told people to repent // Commands make no sense if nobody can choose
+R. If people are free, does God still know everything? // Knowing what someone will do is not making them do it // So God can be all-knowing without deciding our fate
 + Fairness | against | 1 Timothy 2:4 says that God wants all to be saved, so he would not reject some before birth.
 + No God needed | against | Atheists say that genes, upbringing and choices shape a life.
 J. Predestination protects God’s power, but it makes it hard to call him just or loving. The view that God **knows** but does not **decide** keeps both his power and our responsibility.
-(a) Some Protestants, especially those influenced by Calvin, would agree. They believe that God is almighty, so nothing can happen outside his plan, and they use Romans 8:29–30, which says that God “predestined” those he called. A strength of this view is that it makes salvation a gift and gives people no reason to boast. However, it creates a serious problem. If God chose some people for heaven before they were born, then the others never had a chance, and this does not fit the belief that God is all-loving.
-(a) For this reason many Christians, including Catholics and Methodists, disagree. They say that God offers grace to everyone and that people are free to refuse. This is more convincing, because Jesus’ command to repent would make no sense if people could not choose. They can still say that God is all-knowing, since knowing what someone will do is not the same as making them do it. Therefore God may know a person’s fate, but he does not determine it.
+(a) Christians believe that God is almighty and knows everything. They disagree about whether this means that he has already decided who will be saved.
+(a) Some Protestants, especially those influenced by Calvin, would agree. They believe that God is almighty, so nothing can happen outside his plan. Romans 8 says, “whom he foreknew, he also predestined”. A strength of this view is that it makes salvation a gift, so nobody can boast about earning it.
+(a) Many Christians, including Catholics and Methodists, would disagree, because they believe that God gave people free will. Jesus told people to repent, and this would make no sense if they could not choose. It would also be unfair. If God chose some people before they were born, the others never had a chance, and this does not fit a loving God.
+(a) A Calvinist could reply that free will makes God less powerful, because he would have to wait and see what people do. However, knowing what someone will do is not the same as making them do it. If you see a friend running for a bus, you do not cause it. This is a good answer, because it keeps both God’s knowledge and our freedom.
+(a) In conclusion, predestination protects God’s power, but it makes it hard to call him just. It is more convincing that God may **know** a person’s fate but does not decide it.
 - Predestination explained correctly, not mixed up with determinism
 - Christians on **both** sides
 - A reason why one side is stronger
@@ -126,6 +131,7 @@ J. Predestination protects God’s power, but it makes it hard to call him just 
 (q) Explain why some people believe that humans are not completely free.
 (a) Some people are determinists. They believe that every choice is caused by things that came before it, such as genes and upbringing. For example, a child brought up with violence may become violent. The child did not choose this background, so the choices that come from it were not fully free. Clarence Darrow used this argument in court in 1924 when he asked a judge not to execute two murderers.
 (a) Some Christians believe in predestination. John Calvin taught that God has already chosen who will be saved, because God is all-powerful and his plan cannot fail. This means that people cannot change their final fate, even if they make small choices in everyday life.
+(a) Others say that our situation limits us. A person who grows up in poverty may not be able to stay at school or choose the job that they want. Laws and other people’s expectations have an effect too. So people may be free to choose, but only from the choices that they are given.
 - Two different reasons, each developed
 - Key words used accurately
 # 3 | Limits on free will @B1.4a

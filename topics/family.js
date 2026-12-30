@@ -106,13 +106,18 @@ M. Two or three ways in depth beat a list of ten. Lists do not reach the top mar
 `,exam:`
 # 12 | Traditional families @B2.7b
 (q) “Children are best brought up by a mother and a father.” Evaluate this statement, showing you have considered different points of view. In your answer you should refer to at least one religion.
-+ God’s plan | for | Genesis shows a man and a woman having children together. Catholic teaching supports this.
+I. Say that the disagreement is about what children need most: a pattern or a loving home.
+A. God planned families this way // In Genesis a man and a woman are told to “be fruitful” // Children have two parents to share the work and to learn from
+C. Love matters more than the pattern // Joseph brought up Jesus as his own // A caring single parent may do better than two who fight
+R. Christians say that an ideal is still worth having // But a cruel father is not a helpful role model // So what counts is how parents behave
 + Two role models | for | Children can learn from both a man and a woman.
-+ Love comes first | against | A loving single parent is better than two parents who fight.
 + Many good families | against | Jesus had an adoptive father, and children can do well with same-sex parents or grandparents.
 J. A stable home with a mother and father can be very good for a child, but what makes it good is the love and stability. Other families can give these too.
-(a) Catholics and many other Christians would agree. They believe that God planned for children to be born to a married man and woman, who are told in Genesis to “be fruitful”. Two parents can also share the work, and children have both a male and a female role model. This is a reasonable view, although the second point depends on what the parents are like. A cruel father is not a helpful role model.
-(a) Others would say that love and stability matter more than the number or sex of the parents. A single mother who is patient and caring may give a child far more than two parents who shout at each other. Christians can support this too, since Joseph was not the natural father of Jesus but brought him up as his own. This example is effective because it comes from the Bible itself. So a mother and father may be the ideal for many Christians, but “best” depends on the people, not on the pattern.
+(a) Most people agree that children need love and security. They disagree about whether a mother and father together are the best way to give it.
+(a) Catholics and many other Christians would agree, because they believe that God planned families in this way. In Genesis a man and a woman are told to “be fruitful”. Two parents can also share the work, and children have a male and a female role model. This is a reasonable view that many families would support.
+(a) Others would say that love matters more than the pattern. Joseph was not the natural father of Jesus, but he brought him up as his own. A single mother who is patient and caring may also give a child far more than two parents who shout at each other. This example works well, because it comes from the Bible itself.
+(a) Supporters could reply that a few good exceptions do not change the ideal. This is fair, since many children do benefit from having two parents. However, a cruel father is not a helpful role model. So it seems to be the way that parents behave that helps the child, and not simply whether there is one of each.
+(a) In conclusion, a stable home with a mother and father can be very good for a child. But “best” depends on love and stability, and other families can give these too.
 - Reasons tested by examples
 - Christian teaching on **both** sides
 - Fair language about all families
@@ -120,6 +125,7 @@ J. A stable home with a mother and father can be very good for a child, but what
 (q) Explain how a local church may support families.
 (a) A church may run a toddler group during the week. New parents can be lonely and tired, so meeting others in the same position helps them to cope. The church does this because the Bible says, “Bear one another’s burdens”. It is often open to people who never come to services.
 (a) It may also help couples through marriage preparation or counselling. A vicar can talk to them about how to deal with arguments and money before they marry. This makes it more likely that the marriage will last, which gives the children a secure home.
+(a) It may also teach children about right and wrong. In Sunday school they hear stories such as the Good Samaritan. This supports parents who want to bring their children up in the faith, as they promised at baptism. The children also meet other adults whom they can trust.
 - **How** each thing helps
 - A Christian reason
 # 4 | Duties of children @B2.7a

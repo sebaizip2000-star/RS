@@ -131,6 +131,7 @@ D. They disagree about **what God asks of people**: the same way of life for all
 (q) Explain how a Christian funeral shows belief in life after death.
 (a) The words of the service speak of hope. It often begins with Jesus’ words, “I am the resurrection and the life”. This tells the family that death is not the end, because Christians believe that people who trust in Jesus will be raised as he was.
 (a) The actions show it too. The Paschal candle may be placed by the coffin as a sign that Christ has risen. In a Catholic Requiem Mass people pray for the person who has died, which only makes sense if the person still exists. So the whole service is a way of handing someone over to God.
+(a) The readings support this belief. Psalm 23 is often chosen, because it says that God is with people in the valley of the shadow of death. St Paul’s words about the resurrection may also be read. These passages comfort the family, since they say that the person is safe with God.
 - Features **linked** to beliefs
 # 4 | A marriage ceremony @C3.3d
 (q) Outline **two** features of a Christian marriage ceremony.

@@ -125,6 +125,7 @@ D. They disagree about **what faith is**: a personal relationship with God, or l
 (q) Explain why private prayer is important to Christians.
 (a) It helps them to build a personal relationship with God. Just as friends need time to talk, Christians believe that they need time alone with God. They can tell him about worries that they would not share in church. Jesus taught them to pray to their Father “in secret”.
 (a) It also gives strength for everyday life. Jesus went away alone to pray before big decisions, such as choosing his disciples, and in Gethsemane before his arrest. Christians follow his example when they face something difficult. Prayer may help them to feel calm and to know what God wants them to do.
+(a) It also lets them be completely honest. In a service other people are listening, and the words are often chosen by somebody else. Alone, a Christian can admit what they have done wrong and ask for forgiveness. This means that they can make a new start with God.
 - About **private** prayer, not worship in church
 - Reasons, each explained
 # 4 | The Lord’s Prayer @C3.2b
