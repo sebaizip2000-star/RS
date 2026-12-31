@@ -8,7 +8,7 @@ const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 
 // ---- Saved progress lives in store.js
 const {data,save,local}=Store, note=t=>$('#saved').textContent=t;
-Store.start(['confidence','prefs','emergency','facts','stars',...subs.map(s=>s.id)],note,()=>{ if(!busy()) route(); });
+Store.start(['confidence','prefs','emergency','facts','cards','gym','stars',...subs.map(s=>s.id)],note,()=>{ if(!busy()) route(); });
 const busy=()=>/-(test|learn)$|^#emergency-/.test(location.hash)&&scrollY>200||document.activeElement?.matches('textarea,input');
 
 // ---- Pages
@@ -22,13 +22,13 @@ const tile=(x,no)=>{const on=TOPICS[x.id];return `<${on?`a href="#${x.id}-learn"
 // Pearson’s own number for the topic.
 const range=x=>x.sym;
 
-const openSets=new Set([]); // which groups of Learn by heart pages are open on the home page
+const openSets=new Set([]); // which groups of Quick learn pages are open on the home page
 function map(){
  const learn=data.prefs.order!=='spec', list=learn?flow:subs, up=list.filter(s=>TOPICS[s.id]), go=up.find(s=>!started(s))||up.find(s=>data[s.id].quiz==null)||up[0], any=up.some(started);
  let n=0; const secs=learn?COURSE.map(([y,why,ids])=>[y,why,ids.map(id=>{const s=subs.find(x=>x.id===id);n++;return tile(s,`${n}`);}),'']):SPEC.map(s=>[s.name,`${s.full}. ${s.paper}.`,s.subs.map(x=>tile(subs.find(y=>y.id===x.id),s.paper)),s.n]);
  const T=Object.entries(THEMES);
  app.innerHTML=`<div class="band"><div><h1>RS revision</h1><p>Learn it, recap it, then test yourself.${ready.length<subs.length?` ${ready.length} of ${subs.length} topics are ready.`:''}</p>${go?`<p class="next"><a href="#${go.id}-learn">${any?'Next up':'Start with'}: ${go.name}</a><a class="alt" href="#emergency">Short on time? Emergency course</a></p>`:''}${ART.home}</div></div>
- <div class="wrap home"><aside class="heart"><h2>Quick learn</h2><p>Short lists, each with a self-test.</p><ul>${FACTS.map(x=>`<li><details data-f="${x.id}"${openSets.has(x.id)?' open':''}><summary><b>${x.short}</b></summary>${x.pages.map(y=>{const b=data.facts?.[y.id]?.best;return `<a href="#facts-${y.id}-learn">${y.name}${b!=null?`<small>Best: ${b}%</small>`:''}</a>`;}).join('')}</details></li>`).join('')}</ul><p class="game"><a href="#who">Play: who said it?</a></p></aside><div><div class="mode order" id="order"><div class="pick" role="group" aria-label="Order of topics"><button data-o="" aria-pressed="${learn}">Learning order</button><button data-o="spec" aria-pressed="${!learn}">Spec order</button></div><p>${learn?'Each topic builds on the ones before it.':'Grouped as in the exam.'}</p></div>${learn?`<p class="key2">${SPEC.map(S=>`<span data-sec="${S.n}"><i></i>${S.name}</span>`).join('')}</p>`:''}${secs.map(([h,w,t,n])=>`<section class="sec"${n?` data-sec="${n}"`:''}><h2>${h}</h2>${w?`<p>${w}</p>`:''}<div class="tiles">${t.join('')}</div>${n?`<p class="tlink"><a href="#essays-${SPEC[n-1].key}">Essay plans for this section</a></p>`:''}</section>`).join('')}</div></div>`;
+ <div class="wrap home"><aside class="heart"><a class="gymb" href="#gym"><b>Quote gym</b><span>${Gym.due()?`${Gym.due()} to review today`:"Learn quotes four at a time"}</span></a><h2>Quick learn</h2><p>Short lists, each with a self-test.</p><ul>${FACTS.map(x=>`<li><details data-f="${x.id}"${openSets.has(x.id)?' open':''}><summary><b>${x.short}</b></summary>${x.pages.map(y=>{const b=data.facts?.[y.id]?.best;return `<a href="#facts-${y.id}-learn">${y.name}${b!=null?`<small>Best: ${b}%</small>`:''}</a>`;}).join('')}</details></li>`).join('')}</ul><p class="game"><a href="#quickfire">Play: ten quick-fire questions</a></p><p class="game"><a href="#who">Play: who said it?</a></p></aside><div>${dueBox()}<div class="mode order" id="order"><div class="pick" role="group" aria-label="Order of topics"><button data-o="" aria-pressed="${learn}">Learning order</button><button data-o="spec" aria-pressed="${!learn}">Spec order</button></div><p>${learn?'Each topic builds on the ones before it.':'Grouped as in the exam.'}</p></div>${learn?`<p class="key2">${SPEC.map(S=>`<span data-sec="${S.n}"><i></i>${S.name}</span>`).join('')}</p>`:''}${secs.map(([h,w,t,n])=>`<section class="sec"${n?` data-sec="${n}"`:''}><h2>${h}</h2>${w?`<p>${w}</p>`:''}<div class="tiles">${t.join('')}</div>${n?`<p class="tlink"><a href="#essays-${SPEC[n-1].key}">Essay plans for this section</a></p>`:''}</section>`).join('')}</div></div>`;
  $('#order').onclick=e=>{const b=e.target.closest('button');if(!b)return;save('prefs',{order:b.dataset.o});map();$(`#order [data-o="${b.dataset.o}"]`).focus({preventScroll:true});};
  $$('.heart details').forEach(d=>d.ontoggle=()=>d.open?openSets.add(d.dataset.f):openSets.delete(d.dataset.f));
 }
@@ -136,7 +136,25 @@ function stop(x){
  const end=()=>{const d=eData(x.id).done;$('#end').innerHTML=`<button id="edone" aria-pressed="${!!d}">${d?'Stop done':'Mark this stop as done'}</button>${next?`<a href="#emergency-${next.id}">Next stop: ${next.name}</a>`:'<a href="#emergency">Back to the emergency course</a>'}`;$('#edone').onclick=()=>{save('emergency',{[x.id]:{...eData(x.id),done:!d}});end();$('#edone').focus({preventScroll:true});};}; end();
 }
 
-// ---- Learn by heart: lists to memorise (facts.js), with the answers hidden on request, and flashcards
+// ---- Cards to go over today. A flashcard you have answered comes back after 1, 3, 7, 16 and 35 days, and sooner if you missed it.
+// Kept apart from the scores: data.cards = {"group|list|card":{b: step 1-5, d: day it is next due}}.
+const GAPS=[0,1,3,7,16,35], today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
+const cardKey=(P,g,r)=>P.id+'|'+g.was+'|'+r.c[0], putCard=(k,ok)=>{const o=(data.cards||{})[k],b=ok?Math.min(5,(o?.b??1)+1):1;save('cards',{[k]:{b,d:today()+GAPS[b]}});};
+const dueCards=()=>{const C=data.cards||{},t=today();return FACTS.flatMap(P=>P.groups.flatMap(g=>g.rows.map(r=>({P,g,r,k:cardKey(P,g,r)})))).filter(x=>C[x.k]&&C[x.k].d<=t).sort((a,b)=>C[a.k].d-C[b.k].d);};
+const dueBox=()=>{const n=dueCards().length,q=Gym.due(),w=[n?`${n} card${n>1?'s':''}`:'',q?`${q} quote${q>1?'s':''}`:''].filter(Boolean).join(' and ');return w?`<div class="today"><div><h2>${w} to go over today</h2><p>${n+q>20?'Do some now and the rest later.':`About ${Math.max(1,Math.round((n+q)/5))} minute${Math.round((n+q)/5)>1?'s':''}, before you forget them.`}</p></div><p class="go2">${n?'<a href="#today">Go over the cards</a>':''}${q?'<a href="#gym">Review the quotes</a>':''}</p></div>`:'';};
+function goOver(){
+ const all=dueCards(), q=shuffle(all.slice(0,20)), n=q.length, miss=[]; let known=0;
+ app.innerHTML=`<div class="band"><div><p class="crumb"><a href="#quick">Quick learn</a></p><h1>Cards to go over today</h1><p>From the lists you have already tested yourself on.</p></div></div><div class="wrap test cards" id="tab"></div>`; const el=$('#tab');
+ const card=()=>{ if(!q.length) return end(); const {P,g,r}=q[0];
+  el.innerHTML=`<section><div class="track"><i style="width:${known/n*100}%"></i></div><p class="pts">${P.name} · ${known} of ${n} known</p><div class="card"><p class="cue">${g.heads[0]}</p><div class="ask">${show(r.c[0])}${r.two?only2:''}</div><div class="ans" id="fa" aria-live="polite"></div></div><div class="ctl" id="fc"><button class="main" id="fw">Show answer</button></div></section>`;
+  $('#fw').onclick=()=>{ $('#fa').innerHTML=r.c.map((c,i)=>i?`<p><span class="cue">${g.heads[i]}</span>${show(c)}</p>`:'').join(''); $('#fc').innerHTML='<button class="main" id="fy">I knew it</button><button id="fn">Not yet</button>';
+   $('#fy').onclick=()=>next(true); $('#fn').onclick=()=>next(false); $('#fy').focus({preventScroll:true}); };
+  $('#fw').focus({preventScroll:true}); };
+ const next=ok=>{ const c=q.shift(); if(!miss.includes(c)) putCard(c.k,ok); if(ok) known++; else { if(!miss.includes(c)) miss.push(c); q.splice(Math.min(4,q.length),0,c); } card(); };
+ const end=()=>{ const left=dueCards().length; el.innerHTML=n?`<section><h2>You knew ${n-miss.length} of ${n} first time</h2>${miss.length?`<p>These come back tomorrow:</p><ul class="again">${miss.map(c=>`<li><b>${show(c.r.c[0])}</b><span>${show(c.r.c[1])}</span></li>`).join('')}</ul>`:''}<div class="ctl">${left?`<button class="main" id="ta">Go over ${Math.min(20,left)} more</button>`:'<a class="main" href="#map">Back to topics</a>'}</div></section>`:'<section><h2>Nothing to go over today</h2><p>Test yourself on any Quick learn list. Its cards come back here a few days later, just before you would forget them.</p><div class="ctl"><a class="main" href="#quick">Choose a list</a></div></section>'; if(left&&n) $('#ta').onclick=goOver; };
+ card();
+}
+// ---- Quick learn pages: lists to memorise (facts.js), with the answers hidden on request, and flashcards
 const show=t=>t[0]==='@'?`<svg viewBox="0 0 120 110" class="dg kit" role="img" aria-label="Drawing of apparatus">${KIT[t.slice(1)]}</svg>`:inline(t.replace(/\{(#\w+)\} ?/g,'<i class="sw" style="background:$1"></i>'));
 const only2='<small class="p2">Paper 2 only</small>';
 // x is one page, or a whole group (x.pages) for the mixed test.
@@ -163,7 +181,7 @@ function factTest(x,n){
  let pick=new Set(x.groups.map(g=>g.t)), swap=false, run=null; el.className='wrap test cards';
  const keep=o=>save('facts',{[x.id]:{...saved(),...o}});
  const intro=()=>{ const miss=all.filter(c=>missed().includes(c.k)), cards=()=>all.filter(c=>pick.has(c.g.t));
-  el.innerHTML=`<section><h2>${x.pages?'Mixed flashcards':'Flashcards'}</h2><p>Answer in your head or on paper, then check. Cards you miss come round again until you know them.${saved().best!=null?` Your best first-time score is <b>${saved().best}%</b>.`:''}</p>${x.groups.length>1?`<div class="pick" id="fg" role="group" aria-label="What to include">${x.groups.map((g,i)=>`<button data-i="${i}" aria-pressed="true">${g.t}</button>`).join('')}</div>`:''}${x.flip?'<label class="flip"><input type="checkbox" id="flip"> <span>Ask the other way round: show the answer, name what it is</span></label>':''}<div class="ctl"><button class="main" id="fs"></button>${miss.length?`<button id="fm">Practise the ${miss.length} you missed</button>`:''}</div></section>`;
+  el.innerHTML=`<section><h2>${x.pages?'Mixed flashcards':'Flashcards'}</h2><p>Answer in your head or on paper, then check. Cards you miss come round again until you know them, and every card comes back on the home page a few days later.${saved().best!=null?` Your best first-time score is <b>${saved().best}%</b>.`:''}</p>${x.groups.length>1?`<div class="pick" id="fg" role="group" aria-label="What to include">${x.groups.map((g,i)=>`<button data-i="${i}" aria-pressed="true">${g.t}</button>`).join('')}</div>`:''}${x.flip?'<label class="flip"><input type="checkbox" id="flip"> <span>Ask the other way round: show the answer, name what it is</span></label>':''}<div class="ctl"><button class="main" id="fs"></button>${miss.length?`<button id="fm">Practise the ${miss.length} you missed</button>`:''}</div></section>`;
   const say=()=>{const c=cards().length;$('#fs').textContent=c?`Start with ${c} card${c>1?'s':''}`:'Choose at least one list';$('#fs').disabled=!c;}; say();
   $$('#fg button').forEach(b=>{b.setAttribute('aria-pressed',pick.has(x.groups[b.dataset.i].t));b.onclick=()=>{const t=x.groups[b.dataset.i].t;pick.has(t)?pick.delete(t):pick.add(t);b.setAttribute('aria-pressed',pick.has(t));say();};}); say();
   if($('#flip')){ $('#flip').checked=swap; $('#flip').onchange=e=>swap=e.target.checked; }
@@ -176,7 +194,7 @@ function factTest(x,n){
    $('#fy').onclick=()=>next(true); $('#fn').onclick=()=>next(false); $('#fq').onclick=intro; $('#fy').focus({preventScroll:true}); };
   $('#fq').onclick=intro; $('#fw').focus({preventScroll:true});
  };
- const next=ok=>{ const c=run.q.shift(); if(ok) run.known++; else { run.miss.add(c.k); run.q.splice(Math.min(4,run.q.length),0,c); }
+ const next=ok=>{ const c=run.q.shift(); if(!run.miss.has(c.k)) putCard(cardKey(P,c.g,c.r),ok); if(ok) run.known++; else { run.miss.add(c.k); run.q.splice(Math.min(4,run.q.length),0,c); }
   const m=new Set(missed()); if(!ok) m.add(c.k); else if(!run.miss.has(c.k)) m.delete(c.k); save('facts',{[P.id]:{...(data.facts?.[P.id]||{}),missed:[...m]}}); run.q.length?card():end(); };
  const end=()=>{ const after=x.set&&P.pages[P.pages.indexOf(x)+1], right=run.n-run.miss.size, pc=Math.round(right/run.n*100); if(run.n===n) keep({best:Math.max(saved().best??0,pc)});
   const bad=all.filter(c=>run.miss.has(c.k));
@@ -215,7 +233,7 @@ function test(s,T,el){
 
 // ---- Quick learn: every list of people, events, figures and key words, section by section
 function quick(){
- app.innerHTML=`<div class="band"><div><h1>Quick learn</h1><p>Quotes, arguments, examples and key words. Each page is one short list with a self-test.</p><p class="next"><a href="#who">Play: who said it?</a></p></div></div><div class="wrap ql"><div class="qlg">${FACTS.map(x=>`<div><h3>${x.short}</h3><p>${x.why}</p>${x.pages.map(y=>{const b=data.facts?.[y.id]?.best;return `<a href="#facts-${y.id}-learn">${y.name}${b!=null?`<small>${b}%</small>`:''}</a>`;}).join('')}<a class="mix" href="#facts-${x.id}-test">Mixed test</a></div>`).join('')}</div></div>`;
+ app.innerHTML=`<div class="band"><div><h1>Quick learn</h1><p>Quotes, arguments, examples and key words. Each page is one short list with a self-test.</p><p class="next"><a href="#gym">Open the quote gym</a><a class="alt" href="#who">Play: who said it?</a><a class="alt" href="#quickfire">Ten quick-fire questions</a></p></div></div><div class="wrap ql">${dueBox()}<div class="qlg">${FACTS.map(x=>`<div><h3>${x.short}</h3><p>${x.why}</p>${x.pages.map(y=>{const b=data.facts?.[y.id]?.best;return `<a href="#facts-${y.id}-learn">${y.name}${b!=null?`<small>${b}%</small>`:''}</a>`;}).join('')}<a class="mix" href="#facts-${x.id}-test">Mixed test</a></div>`).join('')}</div></div>`;
 }
 // ---- Every 12-mark and 10-mark question in the notes, with its plan
 let ek='', eh=false;
@@ -261,6 +279,19 @@ function quiz(el,items,o){
  intro();
 }
 
+// ---- A game: ten questions from the Quick learn lists. The wrong answers come from the same list.
+let qk='';
+function quickfire(){
+ const word=t=>t.replace(/<[^>]+>/g,'').trim().toLowerCase();
+ const deal=()=>{const pool=(qk?FACTS.filter(x=>x.id===qk):FACTS).flatMap(x=>x.groups).filter(g=>!g.order&&new Set(g.rows.map(r=>word(r.c[1]))).size>3).flatMap(g=>g.rows.map(r=>({g,r})));run2={L:shuffle(pool).slice(0,10),at:0,miss:[]};};
+ const draw=()=>{const R=run2,n=R.L.length,done=R.at>=n,{g,r}=R.L[R.at]||{};
+  let o=[];if(!done){const seen=new Set([word(r.c[1])]);o=[r.c[1]];for(const x of shuffle(g.rows))if(o.length<4&&!seen.has(word(x.c[1]))){seen.add(word(x.c[1]));o.push(x.c[1]);}o=shuffle(o);}
+  app.innerHTML=`<div class="band"><div><p class="crumb"><a href="#quick">Quick learn</a></p><h1>Quick-fire questions</h1><p>Ten questions from the lists you need to know by heart.</p></div></div><div class="wrap ordg"><div class="pick" id="qk" role="group" aria-label="What to include"><button data-k="" aria-pressed="${!qk}">Everything</button>${FACTS.map(x=>`<button data-k="${x.id}" aria-pressed="${x.id===qk}">${x.name}</button>`).join('')}</div>${done?`<div class="done2"><p class="stem">You got ${n-R.miss.length} out of ${n}.</p>${R.miss.length?`<ul class="again">${R.miss.map(({r})=>`<li><b>${show(r.c[0])}</b><span>${show(r.c[1])}</span></li>`).join('')}</ul>`:'<p>Every one right.</p>'}<button class="main" id="og">Play again</button></div>`:`<div class="track"><i style="width:${R.at/n*100}%"></i></div><p class="pts">${R.at+1} of ${n} · ${g.t}</p><div class="card qf"><p class="cue">${g.heads[0]}</p><div class="ask">${show(r.c[0])}${r.two||g.p2?only2:''}</div></div><p class="cue">${g.heads[1]}</p><div class="opts">${o.map((t,i)=>`<button data-i="${i}">${show(t)}</button>`).join('')}</div><div id="fb" aria-live="polite"></div>`}</div>`;
+  $('#qk').onclick=e=>{const b=e.target.closest('button');if(b){qk=b.dataset.k;const y=scrollY;deal();draw();scrollTo(0,y);$(`#qk [data-k="${qk}"]`).focus({preventScroll:true});}};
+  if(done) $('#og').onclick=()=>{deal();draw();}; else $('.ordg .opts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const ok=o[b.dataset.i]===r.c[1];$$('.ordg .opts button').forEach(x=>{x.disabled=true;if(o[x.dataset.i]===r.c[1])x.classList.add('right');});if(!ok){b.classList.add('wrong');R.miss.push({g,r});}
+   $('#fb').innerHTML=`<p class="why"><span class="${ok?'good':'miss'}">${ok?'Correct.':'Not quite.'}</span>${r.c.length>2?' '+r.c.slice(2).map((c,i)=>`${g.heads[i+2]}: ${show(c)}`).join('. '):''}</p><button class="main" id="nx">${R.at+1<n?'Next':'See your score'}</button>`;$('#nx').onclick=()=>{const y=scrollY;R.at++;draw();scrollTo(0,y);};$('#nx').focus({preventScroll:true});};};
+ deal(); draw();
+}
 // Pages remember how far down you were, so changing tab or coming back returns you to the same place.
 const seen={}; let here='';
 function route(){
@@ -270,8 +301,8 @@ function route(){
  const sec=s?s.sec.n:x?(x.set||x).sec:e?sub(e.from[0][0]).sec.n:''; if(sec) app.dataset.sec=sec; else delete app.dataset.sec;
  $$('#top nav a').forEach(a=>a.removeAttribute('aria-current')); const nav=n=>$('#nav-'+n).setAttribute('aria-current','page');
  const pages={emergency,checklist,quick,guide,essays}, base=h.startsWith('essays')?'essays':h;
- if(s) topic(s,m[2]); else if(x){ nav('quick'); factPage(x,m[2]); } else if(e){ nav('emergency'); stop(e); } else if(h==='who'){ nav('quick'); who(); } else if(pages[base]){ nav(base); pages[base](); } else { nav('map'); map(); }
- document.title=(s?s.name:x?(x.pages?x.name:x.set.name+', '+x.name):e?e.name:{emergency:'Emergency course',checklist:'Specification',quick:'Quick learn',guide:'Exam guide',essays:'Essay plans',who:'Who said it?'}[base]||'RS 4RS1 revision')+(s||x||e||pages[base]||h==='who'?' · RS 4RS1':'');
+ if(s) topic(s,m[2]); else if(x){ nav('quick'); factPage(x,m[2]); } else if(e){ nav('emergency'); stop(e); } else if(h==='today'){ nav('quick'); goOver(); } else if(h==='quickfire'){ nav('quick'); quickfire(); } else if(h==='gym'){ nav('quick'); Gym.home(app); } else if(h==='who'){ nav('quick'); who(); } else if(pages[base]){ nav(base); pages[base](); } else { nav('map'); map(); }
+ document.title=(s?s.name:x?(x.pages?x.name:x.set.name+', '+x.name):e?e.name:{emergency:'Emergency course',checklist:'Specification',quick:'Quick learn',guide:'Exam guide',essays:'Essay plans',quickfire:'Quick-fire questions',today:'Cards to go over today',who:'Who said it?',gym:'Quote gym'}[base]||'RS 4RS1 revision')+(s||x||e||pages[base]||h==='who'||h==='gym'||h==='quickfire'||h==='today'?' · RS 4RS1':'');
  here=h;
 }
 // Light or dark: follows the device until the button is used, then remembers the choice.
